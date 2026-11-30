@@ -1,5 +1,146 @@
 [
   {
+    "id": "ef84dde8ef5096de",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=299531&ls=10&c=13&date_start=30.11.2026",
+    "title": "Lesung mit Anja Reich am 3. Dezember 2026 in der Stadtteilbibliothek Altglienicke",
+    "published_at": "2026-11-30T15:00:58.833Z",
+    "ingested_at": "2026-11-30T15:00:58.833Z",
+    "raw_excerpt": "BA-TK Lesung mit Anja Reich am 3. Dezember 2026 in der Stadtteilbibliothek Altglienicke Lesungen, Vorträge Termin: 03.12.2026 18:30 Uhr Veranstaltungsort: Bürgerhaus Altglienicke in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 3. Dezember um 18:30 in Bürgerhaus Altglienicke.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-03T17:30:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-11-30T15:00:58.833Z",
+    "venue": "Bürgerhaus Altglienicke",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=299531"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Altglienicke",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4032966,
+    "lng": 13.5286859,
+    "is_mock": false
+  },
+  {
+    "id": "15bc438a661a9a02",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1745440.php",
+    "title": "15. Altglienicker Adventsmarkt am Nikolaustag",
+    "published_at": "2026-11-30T13:45:00.000Z",
+    "ingested_at": "2026-11-30T15:00:59.102Z",
+    "raw_excerpt": "Das Bezirksamt möchte auf eine Pressemeldung des Bürgerverein Altglienicke e.V. aufmerksam machen: Am Sonntag, dem 6. Dezember 2026 findet von 14 bis 19 Uhr auf dem Gelände des Gemeindezentrums Rosestraße 42 Ecke Preußenstraße der 15. Altglienicker Adventsmarkt statt. Ein kleines Jubiläum. Erstmals fällt der Adventsmarkt dabei auf den Nikolaustag, denn als das letzte Mal der 2. Advent ein 6. Dezember war, im Jahr 2020, fiel dieser aufgrund der Corona-Pandemie aus.",
+    "ai_summary": "Das Bezirksamt möchte auf eine Pressemeldung des Bürgerverein Altglienicke e.V. aufmerksam machen: Am Sonntag, dem 6. Dezember 2026 findet von 14 bis 19 Uhr auf dem Gelände des Gemeindezentrums Rosestraße 42 Ecke Preußenstraße der 15. Altglienicker Adventsmarkt statt. Ein kleines Jubiläum. Erstmals fällt der Adventsmarkt dabei auf den Nikolaustag, denn als das letzte Mal der 2. Advent ein 6. Dezember war, im Jahr 2020, fiel dieser aufgrund der Corona-Pandemie aus.",
+    "tags": [
+      "verwaltung",
+      "verkehr"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1745440.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Altglienicke",
+    "addresses": [
+      "Rosestraße 42"
+    ],
+    "street": "Rosestraße",
+    "geocode_precision": "address",
+    "lat": 52.4103865,
+    "lng": 13.5592904,
+    "is_mock": false
+  },
+  {
+    "id": "4fa55c3bd05b0b8e",
+    "source_id": "polizei-berlin",
+    "source": "Polizei Berlin",
+    "source_url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1745261.php",
+    "title": "Widerstand nach Verkehrsunfallflucht - Distanzelektroimpulsgerät eingesetzt",
+    "published_at": "2026-11-30T10:04:00.000Z",
+    "ingested_at": "2026-11-30T15:00:57.575Z",
+    "raw_excerpt": "Ereignisort: Treptow-Köpenick",
+    "ai_summary": "Treptow-Köpenick",
+    "tags": [
+      "sicherheit",
+      "verkehr"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Die Meldung nennt Treptow-Köpenick oder einen Ort im Köpenicker Kerngebiet.",
+    "source_refs": [
+      {
+        "name": "Polizei Berlin",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1745261.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
+    "id": "cea129619d5deb53",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1744953.php",
+    "title": "Die wolligen Rasenmäher sind zurück: Schafe weiden wieder auf Friedhöfe Baumschulenweg und Oberschöneweide",
+    "published_at": "2026-11-30T06:00:00.000Z",
+    "ingested_at": "2026-11-30T15:00:59.102Z",
+    "raw_excerpt": "Insgesamt 37 Schafe werden in zwei kleinen Herden voraussichtlich bis Anfang Dezember 2026 ausgewählte Flächen mit hoch gewachsenem Wildkraut auf den Friedhöfen Baumschulenweg und Oberschöneweide freifressen. Für Bestattungen werden die Bereiche nicht verwendet.",
+    "ai_summary": "Insgesamt 37 Schafe werden in zwei kleinen Herden voraussichtlich bis Anfang Dezember 2026 ausgewählte Flächen mit hoch gewachsenem Wildkraut auf den Friedhöfen Baumschulenweg und Oberschöneweide freifressen. Für Bestattungen werden die Bereiche nicht verwendet.",
+    "tags": [
+      "verwaltung",
+      "infrastruktur"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1744953.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Oberschöneweide",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
     "id": "847976ebc04f0de7",
     "source_id": "berlin-events",
     "source": "Berlin.de Veranstaltungskalender",
@@ -386,7 +527,8 @@
     "geocode_precision": "area",
     "lat": 52.4450491,
     "lng": 13.5754153,
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "04143bd93a672f8f",
@@ -419,7 +561,8 @@
     "geocode_precision": "area",
     "lat": 52.4450491,
     "lng": 13.5754153,
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "6b2cd87221aad713",
@@ -461,7 +604,7 @@
     "lat": 52.4404695,
     "lng": 13.5834052,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "c06d83d5a8a0fb29",
@@ -503,7 +646,7 @@
     "lat": 52.4548956,
     "lng": 13.5775286,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "046b310df87e65b2",
@@ -541,7 +684,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "d938bf0d13ac9511",
@@ -852,7 +995,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "1866470bf84bc607",
@@ -891,7 +1034,7 @@
     "lat": 52.4032966,
     "lng": 13.5286859,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "ce872f33098320dc",
@@ -1244,7 +1387,7 @@
     "lat": 52.4020992,
     "lng": 13.5648215,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "6efbfa6b84e856a2",
@@ -1279,7 +1422,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "c96af5756e0daa68",
@@ -1312,7 +1455,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "fa397937ff6051b2",
@@ -1418,7 +1561,7 @@
     "event_end_at": "2026-12-03T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -1458,7 +1601,7 @@
     "event_end_at": "2026-12-03T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -1498,7 +1641,7 @@
     "event_end_at": "2026-12-03T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -1536,7 +1679,7 @@
     "event_end_at": "2026-12-03T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -1576,7 +1719,7 @@
     "event_end_at": "2026-12-02T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -1615,7 +1758,7 @@
     "event_start_at": "2026-12-02T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Kulturzentrum “Alte Schule”",
     "source_refs": [
       {
@@ -1654,7 +1797,7 @@
     "event_start_at": "2026-12-02T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "KungerKiezTheater",
     "source_refs": [
       {
@@ -1692,7 +1835,7 @@
     "event_start_at": "2026-12-03T07:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Rathaus Treptow",
     "source_refs": [
       {
@@ -1732,7 +1875,7 @@
     "event_end_at": "2026-12-02T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -1777,7 +1920,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "badd938a331f802d",
@@ -1809,7 +1952,7 @@
     "district": "Bohnsdorf",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "2c054a5085d91d38",
@@ -1843,7 +1986,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "50c89201883936d3",
@@ -1877,7 +2020,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "bf4073b5f46c8d74",
@@ -2006,7 +2149,7 @@
     "event_end_at": "2026-12-02T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -2046,7 +2189,7 @@
     "event_end_at": "2026-12-02T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -2086,7 +2229,7 @@
     "event_end_at": "2026-12-01T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -2126,7 +2269,7 @@
     "event_start_at": "2026-12-02T07:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Rathaus Treptow",
     "source_refs": [
       {
@@ -2166,7 +2309,7 @@
     "event_end_at": "2026-12-01T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -2204,7 +2347,7 @@
     "event_end_at": "2026-12-01T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -2244,7 +2387,7 @@
     "event_end_at": "2026-12-01T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -2293,7 +2436,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "0ce6d51564748759",
@@ -2327,7 +2470,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "ce2d4f0a54c4e842",
@@ -2526,7 +2669,7 @@
     "event_start_at": "2026-12-01T07:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Rathaus Treptow",
     "source_refs": [
       {
@@ -2566,7 +2709,7 @@
     "event_end_at": "2026-11-30T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -2606,7 +2749,7 @@
     "event_start_at": "2026-11-30T07:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Rathaus Treptow",
     "source_refs": [
       {

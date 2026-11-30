@@ -1,201 +1,5 @@
 [
   {
-    "id": "1520b18899afaa93",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=292876&ls=40&c=13&date_start=22.11.2026",
-    "title": "„Vielfalt sichtbar machen“: Ausstellung über Frauen und queere Personen im Ehrenamt",
-    "published_at": "2026-11-22T12:21:23.985Z",
-    "ingested_at": "2026-11-22T12:21:23.985Z",
-    "raw_excerpt": "„Vielfalt sichtbar machen“: Ausstellung über Frauen und queere Personen im Ehrenamt Ausstellungen Frauen Kunst, Kultur Termin: 29.11.2026 08:00 Uhr Veranstaltungsort: Rathaus Treptow in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 29. November um 08:00 in Rathaus Treptow.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung",
-      "verwaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-29T07:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
-    "venue": "Rathaus Treptow",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=292876"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4830803,
-    "lng": 13.4809153,
-    "is_mock": false
-  },
-  {
-    "id": "a78ac8e7f4a3f932",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=295565&ls=40&c=13&date_start=22.11.2026",
-    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
-    "published_at": "2026-11-22T12:21:23.987Z",
-    "ingested_at": "2026-11-22T12:21:23.987Z",
-    "raw_excerpt": "dznsza Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen Ausstellungen Termin: 29.11.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 29. November um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-29T09:00:00.000Z",
-    "event_end_at": "2026-11-29T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
-    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=295565"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4526094,
-    "lng": 13.5187979,
-    "is_mock": false
-  },
-  {
-    "id": "94b02535444a730d",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=293752&ls=40&c=13&date_start=22.11.2026",
-    "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
-    "published_at": "2026-11-22T12:21:23.986Z",
-    "ingested_at": "2026-11-22T12:21:23.986Z",
-    "raw_excerpt": "Dokumentationszentrum NS-Zwangsarbeit Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken Ausstellungen Termin: 29.11.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 29. November um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-29T09:00:00.000Z",
-    "event_end_at": "2026-11-29T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
-    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=293752"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4526094,
-    "lng": 13.5187979,
-    "is_mock": false
-  },
-  {
-    "id": "8a651de073142dfb",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298874&ls=40&c=13&date_start=22.11.2026",
-    "title": "Junge Bühne - KungerKiezTheater präsentiert: \"Elysion – auf der Suche nach dem Ich\"",
-    "published_at": "2026-11-22T12:21:23.987Z",
-    "ingested_at": "2026-11-22T12:21:23.988Z",
-    "raw_excerpt": "Michael Reinhold Schmitz Junge Bühne - KungerKiezTheater präsentiert: \"Elysion – auf der Suche nach dem Ich\" Tanz, Theater Termin: 29.11.2026 18:00 Uhr Veranstaltungsort: KungerKiez Theater (Im Treptower Park Center/ 1. OG) in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 29. November um 18:00 in KungerKiez Theater (Im Treptower Park Center/ 1. OG).",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-29T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
-    "venue": "KungerKiez Theater (Im Treptower Park Center/ 1. OG)",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298874"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "is_mock": false
-  },
-  {
-    "id": "e4ef979c1261f18e",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298232&ls=40&c=13&date_start=22.11.2026",
-    "title": "5. Adventskonzert in der Friedenskirche Grünau",
-    "published_at": "2026-11-22T12:21:23.988Z",
-    "ingested_at": "2026-11-22T12:21:23.988Z",
-    "raw_excerpt": "KunstHofKöpenick e.V. 5. Adventskonzert in der Friedenskirche Grünau Feste, Events Musik, Konzerte Weihnachtszeit, Jahreswechsel Termin: 29.11.2026 19:30 Uhr Veranstaltungsort: Friedenskirche Grünau in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 29. November um 19:30 in Friedenskirche Grünau.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-29T18:30:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
-    "venue": "Friedenskirche Grünau",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298232"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Grünau",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4181343,
-    "lng": 13.5778984,
-    "is_mock": false
-  },
-  {
     "id": "fab93c7120038274",
     "source_id": "berlin-events",
     "source": "Berlin.de Veranstaltungskalender",
@@ -219,7 +23,7 @@
     "event_start_at": "2026-11-30T07:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Rathaus Treptow",
     "source_refs": [
       {
@@ -259,7 +63,7 @@
     "event_end_at": "2026-11-30T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -299,7 +103,7 @@
     "event_start_at": "2026-12-01T07:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Rathaus Treptow",
     "source_refs": [
       {
@@ -339,7 +143,7 @@
     "event_end_at": "2026-12-01T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -379,7 +183,7 @@
     "event_end_at": "2026-12-01T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -419,7 +223,7 @@
     "event_end_at": "2026-12-01T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -457,7 +261,7 @@
     "event_end_at": "2026-12-01T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -497,7 +301,7 @@
     "event_start_at": "2026-12-02T07:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Rathaus Treptow",
     "source_refs": [
       {
@@ -537,7 +341,7 @@
     "event_end_at": "2026-12-02T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -577,7 +381,7 @@
     "event_end_at": "2026-12-02T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -617,7 +421,7 @@
     "event_end_at": "2026-12-02T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -655,7 +459,7 @@
     "event_end_at": "2026-12-02T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -694,7 +498,7 @@
     "event_start_at": "2026-12-02T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Kulturzentrum “Alte Schule”",
     "source_refs": [
       {
@@ -733,7 +537,7 @@
     "event_start_at": "2026-12-02T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "KungerKiezTheater",
     "source_refs": [
       {
@@ -771,7 +575,7 @@
     "event_start_at": "2026-12-03T07:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Rathaus Treptow",
     "source_refs": [
       {
@@ -811,7 +615,7 @@
     "event_end_at": "2026-12-03T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -851,7 +655,7 @@
     "event_end_at": "2026-12-03T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -891,7 +695,7 @@
     "event_end_at": "2026-12-03T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -929,7 +733,7 @@
     "event_end_at": "2026-12-03T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "last_seen_at": "2026-11-30T15:00:57.026Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -943,6 +747,45 @@
     "geocode_precision": "venue",
     "lat": 52.4015333,
     "lng": 13.5704821,
+    "is_mock": false
+  },
+  {
+    "id": "ef84dde8ef5096de",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=299531&ls=10&c=13&date_start=30.11.2026",
+    "title": "Lesung mit Anja Reich am 3. Dezember 2026 in der Stadtteilbibliothek Altglienicke",
+    "published_at": "2026-11-30T15:00:58.833Z",
+    "ingested_at": "2026-11-30T15:00:58.833Z",
+    "raw_excerpt": "BA-TK Lesung mit Anja Reich am 3. Dezember 2026 in der Stadtteilbibliothek Altglienicke Lesungen, Vorträge Termin: 03.12.2026 18:30 Uhr Veranstaltungsort: Bürgerhaus Altglienicke in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 3. Dezember um 18:30 in Bürgerhaus Altglienicke.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-03T17:30:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-11-30T15:00:58.833Z",
+    "venue": "Bürgerhaus Altglienicke",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=299531"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Altglienicke",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4032966,
+    "lng": 13.5286859,
     "is_mock": false
   },
   {
@@ -1974,6 +1817,108 @@
     "is_mock": false
   },
   {
+    "id": "15bc438a661a9a02",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1745440.php",
+    "title": "15. Altglienicker Adventsmarkt am Nikolaustag",
+    "published_at": "2026-11-30T13:45:00.000Z",
+    "ingested_at": "2026-11-30T15:00:59.102Z",
+    "raw_excerpt": "Das Bezirksamt möchte auf eine Pressemeldung des Bürgerverein Altglienicke e.V. aufmerksam machen: Am Sonntag, dem 6. Dezember 2026 findet von 14 bis 19 Uhr auf dem Gelände des Gemeindezentrums Rosestraße 42 Ecke Preußenstraße der 15. Altglienicker Adventsmarkt statt. Ein kleines Jubiläum. Erstmals fällt der Adventsmarkt dabei auf den Nikolaustag, denn als das letzte Mal der 2. Advent ein 6. Dezember war, im Jahr 2020, fiel dieser aufgrund der Corona-Pandemie aus.",
+    "ai_summary": "Das Bezirksamt möchte auf eine Pressemeldung des Bürgerverein Altglienicke e.V. aufmerksam machen: Am Sonntag, dem 6. Dezember 2026 findet von 14 bis 19 Uhr auf dem Gelände des Gemeindezentrums Rosestraße 42 Ecke Preußenstraße der 15. Altglienicker Adventsmarkt statt. Ein kleines Jubiläum. Erstmals fällt der Adventsmarkt dabei auf den Nikolaustag, denn als das letzte Mal der 2. Advent ein 6. Dezember war, im Jahr 2020, fiel dieser aufgrund der Corona-Pandemie aus.",
+    "tags": [
+      "verwaltung",
+      "verkehr"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1745440.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Altglienicke",
+    "addresses": [
+      "Rosestraße 42"
+    ],
+    "street": "Rosestraße",
+    "geocode_precision": "address",
+    "lat": 52.4103865,
+    "lng": 13.5592904,
+    "is_mock": false
+  },
+  {
+    "id": "4fa55c3bd05b0b8e",
+    "source_id": "polizei-berlin",
+    "source": "Polizei Berlin",
+    "source_url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1745261.php",
+    "title": "Widerstand nach Verkehrsunfallflucht - Distanzelektroimpulsgerät eingesetzt",
+    "published_at": "2026-11-30T10:04:00.000Z",
+    "ingested_at": "2026-11-30T15:00:57.575Z",
+    "raw_excerpt": "Ereignisort: Treptow-Köpenick",
+    "ai_summary": "Treptow-Köpenick",
+    "tags": [
+      "sicherheit",
+      "verkehr"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Die Meldung nennt Treptow-Köpenick oder einen Ort im Köpenicker Kerngebiet.",
+    "source_refs": [
+      {
+        "name": "Polizei Berlin",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1745261.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
+    "id": "cea129619d5deb53",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1744953.php",
+    "title": "Die wolligen Rasenmäher sind zurück: Schafe weiden wieder auf Friedhöfe Baumschulenweg und Oberschöneweide",
+    "published_at": "2026-11-30T06:00:00.000Z",
+    "ingested_at": "2026-11-30T15:00:59.102Z",
+    "raw_excerpt": "Insgesamt 37 Schafe werden in zwei kleinen Herden voraussichtlich bis Anfang Dezember 2026 ausgewählte Flächen mit hoch gewachsenem Wildkraut auf den Friedhöfen Baumschulenweg und Oberschöneweide freifressen. Für Bestattungen werden die Bereiche nicht verwendet.",
+    "ai_summary": "Insgesamt 37 Schafe werden in zwei kleinen Herden voraussichtlich bis Anfang Dezember 2026 ausgewählte Flächen mit hoch gewachsenem Wildkraut auf den Friedhöfen Baumschulenweg und Oberschöneweide freifressen. Für Bestattungen werden die Bereiche nicht verwendet.",
+    "tags": [
+      "verwaltung",
+      "infrastruktur"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1744953.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Oberschöneweide",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
     "id": "205b0e15f84a82dc",
     "source_id": "polizei-berlin",
     "source": "Polizei Berlin",
@@ -2004,7 +1949,8 @@
     "geocode_precision": "area",
     "lat": 52.4450491,
     "lng": 13.5754153,
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "04143bd93a672f8f",
@@ -2037,7 +1983,8 @@
     "geocode_precision": "area",
     "lat": 52.4450491,
     "lng": 13.5754153,
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "6b2cd87221aad713",
@@ -2079,7 +2026,7 @@
     "lat": 52.4404695,
     "lng": 13.5834052,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "c06d83d5a8a0fb29",
@@ -2121,7 +2068,7 @@
     "lat": 52.4548956,
     "lng": 13.5775286,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "046b310df87e65b2",
@@ -2159,7 +2106,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "0c9af9217b52f922",
@@ -2192,7 +2139,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "1866470bf84bc607",
@@ -2231,7 +2178,7 @@
     "lat": 52.4032966,
     "lng": 13.5286859,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "a7f79b73d0f8a294",
@@ -2270,7 +2217,7 @@
     "lat": 52.4020992,
     "lng": 13.5648215,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "6efbfa6b84e856a2",
@@ -2305,7 +2252,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "c96af5756e0daa68",
@@ -2338,7 +2285,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "0f0719634d53f45d",
@@ -2371,7 +2318,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "badd938a331f802d",
@@ -2403,7 +2350,7 @@
     "district": "Bohnsdorf",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "2c054a5085d91d38",
@@ -2437,7 +2384,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "50c89201883936d3",
@@ -2471,7 +2418,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "bf4073b5f46c8d74",
@@ -2609,7 +2556,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "0ce6d51564748759",
@@ -2643,7 +2590,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-11-30T15:00:57.026Z"
   },
   {
     "id": "ce2d4f0a54c4e842",
@@ -2817,6 +2764,202 @@
     "lng": 13.5754153,
     "is_mock": false,
     "last_seen_at": "2026-11-29T13:03:11.574Z"
+  },
+  {
+    "id": "e4ef979c1261f18e",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298232&ls=40&c=13&date_start=22.11.2026",
+    "title": "5. Adventskonzert in der Friedenskirche Grünau",
+    "published_at": "2026-11-22T12:21:23.988Z",
+    "ingested_at": "2026-11-22T12:21:23.988Z",
+    "raw_excerpt": "KunstHofKöpenick e.V. 5. Adventskonzert in der Friedenskirche Grünau Feste, Events Musik, Konzerte Weihnachtszeit, Jahreswechsel Termin: 29.11.2026 19:30 Uhr Veranstaltungsort: Friedenskirche Grünau in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 29. November um 19:30 in Friedenskirche Grünau.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-11-29T18:30:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "venue": "Friedenskirche Grünau",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298232"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Grünau",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4181343,
+    "lng": 13.5778984,
+    "is_mock": false
+  },
+  {
+    "id": "a78ac8e7f4a3f932",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=295565&ls=40&c=13&date_start=22.11.2026",
+    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
+    "published_at": "2026-11-22T12:21:23.987Z",
+    "ingested_at": "2026-11-22T12:21:23.987Z",
+    "raw_excerpt": "dznsza Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen Ausstellungen Termin: 29.11.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 29. November um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-11-29T09:00:00.000Z",
+    "event_end_at": "2026-11-29T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=295565"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
+  },
+  {
+    "id": "8a651de073142dfb",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298874&ls=40&c=13&date_start=22.11.2026",
+    "title": "Junge Bühne - KungerKiezTheater präsentiert: \"Elysion – auf der Suche nach dem Ich\"",
+    "published_at": "2026-11-22T12:21:23.987Z",
+    "ingested_at": "2026-11-22T12:21:23.988Z",
+    "raw_excerpt": "Michael Reinhold Schmitz Junge Bühne - KungerKiezTheater präsentiert: \"Elysion – auf der Suche nach dem Ich\" Tanz, Theater Termin: 29.11.2026 18:00 Uhr Veranstaltungsort: KungerKiez Theater (Im Treptower Park Center/ 1. OG) in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 29. November um 18:00 in KungerKiez Theater (Im Treptower Park Center/ 1. OG).",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-11-29T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "venue": "KungerKiez Theater (Im Treptower Park Center/ 1. OG)",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298874"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "is_mock": false
+  },
+  {
+    "id": "94b02535444a730d",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=293752&ls=40&c=13&date_start=22.11.2026",
+    "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
+    "published_at": "2026-11-22T12:21:23.986Z",
+    "ingested_at": "2026-11-22T12:21:23.986Z",
+    "raw_excerpt": "Dokumentationszentrum NS-Zwangsarbeit Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken Ausstellungen Termin: 29.11.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 29. November um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-11-29T09:00:00.000Z",
+    "event_end_at": "2026-11-29T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=293752"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
+  },
+  {
+    "id": "1520b18899afaa93",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=292876&ls=40&c=13&date_start=22.11.2026",
+    "title": "„Vielfalt sichtbar machen“: Ausstellung über Frauen und queere Personen im Ehrenamt",
+    "published_at": "2026-11-22T12:21:23.985Z",
+    "ingested_at": "2026-11-22T12:21:23.985Z",
+    "raw_excerpt": "„Vielfalt sichtbar machen“: Ausstellung über Frauen und queere Personen im Ehrenamt Ausstellungen Frauen Kunst, Kultur Termin: 29.11.2026 08:00 Uhr Veranstaltungsort: Rathaus Treptow in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 29. November um 08:00 in Rathaus Treptow.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung",
+      "verwaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-11-29T07:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-11-29T13:03:11.574Z",
+    "venue": "Rathaus Treptow",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=292876"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4830803,
+    "lng": 13.4809153,
+    "is_mock": false
   },
   {
     "id": "c84ee90a6de75fa9",
@@ -9346,165 +9489,5 @@
     "lat": 52.4830803,
     "lng": 13.4809153,
     "is_mock": false
-  },
-  {
-    "id": "2c841cc5c6eddcb4",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=295565&ls=40&c=13&date_start=28.10.2026",
-    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
-    "published_at": "2026-10-28T10:25:25.571Z",
-    "ingested_at": "2026-10-28T10:25:25.571Z",
-    "raw_excerpt": "dznsza Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen Ausstellungen Termin: 14.11.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
-    "ai_summary": "Das Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick präsentiert am 14. November 2026 eine Ausstellung mit dem Titel „Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen“.",
-    "summary_origin": "ai",
-    "tags": [
-      "veranstaltung",
-      "sonstiges"
-    ],
-    "location": "Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.2,
-    "election_relevant": false,
-    "ai_reasoning": "Die Ausstellung findet im Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick statt, was einen klaren lokalen Bezug zur genannten Adresse herstellt.",
-    "event_start_at": "2026-11-14T09:00:00.000Z",
-    "event_end_at": "2026-11-14T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-14T11:16:03.707Z",
-    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=295565"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow-Köpenick",
-    "addresses": [],
-    "enrichment_version": 2,
-    "geocode_precision": "venue",
-    "lat": 52.4526094,
-    "lng": 13.5187979,
-    "is_mock": false
-  },
-  {
-    "id": "a8105e91bec85941",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=293752&ls=40&c=13&date_start=28.10.2026",
-    "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
-    "published_at": "2026-10-28T10:25:25.571Z",
-    "ingested_at": "2026-10-28T10:25:25.572Z",
-    "raw_excerpt": "Dokumentationszentrum NS-Zwangsarbeit Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken Ausstellungen Termin: 14.11.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
-    "ai_summary": "Das Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick zeigt ab dem 14. November 2026 eine Ausstellung über den Wandel und die Bedeutung von Gedenken mit dem Titel „Wie erinnern wir? Wie erinnerst du?“.",
-    "summary_origin": "ai",
-    "tags": [
-      "veranstaltung",
-      "sonstiges"
-    ],
-    "location": "Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.2,
-    "election_relevant": false,
-    "ai_reasoning": "Die Ausstellung findet im Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick statt und hat somit einen direkten lokalen Bezug zu diesem Bezirk.",
-    "event_start_at": "2026-11-14T09:00:00.000Z",
-    "event_end_at": "2026-11-14T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-14T11:16:03.707Z",
-    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=293752"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow-Köpenick",
-    "addresses": [],
-    "enrichment_version": 2,
-    "geocode_precision": "venue",
-    "lat": 52.4526094,
-    "lng": 13.5187979,
-    "is_mock": false
-  },
-  {
-    "id": "0ce73da253f729e7",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1731785.php",
-    "title": "Vorlesetag in der Mittelpunktbibliothek Treptow am 20. November 2026",
-    "published_at": "2026-10-28T05:39:00.000Z",
-    "ingested_at": "2026-10-28T10:25:25.737Z",
-    "raw_excerpt": "Am Freitag, dem 20. November 2026, veranstaltet die Mittelpunktbibliothek „Alte Feuerwache“ Treptow zum vierten Mal anlässlich des Bundesweiten Vorlesetags einen Vorlesemarathon. Dieses Jahr lautet das Motto: „Ich lese vor – Du auch?“ Es wird von 10 – 18 Uhr, jeweils zur vollen Stunde, für etwa 45 Minuten vorgelesen. Als Vorleser ist in diesem Jahr unter anderem Christian Arbeit dabei – Stadionsprecher, Pressesprecher des 1 .FC Union Berlin und Mitglied des FCU-Vorstandes.",
-    "ai_summary": "Die Mittelpunktbibliothek „Alte Feuerwache“ Treptow veranstaltet am 20. November 2026 einen Vorlesemarathon anlässlich des Bundesweiten Vorlesetags mit dem Motto „Ich lese vor – Du auch?“.",
-    "tags": [
-      "verwaltung",
-      "veranstaltung",
-      "sonstiges"
-    ],
-    "location": "Mittelpunktbibliothek Treptow",
-    "location_relevant": true,
-    "local_relevance_score": 0.8,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Die Veranstaltung findet in einer Mittelpunktbibliothek in Treptow statt, was einen direkten lokalen Bezug für den Bezirk Treptow-Köpenick darstellt.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1731785.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "summary_origin": "ai",
-    "enrichment_version": 2,
-    "geocode_precision": "area",
-    "lat": 52.4539929,
-    "lng": 13.5142752,
-    "is_mock": false,
-    "last_seen_at": "2026-11-09T12:38:36.675Z"
-  },
-  {
-    "id": "29176f98fc027635",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1731580.php",
-    "title": "Kurzfristige Schließung Stadtteilbibliothek Altglienicke am 27.10.2026",
-    "published_at": "2026-10-27T12:30:00.000Z",
-    "ingested_at": "2026-10-28T10:25:25.737Z",
-    "raw_excerpt": "Leider muss die Stadtteilbibliothek Altglienicke am 27. Oktober 2026 wegen personeller Engpässe geschlossen bleiben. Wir bitten um Verständnis. Alternativ können Medien an den anderen Standorten zurückgegeben oder die 24-Stunden-Rückgabe der Mittelpunktbibliothek Köpenick oder der Mittelpunktbibliothek Treptow genutzt werden. Die an diesem Tag zur Abgabe fälligen Medien werden selbstverständlich verlängert.",
-    "ai_summary": "Die Stadtteilbibliothek Altglienicke bleibt am 27. Oktober 2026 aufgrund personeller Engpässe geschlossen, Medien können an anderen Standorten oder über die 24-Stunden-Rückgabe der Mittelpunktbibliotheken Köpenick oder Treptow zurückgegeben werden.",
-    "tags": [
-      "verwaltung",
-      "infrastruktur",
-      "sonstiges"
-    ],
-    "location": "Stadtteilbibliothek Altglienicke",
-    "location_relevant": true,
-    "local_relevance_score": 0.9,
-    "political_relevance_score": 0.4,
-    "election_relevant": false,
-    "ai_reasoning": "Die Schließung einer lokalen Bibliothek hat direkte Auswirkungen auf die Anwohner von Altglienicke und die umliegenden Stadtteile in Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1731580.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Altglienicke",
-    "addresses": [],
-    "summary_origin": "ai",
-    "enrichment_version": 2,
-    "geocode_precision": "area",
-    "lat": 52.4033811,
-    "lng": 13.5286278,
-    "is_mock": false,
-    "last_seen_at": "2026-11-09T12:38:36.675Z"
   }
 ]
