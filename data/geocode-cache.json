@@ -474,5 +474,17 @@
   "Rosestraße 42": {
     "lat": 52.4103865,
     "lng": 13.5592904
+  },
+  "Kulturhaus Baumschulenweg": {
+    "lat": 52.465534,
+    "lng": 13.4893339
+  },
+  "Oberspreestraße 2": {
+    "lat": 52.451918,
+    "lng": 13.5333431
+  },
+  "ABC Hirschgarten": {
+    "lat": 52.4557108,
+    "lng": 13.5967698
   }
 }

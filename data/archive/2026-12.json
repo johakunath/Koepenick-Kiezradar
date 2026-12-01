@@ -1,0 +1,274 @@
+[
+  {
+    "id": "c67fa59cc378b8e2",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298415&ls=40&c=13&date_start=01.12.2026",
+    "title": "Wenn Clowns grau werden: BULABAN bringt Humor und Fantasie nach Treptow-Köpenick",
+    "published_at": "2026-12-01T22:20:58.678Z",
+    "ingested_at": "2026-12-01T22:20:58.678Z",
+    "raw_excerpt": "Bulaban Circus Wenn Clowns grau werden: BULABAN bringt Humor und Fantasie nach Treptow-Köpenick Kinder, Jugendliche Tanz, Theater Termin: 10.12.2026 10:00 Uhr Veranstaltungsort: ABC Hirschgarten in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 10. Dezember um 10:00 in ABC Hirschgarten.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-10T09:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-01T22:20:58.678Z",
+    "venue": "ABC Hirschgarten",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298415"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4557108,
+    "lng": 13.5967698,
+    "is_mock": false
+  },
+  {
+    "id": "3d4b8651c4f16433",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=293752&ls=40&c=13&date_start=01.12.2026",
+    "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
+    "published_at": "2026-12-01T22:20:58.678Z",
+    "ingested_at": "2026-12-01T22:20:58.678Z",
+    "raw_excerpt": "Dokumentationszentrum NS-Zwangsarbeit Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken Ausstellungen Termin: 10.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 10. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-10T09:00:00.000Z",
+    "event_end_at": "2026-12-10T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-01T22:20:58.678Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=293752"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
+  },
+  {
+    "id": "e57823987502b942",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=292876&ls=40&c=13&date_start=01.12.2026",
+    "title": "„Vielfalt sichtbar machen“: Ausstellung über Frauen und queere Personen im Ehrenamt",
+    "published_at": "2026-12-01T22:20:58.677Z",
+    "ingested_at": "2026-12-01T22:20:58.677Z",
+    "raw_excerpt": "„Vielfalt sichtbar machen“: Ausstellung über Frauen und queere Personen im Ehrenamt Ausstellungen Frauen Kunst, Kultur Termin: 10.12.2026 08:00 Uhr Veranstaltungsort: Rathaus Treptow in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 10. Dezember um 08:00 in Rathaus Treptow.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung",
+      "verwaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-10T07:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-01T22:20:58.677Z",
+    "venue": "Rathaus Treptow",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=292876"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4830803,
+    "lng": 13.4809153,
+    "is_mock": false
+  },
+  {
+    "id": "2880cf3efc737568",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=299651&ls=40&c=13&date_start=01.12.2026",
+    "title": "Filmvortrag: Die Weihnachtsgans Auguste",
+    "published_at": "2026-12-01T22:20:58.675Z",
+    "ingested_at": "2026-12-01T22:20:58.675Z",
+    "raw_excerpt": "Kulturhaus Baumschulenweg Filmvortrag: Die Weihnachtsgans Auguste Bühnen, Filme Weihnachtszeit, Jahreswechsel Termin: 08.12.2026 19:00 Uhr Veranstaltungsort: Kulturhaus Baumschulenweg in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 8. Dezember um 19:00 in Kulturhaus Baumschulenweg.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-08T18:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-01T22:20:58.675Z",
+    "venue": "Kulturhaus Baumschulenweg",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=299651"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.465534,
+    "lng": 13.4893339,
+    "is_mock": false
+  },
+  {
+    "id": "ff55086f536e7304",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=299648&ls=30&c=13&date_start=01.12.2026",
+    "title": "WinterWerkstatt 2026: \"Karten und Anhänger\" mit Conny Brauer",
+    "published_at": "2026-12-01T22:20:58.140Z",
+    "ingested_at": "2026-12-01T22:20:58.140Z",
+    "raw_excerpt": "Kulturhaus Baumschulenweg WinterWerkstatt 2026: \"Karten und Anhänger\" mit Conny Brauer Weihnachtszeit, Jahreswechsel Kunst, Kultur Termin: 06.12.2026 14:30 - 18:00 Uhr Veranstaltungsort: Kulturhaus Baumschulenweg in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 6. Dezember um 14:30 in Kulturhaus Baumschulenweg.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-06T13:30:00.000Z",
+    "event_end_at": "2026-12-06T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-01T22:20:58.140Z",
+    "venue": "Kulturhaus Baumschulenweg",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=299648"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.465534,
+    "lng": 13.4893339,
+    "is_mock": false
+  },
+  {
+    "id": "bd9e84ea47fa4e54",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=299645&ls=20&c=13&date_start=01.12.2026",
+    "title": "WinterWerkstatt 2026: \"Origami – Experimentelles Falten\" mit Kazuyo Yabuuchi",
+    "published_at": "2026-12-01T22:20:57.648Z",
+    "ingested_at": "2026-12-01T22:20:57.648Z",
+    "raw_excerpt": "Kulturhaus Baumschulenweg WinterWerkstatt 2026: \"Origami – Experimentelles Falten\" mit Kazuyo Yabuuchi Kunst, Kultur Termin: 05.12.2026 14:30 - 18:00 Uhr Veranstaltungsort: Kulturhaus Baumschulenweg in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 5. Dezember um 14:30 in Kulturhaus Baumschulenweg.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-05T13:30:00.000Z",
+    "event_end_at": "2026-12-05T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-01T22:20:57.648Z",
+    "venue": "Kulturhaus Baumschulenweg",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=299645"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.465534,
+    "lng": 13.4893339,
+    "is_mock": false
+  },
+  {
+    "id": "884a478c34e83f3c",
+    "source_id": "polizei-berlin",
+    "source": "Polizei Berlin",
+    "source_url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1745862.php",
+    "title": "Fußgänger bei Unfall verletzt",
+    "published_at": "2026-12-01T11:14:00.000Z",
+    "ingested_at": "2026-12-01T22:20:55.789Z",
+    "raw_excerpt": "Ereignisort: Treptow-Köpenick",
+    "ai_summary": "Treptow-Köpenick",
+    "tags": [
+      "sicherheit",
+      "verkehr"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Die Meldung nennt Treptow-Köpenick oder einen Ort im Köpenicker Kerngebiet.",
+    "source_refs": [
+      {
+        "name": "Polizei Berlin",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1745862.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  }
+]
