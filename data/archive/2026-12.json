@@ -1,5 +1,360 @@
 [
   {
+    "id": "03310f7e48777192",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_50_3597_3680_online.pdf?ts=1795155104#page=80",
+    "title": "ABl. Nr. 50 / 13. November 2026 \t3676",
+    "published_at": "2026-12-03T03:32:07.089Z",
+    "ingested_at": "2026-12-03T03:32:07.089Z",
+    "raw_excerpt": "ABl. Nr. 50 / 13. November 2026 3676 Gerichte Gerichte Aufgebote Amtsgericht Köpenick Aktenzeichen 71 II 11/26 Herr Frank Nitschke, Rinntaler Steig 4, 12559 Berlin, hat den Antrag auf Kraftloserklärung mehrerer abhandengekommener Urkunden bei Gericht eingereicht. Es handelt sich um den Grundschuldb",
+    "ai_summary": "ABl. Nr. 50 / 13. November 2026 3676 Gerichte Gerichte Aufgebote Amtsgericht Köpenick Aktenzeichen 71 II 11/26 Herr Frank Nitschke, Rinntaler Steig 4, 12559 Berlin, hat den Antrag auf Kraftloserklärung mehrerer abhandengekommener Urkunden bei Gericht eingereicht. Es handelt sich um den Grundschuldb",
+    "tags": [
+      "politik",
+      "verwaltung"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 80).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_50_3597_3680_online.pdf?ts=1795155104",
+    "pdf_page": 80,
+    "pdf_excerpt": "ABl. Nr. 50 / 13. November 2026 3676 Gerichte Gerichte Aufgebote Amtsgericht Köpenick Aktenzeichen 71 II 11/26 Herr Frank Nitschke, Rinntaler Steig 4, 12559 Berlin, hat den Antrag auf Kraftloserklärung mehrerer abhandengekommener Urkunden bei Gericht eingereicht. Es handelt sich um den Grundschuldb",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_50_3597_3680_online.pdf?ts=1795155104"
+      }
+    ],
+    "alias_ids": [],
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
+    "id": "c6357ac976e1a26b",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_50_3597_3680_online.pdf?ts=1795155104#page=81",
+    "title": "ABl. Nr. 50 / 13. November 2026 \t3677",
+    "published_at": "2026-12-03T03:32:07.089Z",
+    "ingested_at": "2026-12-03T03:32:07.089Z",
+    "raw_excerpt": "ABl. Nr. 50 / 13. November 2026 3677 Gerichte Amtsgericht Köpenick Aktenzeichen 71 II 07/26 Der Grundschuldbrief, Gruppe 02, Briefnummer 16959377, über die im Grundbuch des Amtsgerichts Köpenick, Gemarkung Treptow, Blatt 15671N, in Abteilung III Nummer 4 eingetragene Grundschuld zu 105 000 Euro 15",
+    "ai_summary": "ABl. Nr. 50 / 13. November 2026 3677 Gerichte Amtsgericht Köpenick Aktenzeichen 71 II 07/26 Der Grundschuldbrief, Gruppe 02, Briefnummer 16959377, über die im Grundbuch des Amtsgerichts Köpenick, Gemarkung Treptow, Blatt 15671N, in Abteilung III Nummer 4 eingetragene Grundschuld zu 105 000 Euro 15",
+    "tags": [
+      "verwaltung"
+    ],
+    "location": "Bahnhof Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 81).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_50_3597_3680_online.pdf?ts=1795155104",
+    "pdf_page": 81,
+    "pdf_excerpt": "ABl. Nr. 50 / 13. November 2026 3677 Gerichte Amtsgericht Köpenick Aktenzeichen 71 II 07/26 Der Grundschuldbrief, Gruppe 02, Briefnummer 16959377, über die im Grundbuch des Amtsgerichts Köpenick, Gemarkung Treptow, Blatt 15671N, in Abteilung III Nummer 4 eingetragene Grundschuld zu 105 000 Euro 15",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_50_3597_3680_online.pdf?ts=1795155104"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4582123,
+    "lng": 13.5823726,
+    "is_mock": false
+  },
+  {
+    "id": "1d191cb679ed5366",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=296735&ls=30&c=13&date_start=03.12.2026",
+    "title": "„Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal",
+    "published_at": "2026-12-03T03:31:49.626Z",
+    "ingested_at": "2026-12-03T03:31:49.626Z",
+    "raw_excerpt": "CCB Fotoclub Berlin Treptow / Montage Pressestelle TK „Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal Ausstellungen Termin: 10.12.2026 12:00 - 19:00 Uhr Veranstaltungsort: Galerie Rathaus Johannisthal in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 10. Dezember um 12:00 in Galerie Rathaus Johannisthal.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-10T11:00:00.000Z",
+    "event_end_at": "2026-12-10T18:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-03T03:31:49.626Z",
+    "venue": "Galerie Rathaus Johannisthal",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=296735"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Johannisthal",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "is_mock": false
+  },
+  {
+    "id": "1d3cc49e6c162cc4",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=295565&ls=30&c=13&date_start=03.12.2026",
+    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
+    "published_at": "2026-12-03T03:31:49.625Z",
+    "ingested_at": "2026-12-03T03:31:49.626Z",
+    "raw_excerpt": "dznsza Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen Ausstellungen Termin: 10.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 10. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-10T09:00:00.000Z",
+    "event_end_at": "2026-12-10T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-03T03:31:49.625Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=295565"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
+  },
+  {
+    "id": "30fe2fa6ee05fda2",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1746897.php",
+    "title": "Berliner Ehrennadel für besonderes soziales Engagement für langjähriges ehrenamtliches Wirken in Treptow-Köpenick",
+    "published_at": "2026-12-02T15:50:00.000Z",
+    "ingested_at": "2026-12-03T03:31:50.138Z",
+    "raw_excerpt": "Seit 1962 engagiert sich Helga Weller aus Treptow-Köpenick ehrenamtlich für andere Menschen. Für ihren außergewöhnlichen Einsatz wurde sie mit der Berliner Ehrennadel für besonderes soziales Engagement ausgezeichnet. Die Ehrung fand im Roten Rathaus statt. Mehr als sechs Jahrzehnte ehrenamtliches Engagement: Seit 1962 setzt sich die heute 91-Jährige für Menschen in unterschiedlichen Lebenssituationen ein.",
+    "ai_summary": "Seit 1962 engagiert sich Helga Weller aus Treptow-Köpenick ehrenamtlich für andere Menschen. Für ihren außergewöhnlichen Einsatz wurde sie mit der Berliner Ehrennadel für besonderes soziales Engagement ausgezeichnet. Die Ehrung fand im Roten Rathaus statt. Mehr als sechs Jahrzehnte ehrenamtliches Engagement: Seit 1962 setzt sich die heute 91-Jährige für Menschen in unterschiedlichen Lebenssituationen ein.",
+    "tags": [
+      "verwaltung"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1746897.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
+    "id": "d9a4fc277ae4ac75",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1746733.php",
+    "title": "Argumentationstraining gegen rechtsextreme und rassistische Parolen",
+    "published_at": "2026-12-02T12:25:00.000Z",
+    "ingested_at": "2026-12-03T03:31:50.139Z",
+    "raw_excerpt": "* Zeit: 10.12.2026, 16:30 Uhr * Ort: Michael-Brückner-Straße 1 A, 12439 Berlin Rechtsextreme und rassistische Sprüche am Familientisch, im Kollegenkreis oder im Verein verlangen Haltung und klare Worte. Ein Argumentationstraining im Zentrum für Demokratie bietet Gelegenheit, sachliches und selbstbewusstes Reagieren zu üben. Das zweistündige Training findet am Donnerstag, dem 10. Dezember 2026, um 16:30 Uhr im Zentrum für Demokratie statt.",
+    "ai_summary": "* Zeit: 10.12.2026, 16:30 Uhr * Ort: Michael-Brückner-Straße 1 A, 12439 Berlin Rechtsextreme und rassistische Sprüche am Familientisch, im Kollegenkreis oder im Verein verlangen Haltung und klare Worte. Ein Argumentationstraining im Zentrum für Demokratie bietet Gelegenheit, sachliches und selbstbewusstes Reagieren zu üben. Das zweistündige Training findet am Donnerstag, dem 10. Dezember 2026, um 16:30 Uhr im Zentrum für Demokratie statt.",
+    "tags": [
+      "verwaltung",
+      "verkehr"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1746733.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [
+      "Brückner-Straße 1"
+    ],
+    "street": "Brückner-Straße",
+    "geocode_precision": "address",
+    "lat": 52.4561053,
+    "lng": 13.5107802,
+    "is_mock": false
+  },
+  {
+    "id": "9db21985f3d7ee6e",
+    "source_id": "polizei-berlin",
+    "source": "Polizei Berlin",
+    "source_url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1746680.php",
+    "title": "Verbotenes Kraftfahrzeugrennen endet mit Verkehrsunfall",
+    "published_at": "2026-12-02T11:21:00.000Z",
+    "ingested_at": "2026-12-03T03:31:47.321Z",
+    "raw_excerpt": "Ereignisort: Treptow-Köpenick",
+    "ai_summary": "Treptow-Köpenick",
+    "tags": [
+      "sicherheit",
+      "verkehr"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Die Meldung nennt Treptow-Köpenick oder einen Ort im Köpenicker Kerngebiet.",
+    "source_refs": [
+      {
+        "name": "Polizei Berlin",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1746680.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
+    "id": "f7bae076de7e5afd",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1746554.php",
+    "title": "Lesung in Adlershof: „Ich habe mich immer eingemischt - Erinnerung an Stefan Heym“",
+    "published_at": "2026-12-02T09:10:00.000Z",
+    "ingested_at": "2026-12-03T03:31:50.139Z",
+    "raw_excerpt": "Zeit: 17. Dezember 2026, 18 Uhr Ort: Stefan-Heym-Bibliothek, Berlin-Adlershof Am 16. Dezember 2026 jährt sich der Todestag von Stefan Heym zum 25. Mal. Aus diesem Anlass lädt die gerade wiedereröffnete Stefan-Heym-Bibliothek in Adlershof am 17. Dezember 2026 zu einer Lesung mit Dr. Therese Hörnigk ein. Beginn ist um 18 Uhr. Sie liest aus „Ich habe mich immer eingemischt. Erinnerungen an Stefan Heym“.",
+    "ai_summary": "Zeit: 17. Dezember 2026, 18 Uhr Ort: Stefan-Heym-Bibliothek, Berlin-Adlershof Am 16. Dezember 2026 jährt sich der Todestag von Stefan Heym zum 25. Mal. Aus diesem Anlass lädt die gerade wiedereröffnete Stefan-Heym-Bibliothek in Adlershof am 17. Dezember 2026 zu einer Lesung mit Dr. Therese Hörnigk ein. Beginn ist um 18 Uhr. Sie liest aus „Ich habe mich immer eingemischt. Erinnerungen an Stefan Heym“.",
+    "tags": [
+      "verwaltung",
+      "verkehr"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1746554.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Adlershof",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "80037aac87216300",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1746528.php",
+    "title": "Niederschöneweide: Musikalisch-literarische Veranstaltung „Bach trifft Bachmann“",
+    "published_at": "2026-12-02T08:53:00.000Z",
+    "ingested_at": "2026-12-03T03:31:50.139Z",
+    "raw_excerpt": "Zeit: 10. Dezember 2026, 19 Uhr Ort: Mittelpunktbibliothek Alte Feuerwache Treptow Anlässlich des 100. Geburtstags von Ingeborg Bachmann lädt die Mittelpunktbibliothek Treptow am 10. Dezember 2026 um 19 Uhr zu einer musikalisch-literarischen Veranstaltung ein.",
+    "ai_summary": "Zeit: 10. Dezember 2026, 19 Uhr Ort: Mittelpunktbibliothek Alte Feuerwache Treptow Anlässlich des 100. Geburtstags von Ingeborg Bachmann lädt die Mittelpunktbibliothek Treptow am 10. Dezember 2026 um 19 Uhr zu einer musikalisch-literarischen Veranstaltung ein.",
+    "tags": [
+      "verwaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1746528.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Niederschöneweide",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "e6a44fe42db0b34c",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1746476.php",
+    "title": "Feierliche Eröffnung der Stefan-Heym-Bibliothek in Adlershof am 8. Dezember 2026",
+    "published_at": "2026-12-02T07:59:00.000Z",
+    "ingested_at": "2026-12-03T03:31:50.139Z",
+    "raw_excerpt": "Nach umfangreicher Sanierung und Erweiterung bietet die Bibliothek im Kulturzentrum Alte Schule auf zwei Etagen neue Möglichkeiten zum Lesen, Lernen und Begegnen. * Wann: 8. Dezember 2026, um 15 Uhr * Wo: Dörpfeldstraße 54-56, 12489 Berlin Die Stefan-Heym-Bibliothek im Kulturzentrum Alte Schule Adlershof öffnet am Dienstag, 8. Dezember 2026, wieder ihre Türen.",
+    "ai_summary": "Nach umfangreicher Sanierung und Erweiterung bietet die Bibliothek im Kulturzentrum Alte Schule auf zwei Etagen neue Möglichkeiten zum Lesen, Lernen und Begegnen. * Wann: 8. Dezember 2026, um 15 Uhr * Wo: Dörpfeldstraße 54-56, 12489 Berlin Die Stefan-Heym-Bibliothek im Kulturzentrum Alte Schule Adlershof öffnet am Dienstag, 8. Dezember 2026, wieder ihre Türen.",
+    "tags": [
+      "verwaltung",
+      "verkehr",
+      "infrastruktur"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1746476.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Adlershof",
+    "addresses": [
+      "Dörpfeldstraße 54"
+    ],
+    "street": "Dörpfeldstraße",
+    "geocode_precision": "address",
+    "lat": 52.4388584,
+    "lng": 13.5498617,
+    "is_mock": false
+  },
+  {
     "id": "c67fa59cc378b8e2",
     "source_id": "berlin-events",
     "source": "Berlin.de Veranstaltungskalender",
@@ -22,7 +377,7 @@
     "event_start_at": "2026-12-10T09:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-01T22:20:58.678Z",
+    "last_seen_at": "2026-12-03T03:31:46.756Z",
     "venue": "ABC Hirschgarten",
     "source_refs": [
       {
@@ -62,7 +417,7 @@
     "event_end_at": "2026-12-10T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-01T22:20:58.678Z",
+    "last_seen_at": "2026-12-03T03:31:46.756Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -102,7 +457,7 @@
     "event_start_at": "2026-12-10T07:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-01T22:20:58.677Z",
+    "last_seen_at": "2026-12-03T03:31:46.756Z",
     "venue": "Rathaus Treptow",
     "source_refs": [
       {
@@ -141,7 +496,7 @@
     "event_start_at": "2026-12-08T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-01T22:20:58.675Z",
+    "last_seen_at": "2026-12-03T03:31:46.756Z",
     "venue": "Kulturhaus Baumschulenweg",
     "source_refs": [
       {
@@ -181,7 +536,7 @@
     "event_end_at": "2026-12-06T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-01T22:20:58.140Z",
+    "last_seen_at": "2026-12-03T03:31:46.756Z",
     "venue": "Kulturhaus Baumschulenweg",
     "source_refs": [
       {
@@ -221,7 +576,7 @@
     "event_end_at": "2026-12-05T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-01T22:20:57.648Z",
+    "last_seen_at": "2026-12-03T03:31:46.756Z",
     "venue": "Kulturhaus Baumschulenweg",
     "source_refs": [
       {
@@ -269,6 +624,7 @@
     "geocode_precision": "area",
     "lat": 52.4450491,
     "lng": 13.5754153,
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-03T03:31:46.756Z"
   }
 ]
