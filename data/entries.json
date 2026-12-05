@@ -1,163 +1,5 @@
 [
   {
-    "id": "fa397937ff6051b2",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=292876&ls=40&c=13&date_start=26.11.2026",
-    "title": "„Vielfalt sichtbar machen“: Ausstellung über Frauen und queere Personen im Ehrenamt",
-    "published_at": "2026-11-26T13:39:06.830Z",
-    "ingested_at": "2026-11-26T13:39:06.830Z",
-    "raw_excerpt": "„Vielfalt sichtbar machen“: Ausstellung über Frauen und queere Personen im Ehrenamt Ausstellungen Frauen Kunst, Kultur Termin: 04.12.2026 08:00 Uhr Veranstaltungsort: Rathaus Treptow in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 4. Dezember um 08:00 in Rathaus Treptow.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung",
-      "verwaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-04T07:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-04T05:01:28.144Z",
-    "venue": "Rathaus Treptow",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=292876"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4830803,
-    "lng": 13.4809153,
-    "is_mock": false
-  },
-  {
-    "id": "939bb323178d7105",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=293752&ls=40&c=13&date_start=27.11.2026",
-    "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
-    "published_at": "2026-11-27T13:35:12.619Z",
-    "ingested_at": "2026-11-27T13:35:12.619Z",
-    "raw_excerpt": "Dokumentationszentrum NS-Zwangsarbeit Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken Ausstellungen Termin: 04.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 4. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-04T09:00:00.000Z",
-    "event_end_at": "2026-12-04T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-04T05:01:28.144Z",
-    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=293752"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4526094,
-    "lng": 13.5187979,
-    "is_mock": false
-  },
-  {
-    "id": "393b5d41e86ca386",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=295565&ls=40&c=13&date_start=26.11.2026",
-    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
-    "published_at": "2026-11-26T13:39:06.830Z",
-    "ingested_at": "2026-11-26T13:39:06.830Z",
-    "raw_excerpt": "dznsza Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen Ausstellungen Termin: 04.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 4. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-04T09:00:00.000Z",
-    "event_end_at": "2026-12-04T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-04T05:01:28.144Z",
-    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=295565"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4526094,
-    "lng": 13.5187979,
-    "is_mock": false
-  },
-  {
-    "id": "0f00fad2c873be99",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=296735&ls=40&c=13&date_start=27.11.2026",
-    "title": "„Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal",
-    "published_at": "2026-11-27T13:35:12.621Z",
-    "ingested_at": "2026-11-27T13:35:12.621Z",
-    "raw_excerpt": "CCB Fotoclub Berlin Treptow / Montage Pressestelle TK „Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal Ausstellungen Termin: 04.12.2026 12:00 - 17:00 Uhr Veranstaltungsort: Galerie Rathaus Johannisthal in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 4. Dezember um 12:00 in Galerie Rathaus Johannisthal.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-04T11:00:00.000Z",
-    "event_end_at": "2026-12-04T16:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-04T05:01:28.144Z",
-    "venue": "Galerie Rathaus Johannisthal",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=296735"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Johannisthal",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "is_mock": false
-  },
-  {
     "id": "860ad7f4cf81ac90",
     "source_id": "berlin-events",
     "source": "Berlin.de Veranstaltungskalender",
@@ -1978,6 +1820,110 @@
     "is_mock": false
   },
   {
+    "id": "47be9237cc73304c",
+    "source_id": "polizei-berlin",
+    "source": "Polizei Berlin",
+    "source_url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1748145.php",
+    "title": "Mit einem Fahrzeug auf eine Frau gefahren",
+    "published_at": "2026-12-05T12:24:00.000Z",
+    "ingested_at": "2026-12-05T13:03:21.629Z",
+    "raw_excerpt": "Ereignisort: Treptow-Köpenick",
+    "ai_summary": "Treptow-Köpenick",
+    "tags": [
+      "sicherheit"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Die Meldung nennt Treptow-Köpenick oder einen Ort im Köpenicker Kerngebiet.",
+    "source_refs": [
+      {
+        "name": "Polizei Berlin",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1748145.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
+    "id": "f7c111e49dbf2a49",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1747985.php",
+    "title": "Gemeinsam für ein klimaangepasstes Treptow-Köpenick: Rund 60 Menschen bringen ihre Ideen ein",
+    "published_at": "2026-12-04T14:38:00.000Z",
+    "ingested_at": "2026-12-05T13:03:22.073Z",
+    "raw_excerpt": "Online-Beteiligung noch bis zum 3. Januar 2027 möglich Rund 60 Menschen aus dem Bezirk und Vertreterinnen und Vertreter von Initiativen, Vereinen und Einrichtungen sind am 17. November 2026 zur öffentlichen Auftaktveranstaltung für das Klimaanpassungskonzept Treptow-Köpenick ins Rathaus Treptow gekommen. Wer nicht dabei sein konnte, kann Erfahrungen und Ideen noch bis zum 3.",
+    "ai_summary": "Online-Beteiligung noch bis zum 3. Januar 2027 möglich Rund 60 Menschen aus dem Bezirk und Vertreterinnen und Vertreter von Initiativen, Vereinen und Einrichtungen sind am 17. November 2026 zur öffentlichen Auftaktveranstaltung für das Klimaanpassungskonzept Treptow-Köpenick ins Rathaus Treptow gekommen. Wer nicht dabei sein konnte, kann Erfahrungen und Ideen noch bis zum 3.",
+    "tags": [
+      "verwaltung"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1747985.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
+    "id": "fcba7165c56049b8",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1747261.php",
+    "title": "Lichterfest im Bezirk: Treptow-Köpenick feiert Chanukka",
+    "published_at": "2026-12-03T12:50:00.000Z",
+    "ingested_at": "2026-12-05T13:03:22.074Z",
+    "raw_excerpt": "Zwei Chanukka-Leuchter, ein Familiennachmittag und Musik * Zeit: Sonntag, 6. Dezember 2026, 14:00 bis 18:00 Uhr * Ort: Kulturzentrum Alte Schule, Dörpfeldstraße 54–56, 12489 Berlin Am Abend des 4. Dezember beginnt Chanukka, das jüdische Lichterfest, das acht Tage dauert. Es erinnert an die Wiedereinweihung des Tempels in Jerusalem im Jahr 164 v. u. Z. nach dem erfolgreichen Aufstand der Makkabäer gegen die Fremdherrschaft.",
+    "ai_summary": "Zwei Chanukka-Leuchter, ein Familiennachmittag und Musik * Zeit: Sonntag, 6. Dezember 2026, 14:00 bis 18:00 Uhr * Ort: Kulturzentrum Alte Schule, Dörpfeldstraße 54–56, 12489 Berlin Am Abend des 4. Dezember beginnt Chanukka, das jüdische Lichterfest, das acht Tage dauert. Es erinnert an die Wiedereinweihung des Tempels in Jerusalem im Jahr 164 v. u. Z. nach dem erfolgreichen Aufstand der Makkabäer gegen die Fremdherrschaft.",
+    "tags": [
+      "verwaltung",
+      "verkehr",
+      "infrastruktur"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1747261.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [
+      "Dörpfeldstraße 54"
+    ],
+    "street": "Dörpfeldstraße",
+    "geocode_precision": "address",
+    "lat": 52.4388584,
+    "lng": 13.5498617,
+    "is_mock": false
+  },
+  {
     "id": "411de86e7e9af954",
     "source_id": "bezirksamt-tk",
     "source": "Bezirksamt Treptow-Köpenick",
@@ -2009,7 +1955,8 @@
     "geocode_precision": "area",
     "lat": 52.4450491,
     "lng": 13.5754153,
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-05T13:03:21.149Z"
   },
   {
     "id": "03310f7e48777192",
@@ -2117,7 +2064,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-04T05:01:28.144Z"
+    "last_seen_at": "2026-12-05T13:03:21.149Z"
   },
   {
     "id": "d9a4fc277ae4ac75",
@@ -2155,7 +2102,7 @@
     "lat": 52.4561053,
     "lng": 13.5107802,
     "is_mock": false,
-    "last_seen_at": "2026-12-04T05:01:28.144Z"
+    "last_seen_at": "2026-12-05T13:03:21.149Z"
   },
   {
     "id": "9db21985f3d7ee6e",
@@ -2190,7 +2137,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-04T05:01:28.144Z"
+    "last_seen_at": "2026-12-05T13:03:21.149Z"
   },
   {
     "id": "f7bae076de7e5afd",
@@ -2222,7 +2169,7 @@
     "district": "Adlershof",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-04T05:01:28.144Z"
+    "last_seen_at": "2026-12-05T13:03:21.149Z"
   },
   {
     "id": "80037aac87216300",
@@ -2253,7 +2200,7 @@
     "district": "Niederschöneweide",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-04T05:01:28.144Z"
+    "last_seen_at": "2026-12-05T13:03:21.149Z"
   },
   {
     "id": "e6a44fe42db0b34c",
@@ -2292,7 +2239,7 @@
     "lat": 52.4388584,
     "lng": 13.5498617,
     "is_mock": false,
-    "last_seen_at": "2026-12-04T05:01:28.144Z"
+    "last_seen_at": "2026-12-05T13:03:21.149Z"
   },
   {
     "id": "884a478c34e83f3c",
@@ -2327,7 +2274,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-04T05:01:28.144Z"
+    "last_seen_at": "2026-12-05T13:03:21.149Z"
   },
   {
     "id": "a2ce89d526446274",
@@ -2366,7 +2313,7 @@
     "lat": 52.451918,
     "lng": 13.5333431,
     "is_mock": false,
-    "last_seen_at": "2026-12-04T05:01:28.144Z"
+    "last_seen_at": "2026-12-05T13:03:21.149Z"
   },
   {
     "id": "ef84dde8ef5096de",
@@ -2443,7 +2390,7 @@
     "lat": 52.4103865,
     "lng": 13.5592904,
     "is_mock": false,
-    "last_seen_at": "2026-12-04T05:01:28.144Z"
+    "last_seen_at": "2026-12-05T13:03:21.149Z"
   },
   {
     "id": "4fa55c3bd05b0b8e",
@@ -2478,7 +2425,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-04T05:01:28.144Z"
+    "last_seen_at": "2026-12-05T13:03:21.149Z"
   },
   {
     "id": "cea129619d5deb53",
@@ -2544,7 +2491,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-04T05:01:28.144Z"
+    "last_seen_at": "2026-12-05T13:03:21.149Z"
   },
   {
     "id": "04143bd93a672f8f",
@@ -2578,7 +2525,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-04T05:01:28.144Z"
+    "last_seen_at": "2026-12-05T13:03:21.149Z"
   },
   {
     "id": "6b2cd87221aad713",
@@ -2775,6 +2722,84 @@
     "last_seen_at": "2026-12-03T03:31:46.756Z"
   },
   {
+    "id": "0f00fad2c873be99",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=296735&ls=40&c=13&date_start=27.11.2026",
+    "title": "„Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal",
+    "published_at": "2026-11-27T13:35:12.621Z",
+    "ingested_at": "2026-11-27T13:35:12.621Z",
+    "raw_excerpt": "CCB Fotoclub Berlin Treptow / Montage Pressestelle TK „Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal Ausstellungen Termin: 04.12.2026 12:00 - 17:00 Uhr Veranstaltungsort: Galerie Rathaus Johannisthal in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 4. Dezember um 12:00 in Galerie Rathaus Johannisthal.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-04T11:00:00.000Z",
+    "event_end_at": "2026-12-04T16:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-04T05:01:28.144Z",
+    "venue": "Galerie Rathaus Johannisthal",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=296735"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Johannisthal",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "is_mock": false
+  },
+  {
+    "id": "939bb323178d7105",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=293752&ls=40&c=13&date_start=27.11.2026",
+    "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
+    "published_at": "2026-11-27T13:35:12.619Z",
+    "ingested_at": "2026-11-27T13:35:12.619Z",
+    "raw_excerpt": "Dokumentationszentrum NS-Zwangsarbeit Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken Ausstellungen Termin: 04.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 4. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-04T09:00:00.000Z",
+    "event_end_at": "2026-12-04T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-04T05:01:28.144Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=293752"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
+  },
+  {
     "id": "a7f79b73d0f8a294",
     "source_id": "bezirksamt-tk",
     "source": "Bezirksamt Treptow-Köpenick",
@@ -2880,6 +2905,86 @@
     "addresses": [],
     "is_mock": false,
     "last_seen_at": "2026-12-01T22:20:55.175Z"
+  },
+  {
+    "id": "fa397937ff6051b2",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=292876&ls=40&c=13&date_start=26.11.2026",
+    "title": "„Vielfalt sichtbar machen“: Ausstellung über Frauen und queere Personen im Ehrenamt",
+    "published_at": "2026-11-26T13:39:06.830Z",
+    "ingested_at": "2026-11-26T13:39:06.830Z",
+    "raw_excerpt": "„Vielfalt sichtbar machen“: Ausstellung über Frauen und queere Personen im Ehrenamt Ausstellungen Frauen Kunst, Kultur Termin: 04.12.2026 08:00 Uhr Veranstaltungsort: Rathaus Treptow in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 4. Dezember um 08:00 in Rathaus Treptow.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung",
+      "verwaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-04T07:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-04T05:01:28.144Z",
+    "venue": "Rathaus Treptow",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=292876"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4830803,
+    "lng": 13.4809153,
+    "is_mock": false
+  },
+  {
+    "id": "393b5d41e86ca386",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=295565&ls=40&c=13&date_start=26.11.2026",
+    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
+    "published_at": "2026-11-26T13:39:06.830Z",
+    "ingested_at": "2026-11-26T13:39:06.830Z",
+    "raw_excerpt": "dznsza Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen Ausstellungen Termin: 04.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 4. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-04T09:00:00.000Z",
+    "event_end_at": "2026-12-04T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-04T05:01:28.144Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=295565"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
   },
   {
     "id": "718f3e0498d05a81",
@@ -9306,121 +9411,6 @@
     "geocode_precision": "address",
     "lat": 52.4559155,
     "lng": 13.5970528,
-    "is_mock": false,
-    "last_seen_at": "2026-11-09T12:38:36.675Z"
-  },
-  {
-    "id": "ef7bb882d295bf2d",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1735285.php",
-    "title": "Weiterer Abschnitt für den Radverkehr entlang der Bundesstraße B 96a fertiggestellt – Bezirksamt lädt zum gemeinsamen Anradeln am 11. November ein",
-    "published_at": "2026-11-05T11:04:00.000Z",
-    "ingested_at": "2026-11-05T11:58:50.455Z",
-    "raw_excerpt": "Das Bezirksamt Treptow-Köpenick lädt am Mittwoch, dem 11. November 2026, zum gemeinsamen Anradeln eines weiteren Abschnitts der Radverkehrsanlage entlang der Bundesstraße B 96a ein. Der Abschnitt zwischen „Am Treptower Park/ Ecke Rethelstraße“ und „Köpenicker Landstraße/ Ecke Trojanstraße“ wird planmäßig fertiggestellt. Treffpunkt ist um 13:00 Uhr in der Köpenicker Landstraße 48. Von dort aus wird der neu fertiggestellte Abschnitt gemeinsam mit dem Fahrrad erkundet.",
-    "ai_summary": "Das Bezirksamt Treptow-Köpenick lädt zum gemeinsamen Anradeln eines neu fertiggestellten Abschnitts der Radverkehrsanlage entlang der B 96a am 11. November 2026 ein, der zwischen \"Am Treptower Park/ Ecke Rethelstraße\" und \"Köpenicker Landstraße/ Ecke Trojanstraße\" liegt.",
-    "tags": [
-      "verwaltung",
-      "verkehr",
-      "infrastruktur",
-      "veranstaltung"
-    ],
-    "location": "Köpenicker Landstraße 48",
-    "location_relevant": true,
-    "local_relevance_score": 0.8,
-    "political_relevance_score": 0.6,
-    "election_relevant": false,
-    "ai_reasoning": "Die Veranstaltung betrifft die Infrastruktur und den Verkehr innerhalb des Bezirks Treptow-Köpenick und wird vom Bezirksamt organisiert.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1735285.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [
-      "Köpenicker Landstraße 48"
-    ],
-    "street": "Köpenicker Landstraße",
-    "summary_origin": "ai",
-    "enrichment_version": 2,
-    "geocode_precision": "address",
-    "lat": 52.4789077,
-    "lng": 13.4762342,
-    "is_mock": false,
-    "last_seen_at": "2026-11-09T12:38:36.675Z"
-  },
-  {
-    "id": "cb7daa53ee3f8836",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1735440.php",
-    "title": "Gemeinsam für einen lebenswerten Karl-Kunger-Kiez: Bezirksamt und Initiativen laden zur Einweihung der Fahrradstraße Bouchéstraße und des Diagonalfilters am 14. November ein",
-    "published_at": "2026-11-05T11:00:00.000Z",
-    "ingested_at": "2026-11-09T12:38:39.070Z",
-    "raw_excerpt": "",
-    "ai_summary": "Offizielle Meldung des Bezirksamts Treptow-Köpenick. Details stehen in der Originalquelle.",
-    "tags": [
-      "verwaltung",
-      "verkehr"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1735440.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "is_mock": false
-  },
-  {
-    "id": "d542a812ef524b38",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1734935.php",
-    "title": "Einladung zum 29. Unternehmensstammtisch Gemeinwohl Treptow-Köpenick",
-    "published_at": "2026-11-04T14:19:00.000Z",
-    "ingested_at": "2026-11-05T11:58:50.455Z",
-    "raw_excerpt": "* Zeit: 17.11.2026, 17:00 Uhr * Ort: BVV-Saal im Rathaus Treptow (Neue Krugallee 4, 12435 Berlin) Zum Novembertermin trifft sich der Unternehmensstammtisch Gemeinwohl Treptow-Köpenick einmal anders: Gemeinsam besuchen die Teilnehmenden die 1. Beteiligungsveranstaltung zum Klimaanpassungskonzept Treptow-Köpenick, zu der das Bezirksamt einlädt. Starkregen, Hitze und Trockenheit stellen den Bezirk vor neue Herausforderungen.",
-    "ai_summary": "Der 29. Unternehmensstammtisch Gemeinwohl Treptow-Köpenick findet am 17. November 2026 im BVV-Saal des Rathauses Treptow statt und beinhaltet den Besuch der 1. Beteiligungsveranstaltung zum Klimaanpassungskonzept des Bezirks.",
-    "tags": [
-      "verwaltung",
-      "politik",
-      "veranstaltung",
-      "sonstiges"
-    ],
-    "location": "BVV-Saal im Rathaus Treptow (Neue Krugallee 4, 12435 Berlin)",
-    "location_relevant": true,
-    "local_relevance_score": 0.9,
-    "political_relevance_score": 0.8,
-    "election_relevant": false,
-    "ai_reasoning": "Der Stammtisch und die Beteiligungsveranstaltung zum Klimaanpassungskonzept finden im Rathaus Treptow statt und betreffen den gesamten Bezirk.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1734935.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [
-      "Neue Krugallee 4, 12435 Berlin"
-    ],
-    "street": "Neue Krugallee",
-    "summary_origin": "ai",
-    "enrichment_version": 2,
-    "geocode_precision": "address",
-    "lat": 52.4832869,
-    "lng": 13.4805847,
     "is_mock": false,
     "last_seen_at": "2026-11-09T12:38:36.675Z"
   }

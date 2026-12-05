@@ -1,5 +1,71 @@
 [
   {
+    "id": "47be9237cc73304c",
+    "source_id": "polizei-berlin",
+    "source": "Polizei Berlin",
+    "source_url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1748145.php",
+    "title": "Mit einem Fahrzeug auf eine Frau gefahren",
+    "published_at": "2026-12-05T12:24:00.000Z",
+    "ingested_at": "2026-12-05T13:03:21.629Z",
+    "raw_excerpt": "Ereignisort: Treptow-Köpenick",
+    "ai_summary": "Treptow-Köpenick",
+    "tags": [
+      "sicherheit"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Die Meldung nennt Treptow-Köpenick oder einen Ort im Köpenicker Kerngebiet.",
+    "source_refs": [
+      {
+        "name": "Polizei Berlin",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1748145.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
+    "id": "f7c111e49dbf2a49",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1747985.php",
+    "title": "Gemeinsam für ein klimaangepasstes Treptow-Köpenick: Rund 60 Menschen bringen ihre Ideen ein",
+    "published_at": "2026-12-04T14:38:00.000Z",
+    "ingested_at": "2026-12-05T13:03:22.073Z",
+    "raw_excerpt": "Online-Beteiligung noch bis zum 3. Januar 2027 möglich Rund 60 Menschen aus dem Bezirk und Vertreterinnen und Vertreter von Initiativen, Vereinen und Einrichtungen sind am 17. November 2026 zur öffentlichen Auftaktveranstaltung für das Klimaanpassungskonzept Treptow-Köpenick ins Rathaus Treptow gekommen. Wer nicht dabei sein konnte, kann Erfahrungen und Ideen noch bis zum 3.",
+    "ai_summary": "Online-Beteiligung noch bis zum 3. Januar 2027 möglich Rund 60 Menschen aus dem Bezirk und Vertreterinnen und Vertreter von Initiativen, Vereinen und Einrichtungen sind am 17. November 2026 zur öffentlichen Auftaktveranstaltung für das Klimaanpassungskonzept Treptow-Köpenick ins Rathaus Treptow gekommen. Wer nicht dabei sein konnte, kann Erfahrungen und Ideen noch bis zum 3.",
+    "tags": [
+      "verwaltung"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1747985.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
     "id": "fbdd280483207e3a",
     "source_id": "berlin-events",
     "source": "Berlin.de Veranstaltungskalender",
@@ -634,6 +700,44 @@
     "is_mock": false
   },
   {
+    "id": "fcba7165c56049b8",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1747261.php",
+    "title": "Lichterfest im Bezirk: Treptow-Köpenick feiert Chanukka",
+    "published_at": "2026-12-03T12:50:00.000Z",
+    "ingested_at": "2026-12-05T13:03:22.074Z",
+    "raw_excerpt": "Zwei Chanukka-Leuchter, ein Familiennachmittag und Musik * Zeit: Sonntag, 6. Dezember 2026, 14:00 bis 18:00 Uhr * Ort: Kulturzentrum Alte Schule, Dörpfeldstraße 54–56, 12489 Berlin Am Abend des 4. Dezember beginnt Chanukka, das jüdische Lichterfest, das acht Tage dauert. Es erinnert an die Wiedereinweihung des Tempels in Jerusalem im Jahr 164 v. u. Z. nach dem erfolgreichen Aufstand der Makkabäer gegen die Fremdherrschaft.",
+    "ai_summary": "Zwei Chanukka-Leuchter, ein Familiennachmittag und Musik * Zeit: Sonntag, 6. Dezember 2026, 14:00 bis 18:00 Uhr * Ort: Kulturzentrum Alte Schule, Dörpfeldstraße 54–56, 12489 Berlin Am Abend des 4. Dezember beginnt Chanukka, das jüdische Lichterfest, das acht Tage dauert. Es erinnert an die Wiedereinweihung des Tempels in Jerusalem im Jahr 164 v. u. Z. nach dem erfolgreichen Aufstand der Makkabäer gegen die Fremdherrschaft.",
+    "tags": [
+      "verwaltung",
+      "verkehr",
+      "infrastruktur"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1747261.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [
+      "Dörpfeldstraße 54"
+    ],
+    "street": "Dörpfeldstraße",
+    "geocode_precision": "address",
+    "lat": 52.4388584,
+    "lng": 13.5498617,
+    "is_mock": false
+  },
+  {
     "id": "411de86e7e9af954",
     "source_id": "bezirksamt-tk",
     "source": "Bezirksamt Treptow-Köpenick",
@@ -665,7 +769,8 @@
     "geocode_precision": "area",
     "lat": 52.4450491,
     "lng": 13.5754153,
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-05T13:03:21.149Z"
   },
   {
     "id": "03310f7e48777192",
@@ -851,7 +956,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-04T05:01:28.144Z"
+    "last_seen_at": "2026-12-05T13:03:21.149Z"
   },
   {
     "id": "d9a4fc277ae4ac75",
@@ -889,7 +994,7 @@
     "lat": 52.4561053,
     "lng": 13.5107802,
     "is_mock": false,
-    "last_seen_at": "2026-12-04T05:01:28.144Z"
+    "last_seen_at": "2026-12-05T13:03:21.149Z"
   },
   {
     "id": "9db21985f3d7ee6e",
@@ -924,7 +1029,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-04T05:01:28.144Z"
+    "last_seen_at": "2026-12-05T13:03:21.149Z"
   },
   {
     "id": "f7bae076de7e5afd",
@@ -956,7 +1061,7 @@
     "district": "Adlershof",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-04T05:01:28.144Z"
+    "last_seen_at": "2026-12-05T13:03:21.149Z"
   },
   {
     "id": "80037aac87216300",
@@ -987,7 +1092,7 @@
     "district": "Niederschöneweide",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-04T05:01:28.144Z"
+    "last_seen_at": "2026-12-05T13:03:21.149Z"
   },
   {
     "id": "e6a44fe42db0b34c",
@@ -1026,7 +1131,7 @@
     "lat": 52.4388584,
     "lng": 13.5498617,
     "is_mock": false,
-    "last_seen_at": "2026-12-04T05:01:28.144Z"
+    "last_seen_at": "2026-12-05T13:03:21.149Z"
   },
   {
     "id": "c67fa59cc378b8e2",
@@ -1299,6 +1404,6 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-04T05:01:28.144Z"
+    "last_seen_at": "2026-12-05T13:03:21.149Z"
   }
 ]
