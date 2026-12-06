@@ -36,7 +36,7 @@
     "lat": 52.451918,
     "lng": 13.5333431,
     "is_mock": false,
-    "last_seen_at": "2026-12-05T13:03:21.149Z"
+    "last_seen_at": "2026-12-06T12:59:50.004Z"
   },
   {
     "id": "ef84dde8ef5096de",
@@ -113,7 +113,7 @@
     "lat": 52.4103865,
     "lng": 13.5592904,
     "is_mock": false,
-    "last_seen_at": "2026-12-05T13:03:21.149Z"
+    "last_seen_at": "2026-12-06T12:59:50.004Z"
   },
   {
     "id": "4fa55c3bd05b0b8e",
@@ -148,7 +148,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-05T13:03:21.149Z"
+    "last_seen_at": "2026-12-06T12:59:50.004Z"
   },
   {
     "id": "cea129619d5deb53",
@@ -206,7 +206,7 @@
     "event_end_at": "2026-12-09T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-04T05:01:28.144Z",
+    "last_seen_at": "2026-12-06T12:59:50.004Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -244,7 +244,7 @@
     "event_end_at": "2026-12-09T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-04T05:01:28.144Z",
+    "last_seen_at": "2026-12-06T12:59:50.004Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -284,7 +284,7 @@
     "event_end_at": "2026-12-09T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-04T05:01:28.144Z",
+    "last_seen_at": "2026-12-06T12:59:50.004Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -324,7 +324,7 @@
     "event_end_at": "2026-12-09T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-04T05:01:28.144Z",
+    "last_seen_at": "2026-12-06T12:59:50.004Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -364,7 +364,7 @@
     "event_end_at": "2026-12-08T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-04T05:01:28.144Z",
+    "last_seen_at": "2026-12-06T12:59:50.004Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -402,7 +402,7 @@
     "event_end_at": "2026-12-08T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-04T05:01:28.144Z",
+    "last_seen_at": "2026-12-06T12:59:50.004Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -442,7 +442,7 @@
     "event_start_at": "2026-12-09T07:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-04T05:01:28.144Z",
+    "last_seen_at": "2026-12-06T12:59:50.004Z",
     "venue": "Rathaus Treptow",
     "source_refs": [
       {
@@ -482,7 +482,7 @@
     "event_end_at": "2026-12-08T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-04T05:01:28.144Z",
+    "last_seen_at": "2026-12-06T12:59:50.004Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -570,7 +570,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-05T13:03:21.149Z"
+    "last_seen_at": "2026-12-06T12:59:50.004Z"
   },
   {
     "id": "04143bd93a672f8f",
@@ -604,7 +604,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-05T13:03:21.149Z"
+    "last_seen_at": "2026-12-06T12:59:50.004Z"
   },
   {
     "id": "6b2cd87221aad713",
@@ -752,7 +752,7 @@
     "event_start_at": "2026-12-08T07:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-04T05:01:28.144Z",
+    "last_seen_at": "2026-12-06T12:59:50.004Z",
     "venue": "Rathaus Treptow",
     "source_refs": [
       {
@@ -792,7 +792,7 @@
     "event_start_at": "2026-12-07T07:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-04T05:01:28.144Z",
+    "last_seen_at": "2026-12-06T12:59:50.004Z",
     "venue": "Rathaus Treptow",
     "source_refs": [
       {
@@ -832,7 +832,7 @@
     "event_end_at": "2026-12-07T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-04T05:01:28.144Z",
+    "last_seen_at": "2026-12-06T12:59:50.004Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -872,7 +872,7 @@
     "event_end_at": "2026-12-06T14:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-04T05:01:28.144Z",
+    "last_seen_at": "2026-12-06T12:59:50.004Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -912,7 +912,7 @@
     "event_end_at": "2026-12-06T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-04T05:01:28.144Z",
+    "last_seen_at": "2026-12-06T12:59:50.004Z",
     "venue": "Offenes Atelier",
     "source_refs": [
       {
@@ -950,7 +950,7 @@
     "event_end_at": "2026-12-06T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-04T05:01:28.144Z",
+    "last_seen_at": "2026-12-06T12:59:50.004Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -990,7 +990,7 @@
     "event_end_at": "2026-12-06T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-04T05:01:28.144Z",
+    "last_seen_at": "2026-12-06T12:59:50.004Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -1140,7 +1140,7 @@
     "event_start_at": "2026-12-06T07:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-04T05:01:28.144Z",
+    "last_seen_at": "2026-12-06T12:59:50.004Z",
     "venue": "Rathaus Treptow",
     "source_refs": [
       {

@@ -1,27 +1,27 @@
 {
-  "last_run": "2026-12-05T13:03:21.149Z",
+  "last_run": "2026-12-06T12:59:50.004Z",
   "sources": {
     "polizei-berlin": {
       "status": "ok",
-      "parsed": 6,
+      "parsed": 7,
       "raw_items": 50,
-      "last_success_at": "2026-12-05T13:03:21.149Z",
-      "fetched": 1
+      "last_success_at": "2026-12-06T12:59:50.004Z",
+      "fetched": 2
     },
     "berlin-events": {
-      "status": "error",
-      "error": "Fetch failed 429 for https://www.berlin.de/land/kalender/index.php?c=13&suchmaske=",
-      "parsed": 0,
-      "raw_items": 0,
-      "last_success_at": "2026-12-04T05:01:28.144Z",
-      "fetched": 0
+      "status": "warning",
+      "error": "Kalender auf fünf Quellseiten begrenzt",
+      "parsed": 50,
+      "raw_items": 50,
+      "last_success_at": "2026-12-06T12:59:50.004Z",
+      "fetched": 10
     },
     "bezirksamt-tk": {
       "status": "ok",
       "parsed": 10,
       "raw_items": 10,
-      "last_success_at": "2026-12-05T13:03:21.149Z",
-      "fetched": 2
+      "last_success_at": "2026-12-06T12:59:50.004Z",
+      "fetched": 0
     },
     "bvv-tk": {
       "status": "skipped",
@@ -44,10 +44,10 @@
       "fetched": 0
     }
   },
-  "new_entries": 3,
+  "new_entries": 12,
   "dry_run": false,
   "ai_status": "error",
   "ai_error": "Gemini gemini-2.5-flash: HTTP 402",
   "total_entries": 250,
-  "archived_entries": 3
+  "archived_entries": 12
 }
