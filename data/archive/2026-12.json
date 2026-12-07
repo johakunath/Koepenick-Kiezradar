@@ -1,5 +1,68 @@
 [
   {
+    "id": "e50bbfe66bdd0e64",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1748350.php",
+    "title": "Bauarbeiten in der Lohmühlenstraße in Alt-Treptow dauern voraussichtlich bis Ende März 2027 an",
+    "published_at": "2026-12-07T09:05:00.000Z",
+    "ingested_at": "2026-12-07T14:52:14.562Z",
+    "raw_excerpt": "Die Bauarbeiten in der Lohmühlenstraße in Alt-Treptow verzögern sich aufgrund der unbeständigen Witterung und werden voraussichtlich bis Ende März 2027 andauern. Das Straßen- und Grünflächenamt baut seit Oktober 2026 den nördlichen Gehweg in der Lohmühlenstraße zwischen der Kiefholzstraße und Karl-Kunger-Straße um.",
+    "ai_summary": "Die Bauarbeiten in der Lohmühlenstraße in Alt-Treptow verzögern sich aufgrund der unbeständigen Witterung und werden voraussichtlich bis Ende März 2027 andauern. Das Straßen- und Grünflächenamt baut seit Oktober 2026 den nördlichen Gehweg in der Lohmühlenstraße zwischen der Kiefholzstraße und Karl-Kunger-Straße um.",
+    "tags": [
+      "verwaltung",
+      "verkehr",
+      "infrastruktur"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1748350.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "a150f221d6c46180",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1748313.php",
+    "title": "Denkmalgerechte Sanierung des Löwenbrunnens auf dem Markplatz Adlershof dauert an – geplante Fertigstellung im Frühjahr 2027",
+    "published_at": "2026-12-07T08:16:00.000Z",
+    "ingested_at": "2026-12-07T14:52:14.563Z",
+    "raw_excerpt": "Der Löwenbrunnen auf dem Marktplatz Adlershof wird derzeit denkmalgerecht instandgesetzt. Die Arbeiten können voraussichtlich erst im Frühjahr 2027 fertiggestellt werden. Das Bezirksamt geht weiterhin davon aus, dass der Löwenbrunnen zum Start der nächsten Brunnensaison, in der Regel im April, wieder in Betrieb gehen kann.",
+    "ai_summary": "Der Löwenbrunnen auf dem Marktplatz Adlershof wird derzeit denkmalgerecht instandgesetzt. Die Arbeiten können voraussichtlich erst im Frühjahr 2027 fertiggestellt werden. Das Bezirksamt geht weiterhin davon aus, dass der Löwenbrunnen zum Start der nächsten Brunnensaison, in der Regel im April, wieder in Betrieb gehen kann.",
+    "tags": [
+      "verwaltung",
+      "infrastruktur"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1748313.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Adlershof",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
     "id": "98ff5d782c962a23",
     "source_id": "berlin-events",
     "source": "Berlin.de Veranstaltungskalender",
@@ -427,7 +490,8 @@
     "geocode_precision": "area",
     "lat": 52.4450491,
     "lng": 13.5754153,
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-07T14:52:12.636Z"
   },
   {
     "id": "e7566733a2a2191e",
@@ -460,7 +524,8 @@
     "geocode_precision": "area",
     "lat": 52.4450491,
     "lng": 13.5754153,
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-07T14:52:12.636Z"
   },
   {
     "id": "47be9237cc73304c",
@@ -527,7 +592,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-06T12:59:50.004Z"
+    "last_seen_at": "2026-12-07T14:52:12.636Z"
   },
   {
     "id": "fbdd280483207e3a",
@@ -1200,7 +1265,7 @@
     "lat": 52.4388584,
     "lng": 13.5498617,
     "is_mock": false,
-    "last_seen_at": "2026-12-06T12:59:50.004Z"
+    "last_seen_at": "2026-12-07T14:52:12.636Z"
   },
   {
     "id": "411de86e7e9af954",
@@ -1235,7 +1300,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-06T12:59:50.004Z"
+    "last_seen_at": "2026-12-07T14:52:12.636Z"
   },
   {
     "id": "03310f7e48777192",
@@ -1421,7 +1486,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-06T12:59:50.004Z"
+    "last_seen_at": "2026-12-07T14:52:12.636Z"
   },
   {
     "id": "d9a4fc277ae4ac75",
@@ -1459,7 +1524,7 @@
     "lat": 52.4561053,
     "lng": 13.5107802,
     "is_mock": false,
-    "last_seen_at": "2026-12-06T12:59:50.004Z"
+    "last_seen_at": "2026-12-07T14:52:12.636Z"
   },
   {
     "id": "9db21985f3d7ee6e",
@@ -1494,7 +1559,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-06T12:59:50.004Z"
+    "last_seen_at": "2026-12-07T14:52:12.636Z"
   },
   {
     "id": "f7bae076de7e5afd",
@@ -1526,7 +1591,7 @@
     "district": "Adlershof",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-06T12:59:50.004Z"
+    "last_seen_at": "2026-12-07T14:52:12.636Z"
   },
   {
     "id": "80037aac87216300",
@@ -1557,7 +1622,7 @@
     "district": "Niederschöneweide",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-06T12:59:50.004Z"
+    "last_seen_at": "2026-12-07T14:52:12.636Z"
   },
   {
     "id": "e6a44fe42db0b34c",
@@ -1596,7 +1661,7 @@
     "lat": 52.4388584,
     "lng": 13.5498617,
     "is_mock": false,
-    "last_seen_at": "2026-12-06T12:59:50.004Z"
+    "last_seen_at": "2026-12-07T14:52:12.636Z"
   },
   {
     "id": "c67fa59cc378b8e2",
@@ -1740,7 +1805,7 @@
     "event_start_at": "2026-12-08T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-06T12:59:50.004Z",
+    "last_seen_at": "2026-12-07T14:52:12.636Z",
     "venue": "Kulturhaus Baumschulenweg",
     "source_refs": [
       {
@@ -1869,6 +1934,6 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-06T12:59:50.004Z"
+    "last_seen_at": "2026-12-07T14:52:12.636Z"
   }
 ]
