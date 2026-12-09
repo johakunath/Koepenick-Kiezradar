@@ -206,7 +206,7 @@
     "event_end_at": "2026-12-09T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-08T15:16:00.238Z",
+    "last_seen_at": "2026-12-09T17:43:07.847Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -244,7 +244,7 @@
     "event_end_at": "2026-12-09T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-08T15:16:00.238Z",
+    "last_seen_at": "2026-12-09T17:43:07.847Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -284,7 +284,7 @@
     "event_end_at": "2026-12-09T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-08T15:16:00.238Z",
+    "last_seen_at": "2026-12-09T17:43:07.847Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -324,7 +324,7 @@
     "event_end_at": "2026-12-09T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-08T15:16:00.238Z",
+    "last_seen_at": "2026-12-09T17:43:07.847Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -442,7 +442,7 @@
     "event_start_at": "2026-12-09T07:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-08T15:16:00.238Z",
+    "last_seen_at": "2026-12-09T17:43:07.847Z",
     "venue": "Rathaus Treptow",
     "source_refs": [
       {
@@ -646,7 +646,7 @@
     "lat": 52.4404695,
     "lng": 13.5834052,
     "is_mock": false,
-    "last_seen_at": "2026-12-07T14:52:12.636Z"
+    "last_seen_at": "2026-12-09T17:43:07.847Z"
   },
   {
     "id": "c06d83d5a8a0fb29",
@@ -688,7 +688,7 @@
     "lat": 52.4548956,
     "lng": 13.5775286,
     "is_mock": false,
-    "last_seen_at": "2026-12-07T14:52:12.636Z"
+    "last_seen_at": "2026-12-09T17:43:07.847Z"
   },
   {
     "id": "046b310df87e65b2",
@@ -726,7 +726,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-07T14:52:12.636Z"
+    "last_seen_at": "2026-12-09T17:43:07.847Z"
   },
   {
     "id": "d938bf0d13ac9511",
