@@ -36,7 +36,7 @@
     "lat": 52.451918,
     "lng": 13.5333431,
     "is_mock": false,
-    "last_seen_at": "2026-12-06T12:59:50.004Z"
+    "last_seen_at": "2026-12-11T20:34:11.274Z"
   },
   {
     "id": "ef84dde8ef5096de",
@@ -113,7 +113,7 @@
     "lat": 52.4103865,
     "lng": 13.5592904,
     "is_mock": false,
-    "last_seen_at": "2026-12-06T12:59:50.004Z"
+    "last_seen_at": "2026-12-11T20:34:11.274Z"
   },
   {
     "id": "4fa55c3bd05b0b8e",
@@ -180,7 +180,7 @@
     "district": "Oberschöneweide",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-04T05:01:28.144Z"
+    "last_seen_at": "2026-12-11T20:34:11.274Z"
   },
   {
     "id": "847976ebc04f0de7",
@@ -1037,7 +1037,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-04T05:01:28.144Z"
+    "last_seen_at": "2026-12-11T20:34:11.274Z"
   },
   {
     "id": "1866470bf84bc607",
@@ -1076,7 +1076,7 @@
     "lat": 52.4032966,
     "lng": 13.5286859,
     "is_mock": false,
-    "last_seen_at": "2026-12-03T03:31:46.756Z"
+    "last_seen_at": "2026-12-11T20:34:11.274Z"
   },
   {
     "id": "ce872f33098320dc",
@@ -1429,7 +1429,37 @@
     "lat": 52.4020992,
     "lng": 13.5648215,
     "is_mock": false,
-    "last_seen_at": "2026-12-01T22:20:55.175Z"
+    "last_seen_at": "2026-12-11T20:34:11.274Z"
+  },
+  {
+    "id": "7fcce511a381436f",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1744420.php",
+    "title": "Mobile Beratung des FamilienServiceBüros im Dezember 2026",
+    "published_at": "2026-11-27T11:00:00.000Z",
+    "ingested_at": "2026-12-11T20:34:14.834Z",
+    "raw_excerpt": "",
+    "ai_summary": "Offizielle Meldung des Bezirksamts Treptow-Köpenick. Details stehen in der Originalquelle.",
+    "tags": [
+      "verwaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1744420.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "is_mock": false
   },
   {
     "id": "6efbfa6b84e856a2",
@@ -1497,7 +1527,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-01T22:20:55.175Z"
+    "last_seen_at": "2026-12-11T20:34:11.274Z"
   },
   {
     "id": "fa397937ff6051b2",
@@ -1962,7 +1992,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-01T22:20:55.175Z"
+    "last_seen_at": "2026-12-11T20:34:11.274Z"
   },
   {
     "id": "badd938a331f802d",
@@ -1994,7 +2024,7 @@
     "district": "Bohnsdorf",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-01T22:20:55.175Z"
+    "last_seen_at": "2026-12-11T20:34:11.274Z"
   },
   {
     "id": "2c054a5085d91d38",
@@ -2062,7 +2092,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-11-30T15:00:57.026Z"
+    "last_seen_at": "2026-12-11T20:34:11.274Z"
   },
   {
     "id": "bf4073b5f46c8d74",
@@ -2093,7 +2123,7 @@
     "district": "Altglienicke",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-12-11T20:34:11.274Z"
   },
   {
     "id": "48f9e9da4bb9df98",
@@ -2132,7 +2162,7 @@
     "lat": 52.4830517,
     "lng": 13.5890981,
     "is_mock": false,
-    "last_seen_at": "2026-11-29T13:03:11.574Z"
+    "last_seen_at": "2026-12-11T20:34:11.274Z"
   },
   {
     "id": "b93f03c918f5448b",
@@ -2165,7 +2195,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-11-27T13:35:09.666Z"
+    "last_seen_at": "2026-12-11T20:34:11.274Z"
   },
   {
     "id": "3789018901bfb565",
