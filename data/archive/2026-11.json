@@ -36,7 +36,7 @@
     "lat": 52.451918,
     "lng": 13.5333431,
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "ef84dde8ef5096de",
@@ -113,7 +113,7 @@
     "lat": 52.4103865,
     "lng": 13.5592904,
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "4fa55c3bd05b0b8e",
@@ -180,7 +180,7 @@
     "district": "Oberschöneweide",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "847976ebc04f0de7",
@@ -646,7 +646,7 @@
     "lat": 52.4404695,
     "lng": 13.5834052,
     "is_mock": false,
-    "last_seen_at": "2026-12-10T19:21:01.366Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "c06d83d5a8a0fb29",
@@ -688,7 +688,7 @@
     "lat": 52.4548956,
     "lng": 13.5775286,
     "is_mock": false,
-    "last_seen_at": "2026-12-10T19:21:01.366Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "046b310df87e65b2",
@@ -726,7 +726,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-10T19:21:01.366Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "d938bf0d13ac9511",
@@ -1037,7 +1037,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "1866470bf84bc607",
@@ -1076,7 +1076,7 @@
     "lat": 52.4032966,
     "lng": 13.5286859,
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "ce872f33098320dc",
@@ -1429,7 +1429,7 @@
     "lat": 52.4020992,
     "lng": 13.5648215,
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "7fcce511a381436f",
@@ -1459,7 +1459,8 @@
     "alias_ids": [],
     "district": "Treptow",
     "addresses": [],
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "6efbfa6b84e856a2",
@@ -1527,7 +1528,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "fa397937ff6051b2",
@@ -1992,7 +1993,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "badd938a331f802d",
@@ -2024,7 +2025,7 @@
     "district": "Bohnsdorf",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "2c054a5085d91d38",
@@ -2092,7 +2093,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "bf4073b5f46c8d74",
@@ -2123,7 +2124,7 @@
     "district": "Altglienicke",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "48f9e9da4bb9df98",
@@ -2162,7 +2163,7 @@
     "lat": 52.4830517,
     "lng": 13.5890981,
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "b93f03c918f5448b",
@@ -2195,7 +2196,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "3789018901bfb565",

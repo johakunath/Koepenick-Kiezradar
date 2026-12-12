@@ -1,5 +1,75 @@
 [
   {
+    "id": "4d24a1a7e81582bc",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_54_3957_4020_online.pdf?ts=1796966745#page=22",
+    "title": "Sicherheits- und Rettungskräfte vorzuhalten. Wegen der örtlichen Gegebenheiten",
+    "published_at": "2026-12-12T19:22:02.457Z",
+    "ingested_at": "2026-12-12T19:22:02.457Z",
+    "raw_excerpt": "heits- und Rettungskräfte vorzuhalten. Wegen der örtlichen Gegebenheiten (größtenteils geschlossene Altstadtbebauung) sind diese Wege und Routen für die sichere Zu- und Abfahrt (Rettungswege) unbedingt vorzusehen und frei zu halten. Hierzu ist die unter I. und II. verfügte Einschränkung des Gemeinge",
+    "ai_summary": "heits- und Rettungskräfte vorzuhalten. Wegen der örtlichen Gegebenheiten (größtenteils geschlossene Altstadtbebauung) sind diese Wege und Routen für die sichere Zu- und Abfahrt (Rettungswege) unbedingt vorzusehen und frei zu halten. Hierzu ist die unter I. und II. verfügte Einschränkung des Gemeinge",
+    "tags": [
+      "infrastruktur"
+    ],
+    "location": "Altstadt Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 22).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_54_3957_4020_online.pdf?ts=1796966745",
+    "pdf_page": 22,
+    "pdf_excerpt": "heits- und Rettungskräfte vorzuhalten. Wegen der örtlichen Gegebenheiten (größtenteils geschlossene Altstadtbebauung) sind diese Wege und Routen für die sichere Zu- und Abfahrt (Rettungswege) unbedingt vorzusehen und frei zu halten. Hierzu ist die unter I. und II. verfügte Einschränkung des Gemeinge",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_54_3957_4020_online.pdf?ts=1796966745"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Altstadt Köpenick",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4466938,
+    "lng": 13.5769665,
+    "is_mock": false
+  },
+  {
+    "id": "88f419d91532e03d",
+    "source_id": "polizei-berlin",
+    "source": "Polizei Berlin",
+    "source_url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1750854.php",
+    "title": "Senior in Wohnung überfallen und beraubt",
+    "published_at": "2026-12-12T11:36:00.000Z",
+    "ingested_at": "2026-12-12T19:21:54.155Z",
+    "raw_excerpt": "Ereignisort: Treptow-Köpenick",
+    "ai_summary": "Treptow-Köpenick",
+    "tags": [
+      "sicherheit"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Die Meldung nennt Treptow-Köpenick oder einen Ort im Köpenicker Kerngebiet.",
+    "source_refs": [
+      {
+        "name": "Polizei Berlin",
+        "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1750854.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
     "id": "f2822edbe11a09e4",
     "source_id": "berlin-events",
     "source": "Berlin.de Veranstaltungskalender",
@@ -310,7 +380,8 @@
     "geocode_precision": "area",
     "lat": 52.4450491,
     "lng": 13.5754153,
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "87fa63865bb4034d",
@@ -340,7 +411,8 @@
     "alias_ids": [],
     "district": "Treptow",
     "addresses": [],
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "e09d5d929089698e",
@@ -576,7 +648,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "f7e0e52c82f39ab5",
@@ -847,7 +919,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "4c4ddfa31fb8aeca",
@@ -1200,7 +1272,7 @@
     "lat": 52.445424,
     "lng": 13.5933567,
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "afdf58e18cb20713",
@@ -1234,7 +1306,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "e50bbfe66bdd0e64",
@@ -1267,7 +1339,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "a150f221d6c46180",
@@ -1299,7 +1371,7 @@
     "district": "Adlershof",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "98ff5d782c962a23",
@@ -1642,7 +1714,7 @@
     "event_end_at": "2026-12-13T19:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-12T19:21:53.528Z",
     "venue": "Schlossinsel Köpenick",
     "source_refs": [
       {
@@ -1730,7 +1802,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "e7566733a2a2191e",
@@ -1764,7 +1836,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "47be9237cc73304c",
@@ -1831,7 +1903,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "fbdd280483207e3a",
@@ -1857,7 +1929,7 @@
     "event_end_at": "2026-12-13T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-12T19:21:53.528Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -1897,7 +1969,7 @@
     "event_end_at": "2026-12-13T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-12T19:21:53.528Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -1937,7 +2009,7 @@
     "event_end_at": "2026-12-13T16:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-12T19:21:53.528Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -1977,7 +2049,7 @@
     "event_start_at": "2026-12-12T15:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-10T19:21:01.366Z",
+    "last_seen_at": "2026-12-12T19:21:53.528Z",
     "venue": "Verklärungskirche Adlershof",
     "source_refs": [
       {
@@ -2016,7 +2088,7 @@
     "event_start_at": "2026-12-12T15:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-12T19:21:53.528Z",
     "venue": "ABC Hirschgarten",
     "source_refs": [
       {
@@ -2056,7 +2128,7 @@
     "event_end_at": "2026-12-12T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-12T19:21:53.528Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -2094,7 +2166,7 @@
     "event_end_at": "2026-12-12T21:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-12T19:21:53.528Z",
     "venue": "Schlossinsel Köpenick",
     "source_refs": [
       {
@@ -2134,7 +2206,7 @@
     "event_end_at": "2026-12-12T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-12T19:21:53.528Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -2174,7 +2246,7 @@
     "event_end_at": "2026-12-12T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-12T19:21:53.528Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -2504,7 +2576,7 @@
     "lat": 52.4388584,
     "lng": 13.5498617,
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "411de86e7e9af954",
@@ -2539,7 +2611,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "03310f7e48777192",
@@ -2725,7 +2797,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "d9a4fc277ae4ac75",
@@ -2763,7 +2835,7 @@
     "lat": 52.4561053,
     "lng": 13.5107802,
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "9db21985f3d7ee6e",
@@ -2830,7 +2902,7 @@
     "district": "Adlershof",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "80037aac87216300",
@@ -2861,7 +2933,7 @@
     "district": "Niederschöneweide",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "e6a44fe42db0b34c",
@@ -2900,7 +2972,7 @@
     "lat": 52.4388584,
     "lng": 13.5498617,
     "is_mock": false,
-    "last_seen_at": "2026-12-11T20:34:11.274Z"
+    "last_seen_at": "2026-12-12T19:21:53.528Z"
   },
   {
     "id": "c67fa59cc378b8e2",
