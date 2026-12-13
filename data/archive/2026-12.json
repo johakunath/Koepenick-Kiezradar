@@ -1,5 +1,43 @@
 [
   {
+    "id": "9ea3e04b523a9e48",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=296735&ls=30&c=13&date_start=13.12.2026",
+    "title": "„Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal",
+    "published_at": "2026-12-13T18:54:22.725Z",
+    "ingested_at": "2026-12-13T18:54:22.725Z",
+    "raw_excerpt": "CCB Fotoclub Berlin Treptow / Montage Pressestelle TK „Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal Ausstellungen Termin: 23.12.2026 12:00 - 19:00 Uhr Veranstaltungsort: Galerie Rathaus Johannisthal in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 23. Dezember um 12:00 in Galerie Rathaus Johannisthal.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-23T11:00:00.000Z",
+    "event_end_at": "2026-12-23T18:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-13T18:54:22.725Z",
+    "venue": "Galerie Rathaus Johannisthal",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=296735"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Johannisthal",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "is_mock": false
+  },
+  {
     "id": "4d24a1a7e81582bc",
     "source_id": "amtsblatt-berlin",
     "source": "Amtsblatt für Berlin",
@@ -67,7 +105,8 @@
     "geocode_precision": "area",
     "lat": 52.4450491,
     "lng": 13.5754153,
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-13T18:54:19.295Z"
   },
   {
     "id": "f2822edbe11a09e4",
@@ -93,7 +132,7 @@
     "event_end_at": "2026-12-23T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:14.397Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -133,7 +172,7 @@
     "event_end_at": "2026-12-22T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:14.396Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -173,7 +212,7 @@
     "event_end_at": "2026-12-22T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:14.396Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -211,7 +250,7 @@
     "event_end_at": "2026-12-22T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:14.396Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -251,7 +290,7 @@
     "event_end_at": "2026-12-23T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:14.396Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -291,7 +330,7 @@
     "event_end_at": "2026-12-21T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:14.395Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -331,7 +370,7 @@
     "event_end_at": "2026-12-22T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:14.395Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -381,7 +420,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-12T19:21:53.528Z"
+    "last_seen_at": "2026-12-13T18:54:19.295Z"
   },
   {
     "id": "87fa63865bb4034d",
@@ -412,7 +451,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-12T19:21:53.528Z"
+    "last_seen_at": "2026-12-13T18:54:19.295Z"
   },
   {
     "id": "e09d5d929089698e",
@@ -438,7 +477,7 @@
     "event_end_at": "2026-12-20T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Kulturhaus Baumschulenweg",
     "source_refs": [
       {
@@ -478,7 +517,7 @@
     "event_end_at": "2026-12-20T14:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -517,7 +556,7 @@
     "event_start_at": "2026-12-20T15:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Verklärungskirche Adlershof",
     "source_refs": [
       {
@@ -557,7 +596,7 @@
     "event_end_at": "2026-12-20T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -597,7 +636,7 @@
     "event_end_at": "2026-12-20T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -648,7 +687,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-12T19:21:53.528Z"
+    "last_seen_at": "2026-12-13T18:54:19.295Z"
   },
   {
     "id": "f7e0e52c82f39ab5",
@@ -674,7 +713,7 @@
     "event_end_at": "2026-12-19T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -712,7 +751,7 @@
     "event_end_at": "2026-12-19T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Kulturhaus Baumschulenweg",
     "source_refs": [
       {
@@ -752,7 +791,7 @@
     "event_end_at": "2026-12-19T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -792,7 +831,7 @@
     "event_end_at": "2026-12-19T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -832,7 +871,7 @@
     "event_end_at": "2026-12-18T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -872,7 +911,7 @@
     "event_end_at": "2026-12-18T16:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -919,7 +958,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-12T19:21:53.528Z"
+    "last_seen_at": "2026-12-13T18:54:19.295Z"
   },
   {
     "id": "4c4ddfa31fb8aeca",
@@ -945,7 +984,7 @@
     "event_end_at": "2026-12-18T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -985,7 +1024,7 @@
     "event_end_at": "2026-12-17T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -1024,7 +1063,7 @@
     "event_start_at": "2026-12-17T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Stefan- Heym- Bibliothek",
     "source_refs": [
       {
@@ -1064,7 +1103,7 @@
     "event_end_at": "2026-12-17T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -1102,7 +1141,7 @@
     "event_end_at": "2026-12-17T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -1142,7 +1181,7 @@
     "event_end_at": "2026-12-16T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -1180,7 +1219,7 @@
     "event_end_at": "2026-12-16T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -1220,7 +1259,7 @@
     "event_end_at": "2026-12-17T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -1272,7 +1311,7 @@
     "lat": 52.445424,
     "lng": 13.5933567,
     "is_mock": false,
-    "last_seen_at": "2026-12-12T19:21:53.528Z"
+    "last_seen_at": "2026-12-13T18:54:19.295Z"
   },
   {
     "id": "afdf58e18cb20713",
@@ -1306,7 +1345,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-12T19:21:53.528Z"
+    "last_seen_at": "2026-12-13T18:54:19.295Z"
   },
   {
     "id": "e50bbfe66bdd0e64",
@@ -1339,7 +1378,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-12T19:21:53.528Z"
+    "last_seen_at": "2026-12-13T18:54:19.295Z"
   },
   {
     "id": "a150f221d6c46180",
@@ -1371,7 +1410,7 @@
     "district": "Adlershof",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-12T19:21:53.528Z"
+    "last_seen_at": "2026-12-13T18:54:19.295Z"
   },
   {
     "id": "98ff5d782c962a23",
@@ -1397,7 +1436,7 @@
     "event_end_at": "2026-12-16T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -1437,7 +1476,7 @@
     "event_end_at": "2026-12-16T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -1476,7 +1515,7 @@
     "event_start_at": "2026-12-15T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Kulturhaus Baumschulenweg",
     "source_refs": [
       {
@@ -1516,7 +1555,7 @@
     "event_end_at": "2026-12-15T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -1556,7 +1595,7 @@
     "event_end_at": "2026-12-15T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -1594,7 +1633,7 @@
     "event_end_at": "2026-12-15T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -1634,7 +1673,7 @@
     "event_end_at": "2026-12-14T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -1674,7 +1713,7 @@
     "event_end_at": "2026-12-15T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -1714,7 +1753,7 @@
     "event_end_at": "2026-12-13T19:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-12T19:21:53.528Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Schlossinsel Köpenick",
     "source_refs": [
       {
@@ -1754,7 +1793,7 @@
     "event_end_at": "2026-12-13T14:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-11T20:34:11.274Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -1802,7 +1841,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-12T19:21:53.528Z"
+    "last_seen_at": "2026-12-13T18:54:19.295Z"
   },
   {
     "id": "e7566733a2a2191e",
@@ -1836,7 +1875,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-12T19:21:53.528Z"
+    "last_seen_at": "2026-12-13T18:54:19.295Z"
   },
   {
     "id": "47be9237cc73304c",
@@ -1903,7 +1942,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-12T19:21:53.528Z"
+    "last_seen_at": "2026-12-13T18:54:19.295Z"
   },
   {
     "id": "fbdd280483207e3a",
@@ -1929,7 +1968,7 @@
     "event_end_at": "2026-12-13T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-12T19:21:53.528Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -1969,7 +2008,7 @@
     "event_end_at": "2026-12-13T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-12T19:21:53.528Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -2009,7 +2048,7 @@
     "event_end_at": "2026-12-13T16:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-12T19:21:53.528Z",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -2576,7 +2615,7 @@
     "lat": 52.4388584,
     "lng": 13.5498617,
     "is_mock": false,
-    "last_seen_at": "2026-12-12T19:21:53.528Z"
+    "last_seen_at": "2026-12-13T18:54:19.295Z"
   },
   {
     "id": "411de86e7e9af954",
