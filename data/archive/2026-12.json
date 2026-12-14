@@ -1,5 +1,72 @@
 [
   {
+    "id": "132574a028f03ef0",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1751473.php",
+    "title": "Baumaßnahme am Wuhlewanderweg ruht und wird im Frühjahr 2027 fortgesetzt",
+    "published_at": "2026-12-14T14:36:00.000Z",
+    "ingested_at": "2026-12-14T20:32:43.285Z",
+    "raw_excerpt": "Das Straßen- und Grünflächenamt beseitigt aktuell Schäden auf dem Wuhlewanderweg zwischen Am Bahndamm und Hoppendorfer Straße. Aufgrund der niedrigen Temperaturen müssen die Arbeiten unterbrochen werden, bis wieder dauerhaft wieder mildere Witterungsbedingungen herrschen. Ab dem 5. Dezember 2026 wurden die Absperrungen abgebaut und werden innerhalb der Grünanlage bis zur Fortsetzung der Arbeiten sicher gelagert.",
+    "ai_summary": "Das Straßen- und Grünflächenamt beseitigt aktuell Schäden auf dem Wuhlewanderweg zwischen Am Bahndamm und Hoppendorfer Straße. Aufgrund der niedrigen Temperaturen müssen die Arbeiten unterbrochen werden, bis wieder dauerhaft wieder mildere Witterungsbedingungen herrschen. Ab dem 5. Dezember 2026 wurden die Absperrungen abgebaut und werden innerhalb der Grünanlage bis zur Fortsetzung der Arbeiten sicher gelagert.",
+    "tags": [
+      "verwaltung",
+      "verkehr",
+      "infrastruktur"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1751473.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "85f24f5ffba88647",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1750967.php",
+    "title": "Wuhletreff – Programmhighlights im Januar 2027",
+    "published_at": "2026-12-14T08:22:00.000Z",
+    "ingested_at": "2026-12-14T20:32:43.285Z",
+    "raw_excerpt": "Ein Ort der Begegnung – gefördert vom Bezirksamt Treptow-Köpenick Der Januar im Wuhletreff in Köpenick-Nord bietet wieder zahlreiche Gelegenheiten für Begegnung, Kultur und Bewegung. Die beliebte Begegnungsstätte lädt mit einem vielseitigen Programm insbesondere Seniorinnen und Senioren, aber auch andere interessierte Nachbar*innen herzlich ein. Hier eine Auswahl besonderer Veranstaltungen im Januar 2027: Montagscafé mit Thema: Nachbarschaftscafé Montag, 11.01.2027 / 14:30 Uhr / Beitrag:",
+    "ai_summary": "Ein Ort der Begegnung – gefördert vom Bezirksamt Treptow-Köpenick Der Januar im Wuhletreff in Köpenick-Nord bietet wieder zahlreiche Gelegenheiten für Begegnung, Kultur und Bewegung. Die beliebte Begegnungsstätte lädt mit einem vielseitigen Programm insbesondere Seniorinnen und Senioren, aber auch andere interessierte Nachbar*innen herzlich ein. Hier eine Auswahl besonderer Veranstaltungen im Januar 2027: Montagscafé mit Thema: Nachbarschaftscafé Montag, 11.01.2027 / 14:30 Uhr / Beitrag:",
+    "tags": [
+      "verwaltung",
+      "wahl"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.6,
+    "election_relevant": true,
+    "election_topic": "Wahl 2026",
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1750967.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
     "id": "9ea3e04b523a9e48",
     "source_id": "berlin-events",
     "source": "Berlin.de Veranstaltungskalender",
@@ -106,7 +173,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-13T18:54:19.295Z"
+    "last_seen_at": "2026-12-14T20:32:41.950Z"
   },
   {
     "id": "f2822edbe11a09e4",
@@ -420,7 +487,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-13T18:54:19.295Z"
+    "last_seen_at": "2026-12-14T20:32:41.950Z"
   },
   {
     "id": "87fa63865bb4034d",
@@ -451,7 +518,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-13T18:54:19.295Z"
+    "last_seen_at": "2026-12-14T20:32:41.950Z"
   },
   {
     "id": "e09d5d929089698e",
@@ -687,7 +754,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-13T18:54:19.295Z"
+    "last_seen_at": "2026-12-14T20:32:41.950Z"
   },
   {
     "id": "f7e0e52c82f39ab5",
@@ -958,7 +1025,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-13T18:54:19.295Z"
+    "last_seen_at": "2026-12-14T20:32:41.950Z"
   },
   {
     "id": "4c4ddfa31fb8aeca",
@@ -1311,7 +1378,7 @@
     "lat": 52.445424,
     "lng": 13.5933567,
     "is_mock": false,
-    "last_seen_at": "2026-12-13T18:54:19.295Z"
+    "last_seen_at": "2026-12-14T20:32:41.950Z"
   },
   {
     "id": "afdf58e18cb20713",
@@ -1345,7 +1412,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-13T18:54:19.295Z"
+    "last_seen_at": "2026-12-14T20:32:41.950Z"
   },
   {
     "id": "e50bbfe66bdd0e64",
@@ -1378,7 +1445,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-13T18:54:19.295Z"
+    "last_seen_at": "2026-12-14T20:32:41.950Z"
   },
   {
     "id": "a150f221d6c46180",
@@ -1410,7 +1477,7 @@
     "district": "Adlershof",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-13T18:54:19.295Z"
+    "last_seen_at": "2026-12-14T20:32:41.950Z"
   },
   {
     "id": "98ff5d782c962a23",

@@ -1,205 +1,5 @@
 [
   {
-    "id": "fbdd280483207e3a",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=293752&ls=40&c=13&date_start=04.12.2026",
-    "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
-    "published_at": "2026-12-04T05:01:30.586Z",
-    "ingested_at": "2026-12-04T05:01:30.586Z",
-    "raw_excerpt": "Dokumentationszentrum NS-Zwangsarbeit Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken Ausstellungen Termin: 13.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 13. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-13T09:00:00.000Z",
-    "event_end_at": "2026-12-13T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-13T18:54:19.295Z",
-    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=293752"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4526094,
-    "lng": 13.5187979,
-    "is_mock": false
-  },
-  {
-    "id": "3275d0211bcbf652",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=295565&ls=40&c=13&date_start=04.12.2026",
-    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
-    "published_at": "2026-12-04T05:01:30.586Z",
-    "ingested_at": "2026-12-04T05:01:30.586Z",
-    "raw_excerpt": "dznsza Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen Ausstellungen Termin: 13.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 13. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-13T09:00:00.000Z",
-    "event_end_at": "2026-12-13T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-13T18:54:19.295Z",
-    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=295565"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4526094,
-    "lng": 13.5187979,
-    "is_mock": false
-  },
-  {
-    "id": "2d9e91633e6f07ab",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=296447&ls=40&c=13&date_start=04.12.2026",
-    "title": "Die eigene Familiengeschichte mit Blick auf mögliche NS-Beteiligung erforschen",
-    "published_at": "2026-12-04T05:01:30.585Z",
-    "ingested_at": "2026-12-04T05:01:30.585Z",
-    "raw_excerpt": "Die eigene Familiengeschichte mit Blick auf mögliche NS-Beteiligung erforschen Bildung, Schule Termin: 13.12.2026 10:00 - 17:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 13. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-13T09:00:00.000Z",
-    "event_end_at": "2026-12-13T16:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-13T18:54:19.295Z",
-    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=296447"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4526094,
-    "lng": 13.5187979,
-    "is_mock": false
-  },
-  {
-    "id": "1b6c5358bf3c6fe1",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298280&ls=40&c=13&date_start=06.12.2026",
-    "title": "Weihnachtsmarkt - Köpenick, die Weihnachtsinsel",
-    "published_at": "2026-12-06T12:59:52.538Z",
-    "ingested_at": "2026-12-06T12:59:52.538Z",
-    "raw_excerpt": "BA-TK Weihnachtsmarkt - Köpenick, die Weihnachtsinsel Bühnen, Filme Weihnachtszeit, Jahreswechsel Termin: 13.12.2026 12:00 - 20:00 Uhr Veranstaltungsort: Schlossinsel Köpenick in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 13. Dezember um 12:00 in Schlossinsel Köpenick.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-13T11:00:00.000Z",
-    "event_end_at": "2026-12-13T19:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-13T18:54:19.295Z",
-    "venue": "Schlossinsel Köpenick",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298280"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4430914,
-    "lng": 13.5730106,
-    "is_mock": false
-  },
-  {
-    "id": "9bcaca7e312b4304",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=294091&ls=40&c=13&date_start=06.12.2026",
-    "title": "Öffentliche Führung \"Wie erinnern wir? Wie erinnerst du?\"",
-    "published_at": "2026-12-06T12:59:52.538Z",
-    "ingested_at": "2026-12-06T12:59:52.538Z",
-    "raw_excerpt": "DZNSZA Öffentliche Führung \"Wie erinnern wir? Wie erinnerst du?\" Ausstellungen Bildung, Schule Termin: 13.12.2026 14:00 - 15:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 13. Dezember um 14:00 in Dokumentationszentrum NS-Zwangsarbeit.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-13T13:00:00.000Z",
-    "event_end_at": "2026-12-13T14:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-13T18:54:19.295Z",
-    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=294091"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4526094,
-    "lng": 13.5187979,
-    "is_mock": false
-  },
-  {
     "id": "f579f7840fae4ddf",
     "source_id": "berlin-events",
     "source": "Berlin.de Veranstaltungskalender",
@@ -1583,6 +1383,73 @@
     "is_mock": false
   },
   {
+    "id": "132574a028f03ef0",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1751473.php",
+    "title": "Baumaßnahme am Wuhlewanderweg ruht und wird im Frühjahr 2027 fortgesetzt",
+    "published_at": "2026-12-14T14:36:00.000Z",
+    "ingested_at": "2026-12-14T20:32:43.285Z",
+    "raw_excerpt": "Das Straßen- und Grünflächenamt beseitigt aktuell Schäden auf dem Wuhlewanderweg zwischen Am Bahndamm und Hoppendorfer Straße. Aufgrund der niedrigen Temperaturen müssen die Arbeiten unterbrochen werden, bis wieder dauerhaft wieder mildere Witterungsbedingungen herrschen. Ab dem 5. Dezember 2026 wurden die Absperrungen abgebaut und werden innerhalb der Grünanlage bis zur Fortsetzung der Arbeiten sicher gelagert.",
+    "ai_summary": "Das Straßen- und Grünflächenamt beseitigt aktuell Schäden auf dem Wuhlewanderweg zwischen Am Bahndamm und Hoppendorfer Straße. Aufgrund der niedrigen Temperaturen müssen die Arbeiten unterbrochen werden, bis wieder dauerhaft wieder mildere Witterungsbedingungen herrschen. Ab dem 5. Dezember 2026 wurden die Absperrungen abgebaut und werden innerhalb der Grünanlage bis zur Fortsetzung der Arbeiten sicher gelagert.",
+    "tags": [
+      "verwaltung",
+      "verkehr",
+      "infrastruktur"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1751473.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "85f24f5ffba88647",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1750967.php",
+    "title": "Wuhletreff – Programmhighlights im Januar 2027",
+    "published_at": "2026-12-14T08:22:00.000Z",
+    "ingested_at": "2026-12-14T20:32:43.285Z",
+    "raw_excerpt": "Ein Ort der Begegnung – gefördert vom Bezirksamt Treptow-Köpenick Der Januar im Wuhletreff in Köpenick-Nord bietet wieder zahlreiche Gelegenheiten für Begegnung, Kultur und Bewegung. Die beliebte Begegnungsstätte lädt mit einem vielseitigen Programm insbesondere Seniorinnen und Senioren, aber auch andere interessierte Nachbar*innen herzlich ein. Hier eine Auswahl besonderer Veranstaltungen im Januar 2027: Montagscafé mit Thema: Nachbarschaftscafé Montag, 11.01.2027 / 14:30 Uhr / Beitrag:",
+    "ai_summary": "Ein Ort der Begegnung – gefördert vom Bezirksamt Treptow-Köpenick Der Januar im Wuhletreff in Köpenick-Nord bietet wieder zahlreiche Gelegenheiten für Begegnung, Kultur und Bewegung. Die beliebte Begegnungsstätte lädt mit einem vielseitigen Programm insbesondere Seniorinnen und Senioren, aber auch andere interessierte Nachbar*innen herzlich ein. Hier eine Auswahl besonderer Veranstaltungen im Januar 2027: Montagscafé mit Thema: Nachbarschaftscafé Montag, 11.01.2027 / 14:30 Uhr / Beitrag:",
+    "tags": [
+      "verwaltung",
+      "wahl"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.6,
+    "election_relevant": true,
+    "election_topic": "Wahl 2026",
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1750967.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
     "id": "4d24a1a7e81582bc",
     "source_id": "amtsblatt-berlin",
     "source": "Amtsblatt für Berlin",
@@ -1651,7 +1518,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-13T18:54:19.295Z"
+    "last_seen_at": "2026-12-14T20:32:41.950Z"
   },
   {
     "id": "fa5d7b771eb5a8e4",
@@ -1687,7 +1554,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-13T18:54:19.295Z"
+    "last_seen_at": "2026-12-14T20:32:41.950Z"
   },
   {
     "id": "87fa63865bb4034d",
@@ -1718,7 +1585,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-13T18:54:19.295Z"
+    "last_seen_at": "2026-12-14T20:32:41.950Z"
   },
   {
     "id": "773f2cffda29eae8",
@@ -1755,7 +1622,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-13T18:54:19.295Z"
+    "last_seen_at": "2026-12-14T20:32:41.950Z"
   },
   {
     "id": "af5b50daa03a8382",
@@ -1790,7 +1657,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-13T18:54:19.295Z"
+    "last_seen_at": "2026-12-14T20:32:41.950Z"
   },
   {
     "id": "9ec6aba9d04c4608",
@@ -1828,7 +1695,7 @@
     "lat": 52.445424,
     "lng": 13.5933567,
     "is_mock": false,
-    "last_seen_at": "2026-12-13T18:54:19.295Z"
+    "last_seen_at": "2026-12-14T20:32:41.950Z"
   },
   {
     "id": "afdf58e18cb20713",
@@ -1862,7 +1729,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-13T18:54:19.295Z"
+    "last_seen_at": "2026-12-14T20:32:41.950Z"
   },
   {
     "id": "e50bbfe66bdd0e64",
@@ -1895,7 +1762,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-13T18:54:19.295Z"
+    "last_seen_at": "2026-12-14T20:32:41.950Z"
   },
   {
     "id": "a150f221d6c46180",
@@ -1927,7 +1794,87 @@
     "district": "Adlershof",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-13T18:54:19.295Z"
+    "last_seen_at": "2026-12-14T20:32:41.950Z"
+  },
+  {
+    "id": "1b6c5358bf3c6fe1",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298280&ls=40&c=13&date_start=06.12.2026",
+    "title": "Weihnachtsmarkt - Köpenick, die Weihnachtsinsel",
+    "published_at": "2026-12-06T12:59:52.538Z",
+    "ingested_at": "2026-12-06T12:59:52.538Z",
+    "raw_excerpt": "BA-TK Weihnachtsmarkt - Köpenick, die Weihnachtsinsel Bühnen, Filme Weihnachtszeit, Jahreswechsel Termin: 13.12.2026 12:00 - 20:00 Uhr Veranstaltungsort: Schlossinsel Köpenick in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 13. Dezember um 12:00 in Schlossinsel Köpenick.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-13T11:00:00.000Z",
+    "event_end_at": "2026-12-13T19:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
+    "venue": "Schlossinsel Köpenick",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298280"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4430914,
+    "lng": 13.5730106,
+    "is_mock": false
+  },
+  {
+    "id": "9bcaca7e312b4304",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=294091&ls=40&c=13&date_start=06.12.2026",
+    "title": "Öffentliche Führung \"Wie erinnern wir? Wie erinnerst du?\"",
+    "published_at": "2026-12-06T12:59:52.538Z",
+    "ingested_at": "2026-12-06T12:59:52.538Z",
+    "raw_excerpt": "DZNSZA Öffentliche Führung \"Wie erinnern wir? Wie erinnerst du?\" Ausstellungen Bildung, Schule Termin: 13.12.2026 14:00 - 15:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 13. Dezember um 14:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-13T13:00:00.000Z",
+    "event_end_at": "2026-12-13T14:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=294091"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
   },
   {
     "id": "cc5736fd52e7e458",
@@ -2063,6 +2010,126 @@
     "lng": 13.5754153,
     "is_mock": false,
     "last_seen_at": "2026-12-13T18:54:19.295Z"
+  },
+  {
+    "id": "fbdd280483207e3a",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=293752&ls=40&c=13&date_start=04.12.2026",
+    "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
+    "published_at": "2026-12-04T05:01:30.586Z",
+    "ingested_at": "2026-12-04T05:01:30.586Z",
+    "raw_excerpt": "Dokumentationszentrum NS-Zwangsarbeit Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken Ausstellungen Termin: 13.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 13. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-13T09:00:00.000Z",
+    "event_end_at": "2026-12-13T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=293752"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
+  },
+  {
+    "id": "3275d0211bcbf652",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=295565&ls=40&c=13&date_start=04.12.2026",
+    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
+    "published_at": "2026-12-04T05:01:30.586Z",
+    "ingested_at": "2026-12-04T05:01:30.586Z",
+    "raw_excerpt": "dznsza Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen Ausstellungen Termin: 13.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 13. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-13T09:00:00.000Z",
+    "event_end_at": "2026-12-13T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=295565"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
+  },
+  {
+    "id": "2d9e91633e6f07ab",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=296447&ls=40&c=13&date_start=04.12.2026",
+    "title": "Die eigene Familiengeschichte mit Blick auf mögliche NS-Beteiligung erforschen",
+    "published_at": "2026-12-04T05:01:30.585Z",
+    "ingested_at": "2026-12-04T05:01:30.585Z",
+    "raw_excerpt": "Die eigene Familiengeschichte mit Blick auf mögliche NS-Beteiligung erforschen Bildung, Schule Termin: 13.12.2026 10:00 - 17:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 13. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-13T09:00:00.000Z",
+    "event_end_at": "2026-12-13T16:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=296447"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
   },
   {
     "id": "7cc55324090e6dad",
@@ -9393,85 +9460,5 @@
     "lng": 13.5754153,
     "is_mock": false,
     "last_seen_at": "2026-11-23T14:11:26.457Z"
-  },
-  {
-    "id": "4929435e88a8b9b6",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298079&ls=40&c=13&date_start=11.11.2026",
-    "title": "Vorlesetag in der Mittelpunktbibliothek Treptow am 20. November 2026",
-    "published_at": "2026-11-11T11:44:01.287Z",
-    "ingested_at": "2026-11-11T11:44:01.287Z",
-    "raw_excerpt": "BA-TK Vorlesetag in der Mittelpunktbibliothek Treptow am 20. November 2026 Feste, Events Lesungen, Vorträge Termin: 20.11.2026 10:00 - 18:00 Uhr Veranstaltungsort: Mittelpunktbibliothek Köpenick in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 20. November um 10:00 in Mittelpunktbibliothek Köpenick.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-20T09:00:00.000Z",
-    "event_end_at": "2026-11-20T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-20T12:37:08.212Z",
-    "venue": "Mittelpunktbibliothek Köpenick",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298079"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4458824,
-    "lng": 13.57904,
-    "is_mock": false
-  },
-  {
-    "id": "ce35354b22d882ac",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298058&ls=40&c=13&date_start=11.11.2026",
-    "title": "Kinder Kinder",
-    "published_at": "2026-11-11T11:44:01.286Z",
-    "ingested_at": "2026-11-11T11:44:01.286Z",
-    "raw_excerpt": "Logo Kulturküche Bohnsdorf Kinder Kinder Ausstellungen Termin: 19.11.2026 13:00 - 18:00 Uhr Veranstaltungsort: Kulturküche Bohnsdorf in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 19. November um 13:00 in Kulturküche Bohnsdorf.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-19T12:00:00.000Z",
-    "event_end_at": "2026-11-19T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-19T12:37:24.932Z",
-    "venue": "Kulturküche Bohnsdorf",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298058"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Bohnsdorf",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4015333,
-    "lng": 13.5704821,
-    "is_mock": false
   }
 ]
