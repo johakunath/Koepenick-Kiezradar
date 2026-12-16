@@ -1,5 +1,553 @@
 [
   {
+    "id": "827252c100ad299f",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=126",
+    "title": "Trebitz \tLDS \t6570 \tTrebitz",
+    "published_at": "2026-12-16T00:06:14.107Z",
+    "ingested_at": "2026-12-16T00:06:14.107Z",
+    "raw_excerpt": "L FF-C 5771 Alt Zeschdorf Treppeln LOS 6573 Treppeln Treppendorf LDS 6863 Lübben/Spreewald Treptower Park B B-AB 5555 Berlin AB X Treuenbrietzen PM 6547 Treuenbrietzen X Treuenbrietzen Süd PM 6547 Treuenbrietzen X Treuenhof u. Wilhelmshof MOL B-C 5462 Strausberg Trieplatz",
+    "ai_summary": "L FF-C 5771 Alt Zeschdorf Treppeln LOS 6573 Treppeln Treppendorf LDS 6863 Lübben/Spreewald Treptower Park B B-AB 5555 Berlin AB X Treuenbrietzen PM 6547 Treuenbrietzen X Treuenbrietzen Süd PM 6547 Treuenbrietzen X Treuenhof u. Wilhelmshof MOL B-C 5462 Strausberg Trieplatz",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 126).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 126,
+    "pdf_excerpt": "L FF-C 5771 Alt Zeschdorf Treppeln LOS 6573 Treppeln Treppendorf LDS 6863 Lübben/Spreewald Treptower Park B B-AB 5555 Berlin AB X Treuenbrietzen PM 6547 Treuenbrietzen X Treuenbrietzen Süd PM 6547 Treuenbrietzen X Treuenhof u. Wilhelmshof MOL B-C 5462 Strausberg Trieplatz",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "a25ac065f89a8b13",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=131",
+    "title": "Woltersdorf \tTF \t6453",
+    "published_at": "2026-12-16T00:06:14.107Z",
+    "ingested_at": "2026-12-16T00:06:14.107Z",
+    "raw_excerpt": "hkow OSL 7566 Leeskow (OSL) Wriezen MOL 5167 Wriezen X Wuhletal B B-AB 5656 Berlin AB X Wuhlheide B B-AB 5656 Berlin AB X Seite 66",
+    "ai_summary": "hkow OSL 7566 Leeskow (OSL) Wriezen MOL 5167 Wriezen X Wuhletal B B-AB 5656 Berlin AB X Wuhlheide B B-AB 5656 Berlin AB X Seite 66",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 131).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 131,
+    "pdf_excerpt": "hkow OSL 7566 Leeskow (OSL) Wriezen MOL 5167 Wriezen X Wuhletal B B-AB 5656 Berlin AB X Wuhlheide B B-AB 5656 Berlin AB X Seite 66",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "8ffcd23158f92658",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=114",
+    "title": "N \t7073 \tHeinersbrück",
+    "published_at": "2026-12-16T00:06:14.106Z",
+    "ingested_at": "2026-12-16T00:06:14.106Z",
+    "raw_excerpt": "Merz LOS 6269 Ragow-Merz Ragow Försterei LOS 6269 Ragow-Merz Rahnisdorf EE 7451 Rahnisdorf Rahnsdorf B B-AB 5656 Berlin AB X Rambow bei Kleinow PR 4334 Viesecke Rambow bei Mellen PR 4127 Nausdorf Raminshof OPR 3940 Wernikow Randow OPR 3942 Groß Haßlow Rangsdorf TF B-C 60",
+    "ai_summary": "Merz LOS 6269 Ragow-Merz Ragow Försterei LOS 6269 Ragow-Merz Rahnisdorf EE 7451 Rahnisdorf Rahnsdorf B B-AB 5656 Berlin AB X Rambow bei Kleinow PR 4334 Viesecke Rambow bei Mellen PR 4127 Nausdorf Raminshof OPR 3940 Wernikow Randow OPR 3942 Groß Haßlow Rangsdorf TF B-C 60",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 114).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 114,
+    "pdf_excerpt": "Merz LOS 6269 Ragow-Merz Ragow Försterei LOS 6269 Ragow-Merz Rahnisdorf EE 7451 Rahnisdorf Rahnsdorf B B-AB 5656 Berlin AB X Rambow bei Kleinow PR 4334 Viesecke Rambow bei Mellen PR 4127 Nausdorf Raminshof OPR 3940 Wernikow Randow OPR 3942 Groß Haßlow Rangsdorf TF B-C 60",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Rahnsdorf",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "bac71096989c5c1c",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=119",
+    "title": "Schönborn (b Doberlug) \tEE \t7657 \tSchönborn (Doberl) \tX",
+    "published_at": "2026-12-16T00:06:14.106Z",
+    "ingested_at": "2026-12-16T00:06:14.106Z",
+    "raw_excerpt": "Beelitz Schönefeld LDS B-C 5957 BER FLH (Schönefeld) X Schönefeld bei Luckenwalde TF 6454 Schöneweide b Luckw. Schönefeld bei Niederg. TF 6746 Schönefeld b Jüterbg Schöneiche TF 6257 Schöneiche b. Zossen Schöneiche b. Berlin LOS B-C 5560 Schöneiche b. Bln. Schöneiche bei Dahme/Ma",
+    "ai_summary": "Beelitz Schönefeld LDS B-C 5957 BER FLH (Schönefeld) X Schönefeld bei Luckenwalde TF 6454 Schöneweide b Luckw. Schönefeld bei Niederg. TF 6746 Schönefeld b Jüterbg Schöneiche TF 6257 Schöneiche b. Zossen Schöneiche b. Berlin LOS B-C 5560 Schöneiche b. Bln. Schöneiche bei Dahme/Ma",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 119).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 119,
+    "pdf_excerpt": "Beelitz Schönefeld LDS B-C 5957 BER FLH (Schönefeld) X Schönefeld bei Luckenwalde TF 6454 Schöneweide b Luckw. Schönefeld bei Niederg. TF 6746 Schönefeld b Jüterbg Schöneiche TF 6257 Schöneiche b. Zossen Schöneiche b. Berlin LOS B-C 5560 Schöneiche b. Bln. Schöneiche bei Dahme/Ma",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "8c01afea72a24be7",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=120",
+    "title": "ABl. Nr. 55 / 14. Dezember 2026 \t4140",
+    "published_at": "2026-12-16T00:06:14.106Z",
+    "ingested_at": "2026-12-16T00:06:14.106Z",
+    "raw_excerpt": "Waben- nummer Name der Wabe bzw. Flächenzone DB S- Bahn HANS ODEG NEB BOB SPNV-Bahnhof bedient Schöneweide bei Luckenwalde TF 6454 Schöneweide b Luckw. Schönfeld BAR 5161 Tempelfelde Schönfeld OPR 4841 Dreetz Schönfeld OSL 7064 Kittlitz Schönfeld PR 4131 Premslin Schönfeld bei Kl",
+    "ai_summary": "Waben- nummer Name der Wabe bzw. Flächenzone DB S- Bahn HANS ODEG NEB BOB SPNV-Bahnhof bedient Schöneweide bei Luckenwalde TF 6454 Schöneweide b Luckw. Schönfeld BAR 5161 Tempelfelde Schönfeld OPR 4841 Dreetz Schönfeld OSL 7064 Kittlitz Schönfeld PR 4131 Premslin Schönfeld bei Kl",
+    "tags": [
+      "verkehr"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 120).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 120,
+    "pdf_excerpt": "Waben- nummer Name der Wabe bzw. Flächenzone DB S- Bahn HANS ODEG NEB BOB SPNV-Bahnhof bedient Schöneweide bei Luckenwalde TF 6454 Schöneweide b Luckw. Schönfeld BAR 5161 Tempelfelde Schönfeld OPR 4841 Dreetz Schönfeld OSL 7064 Kittlitz Schönfeld PR 4131 Premslin Schönfeld bei Kl",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "87af7dfe1514234b",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=118",
+    "title": "SPNV-Bahnhof bedient",
+    "published_at": "2026-12-16T00:06:14.106Z",
+    "ingested_at": "2026-12-16T00:06:14.106Z",
+    "raw_excerpt": "axdorf Schabernack PR 3738 Meyenburg Schacksdorf EE 7661 Schacksdorf Schäcksdorf LDS 6858 Drahnsdorf Schadewitz EE 7757 Gruhno Schadow LOS 6669 Niewisch Schäferei MOL 5473 Golzow (MOL) Schäpe PM 6148 Schäpe Schapow UM 3660 Schönermark b. Prenz Scharfenberg OPR 4141 Scharfe",
+    "ai_summary": "axdorf Schabernack PR 3738 Meyenburg Schacksdorf EE 7661 Schacksdorf Schäcksdorf LDS 6858 Drahnsdorf Schadewitz EE 7757 Gruhno Schadow LOS 6669 Niewisch Schäferei MOL 5473 Golzow (MOL) Schäpe PM 6148 Schäpe Schapow UM 3660 Schönermark b. Prenz Scharfenberg OPR 4141 Scharfe",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 118).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 118,
+    "pdf_excerpt": "axdorf Schabernack PR 3738 Meyenburg Schacksdorf EE 7661 Schacksdorf Schäcksdorf LDS 6858 Drahnsdorf Schadewitz EE 7757 Gruhno Schadow LOS 6669 Niewisch Schäferei MOL 5473 Golzow (MOL) Schäpe PM 6148 Schäpe Schapow UM 3660 Schönermark b. Prenz Scharfenberg OPR 4141 Scharfe",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Rahnsdorf",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "859c700d78507d2b",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=88",
+    "title": "Großwudicke \tHVL \t5337 \tGroßwudicke \tX",
+    "published_at": "2026-12-16T00:06:14.105Z",
+    "ingested_at": "2026-12-16T00:06:14.105Z",
+    "raw_excerpt": "6541 Grubo Gruhno EE 7757 Gruhno Grumsin UM 4463 Altkünkendorf Grüna TF 6651 Neuhof (TF) Grünaue HVL 5439 Mögelin Grünberg UM 3667 Bagemühl Grünbergallee B B-AB 5656 Berlin AB X Grüneberg OHV 4753 Grüneberg X X Grünefeld HVL B-C 5249 Paaren im Glien Grüneiche PM 6143",
+    "ai_summary": "6541 Grubo Gruhno EE 7757 Gruhno Grumsin UM 4463 Altkünkendorf Grüna TF 6651 Neuhof (TF) Grünaue HVL 5439 Mögelin Grünberg UM 3667 Bagemühl Grünbergallee B B-AB 5656 Berlin AB X Grüneberg OHV 4753 Grüneberg X X Grünefeld HVL B-C 5249 Paaren im Glien Grüneiche PM 6143",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 88).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 88,
+    "pdf_excerpt": "6541 Grubo Gruhno EE 7757 Gruhno Grumsin UM 4463 Altkünkendorf Grüna TF 6651 Neuhof (TF) Grünaue HVL 5439 Mögelin Grünberg UM 3667 Bagemühl Grünbergallee B B-AB 5656 Berlin AB X Grüneberg OHV 4753 Grüneberg X X Grünefeld HVL B-C 5249 Paaren im Glien Grüneiche PM 6143",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Grünau",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "51293b6329f41728",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=93",
+    "title": "Jeserig/Fläming \tPM \t6541 \tGrubo",
+    "published_at": "2026-12-16T00:06:14.105Z",
+    "ingested_at": "2026-12-16T00:06:14.105Z",
+    "raw_excerpt": "imsthal X Joachimsthal Kaiserbahnhof BAR 4561 Joachimsthal X Jocksdorf SPN 7375 Simmersdorf Johannisthal OHV 4951 Hohenbruch Jühnsdorf TF B-C 6055 Jühnsdorf Julianenhof MOL 5366 Pritzhagen Julius-Leber-Brücke (Kolonnenstraße) B B-AB 5555 Berlin AB X Jülitz HVL 4939 Großders",
+    "ai_summary": "imsthal X Joachimsthal Kaiserbahnhof BAR 4561 Joachimsthal X Jocksdorf SPN 7375 Simmersdorf Johannisthal OHV 4951 Hohenbruch Jühnsdorf TF B-C 6055 Jühnsdorf Julianenhof MOL 5366 Pritzhagen Julius-Leber-Brücke (Kolonnenstraße) B B-AB 5555 Berlin AB X Jülitz HVL 4939 Großders",
+    "tags": [
+      "verkehr"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 93).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 93,
+    "pdf_excerpt": "imsthal X Joachimsthal Kaiserbahnhof BAR 4561 Joachimsthal X Jocksdorf SPN 7375 Simmersdorf Johannisthal OHV 4951 Hohenbruch Jühnsdorf TF B-C 6055 Jühnsdorf Julianenhof MOL 5366 Pritzhagen Julius-Leber-Brücke (Kolonnenstraße) B B-AB 5555 Berlin AB X Jülitz HVL 4939 Großders",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Johannisthal",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "dc8fdbd2a9a558ee",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=99",
+    "title": "Krewitz \tUM \t3758 \tBuchenhain",
+    "published_at": "2026-12-16T00:06:14.105Z",
+    "ingested_at": "2026-12-16T00:06:14.105Z",
+    "raw_excerpt": "60 Gollmitz (UM) Krohnhorst UM 4060 Krohnhorst Kroppen OSL 8062 Kroppen Krossen LDS 6858 Drahnsdorf Krugau LDS 6664 Dürrenhofe Kruge MOL 5063 Gersdorf (MOL) Krügersdorf LOS 6369 Beeskow Krüllenkempe OPR 4738 Lohm Krumbeck PR 3834 Lütkendorf Krummenpfahl MOL 4964 Dannenber",
+    "ai_summary": "60 Gollmitz (UM) Krohnhorst UM 4060 Krohnhorst Kroppen OSL 8062 Kroppen Krossen LDS 6858 Drahnsdorf Krugau LDS 6664 Dürrenhofe Kruge MOL 5063 Gersdorf (MOL) Krügersdorf LOS 6369 Beeskow Krüllenkempe OPR 4738 Lohm Krumbeck PR 3834 Lütkendorf Krummenpfahl MOL 4964 Dannenber",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 99).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 99,
+    "pdf_excerpt": "60 Gollmitz (UM) Krohnhorst UM 4060 Krohnhorst Kroppen OSL 8062 Kroppen Krossen LDS 6858 Drahnsdorf Krugau LDS 6664 Dürrenhofe Kruge MOL 5063 Gersdorf (MOL) Krügersdorf LOS 6369 Beeskow Krüllenkempe OPR 4738 Lohm Krumbeck PR 3834 Lütkendorf Krummenpfahl MOL 4964 Dannenber",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Rahnsdorf",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "81cd1bd5ebd3aad7",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=67",
+    "title": "Altbuchhorst \tLOS \tB-C \t5762 \tFangschleuse",
+    "published_at": "2026-12-16T00:06:14.104Z",
+    "ingested_at": "2026-12-16T00:06:14.104Z",
+    "raw_excerpt": "Altfriesack Alt-Galow UM 4467 Schöneberg Altgarz HVL 5039 Rhinow Altgaul MOL 4966 Altranft Altglienicke B B-AB 5656 Berlin AB X Altglietzen MOL 4867 Hohenwutzen Altglobsow OHV 4251 Altglobsow Altgolßen LDS 6759 Golßen Althüttendorf BAR 4562 Althüttendorf Altkünkendorf UM",
+    "ai_summary": "Altfriesack Alt-Galow UM 4467 Schöneberg Altgarz HVL 5039 Rhinow Altgaul MOL 4966 Altranft Altglienicke B B-AB 5656 Berlin AB X Altglietzen MOL 4867 Hohenwutzen Altglobsow OHV 4251 Altglobsow Altgolßen LDS 6759 Golßen Althüttendorf BAR 4562 Althüttendorf Altkünkendorf UM",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 67).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 67,
+    "pdf_excerpt": "Altfriesack Alt-Galow UM 4467 Schöneberg Altgarz HVL 5039 Rhinow Altgaul MOL 4966 Altranft Altglienicke B B-AB 5656 Berlin AB X Altglietzen MOL 4867 Hohenwutzen Altglobsow OHV 4251 Altglobsow Altgolßen LDS 6759 Golßen Althüttendorf BAR 4562 Althüttendorf Altkünkendorf UM",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Altglienicke",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "76dac2d0333ff2c0",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=70",
+    "title": "Berlin Nordbahnhof \tB \tB-AB \t5555 \tBerlin AB \tX",
+    "published_at": "2026-12-16T00:06:14.104Z",
+    "ingested_at": "2026-12-16T00:06:14.104Z",
+    "raw_excerpt": "B-AB 5656 Berlin AB X X X Berlin Zoologischer Garten B B-AB 5555 Berlin AB X X X Berlin-Adlershof B B-AB 5656 Berlin AB X Berlin-Blankenburg B B-AB 5656 Berlin AB X Berlin-Buch B B-AB 5656 Berlin AB X Berlin-Charlottenburg B B-AB 5555 Berlin AB X X X Berlinchen OPR",
+    "ai_summary": "B-AB 5656 Berlin AB X X X Berlin Zoologischer Garten B B-AB 5555 Berlin AB X X X Berlin-Adlershof B B-AB 5656 Berlin AB X Berlin-Blankenburg B B-AB 5656 Berlin AB X Berlin-Buch B B-AB 5656 Berlin AB X Berlin-Charlottenburg B B-AB 5555 Berlin AB X X X Berlinchen OPR",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 70).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 70,
+    "pdf_excerpt": "B-AB 5656 Berlin AB X X X Berlin Zoologischer Garten B B-AB 5555 Berlin AB X X X Berlin-Adlershof B B-AB 5656 Berlin AB X Berlin-Blankenburg B B-AB 5656 Berlin AB X Berlin-Buch B B-AB 5656 Berlin AB X Berlin-Charlottenburg B B-AB 5555 Berlin AB X X X Berlinchen OPR",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Adlershof",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "ac9ad0404105a8af",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=73",
+    "title": "Bornsdorf \tLDS \t7160 \tBornsdorf",
+    "published_at": "2026-12-16T00:06:14.104Z",
+    "ingested_at": "2026-12-16T00:06:14.104Z",
+    "raw_excerpt": "MOL 4865 Bralitz Brand LDS 6661 Brand Brand Tropical Island LDS 6661 Brand X Brandenburg Altstadt BRB BRB-AB 5742 Brandenburg AB X Brandenburg an der Havel BRB BRB-AB 5742 Brandenburg AB Brandenburg Hbf BRB BRB-AB 5742 Brandenburg AB X Brandenburger Tor B B-AB 5555 Berli",
+    "ai_summary": "MOL 4865 Bralitz Brand LDS 6661 Brand Brand Tropical Island LDS 6661 Brand X Brandenburg Altstadt BRB BRB-AB 5742 Brandenburg AB X Brandenburg an der Havel BRB BRB-AB 5742 Brandenburg AB Brandenburg Hbf BRB BRB-AB 5742 Brandenburg AB X Brandenburger Tor B B-AB 5555 Berli",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Altstadt Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 73).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 73,
+    "pdf_excerpt": "MOL 4865 Bralitz Brand LDS 6661 Brand Brand Tropical Island LDS 6661 Brand X Brandenburg Altstadt BRB BRB-AB 5742 Brandenburg AB X Brandenburg an der Havel BRB BRB-AB 5742 Brandenburg AB Brandenburg Hbf BRB BRB-AB 5742 Brandenburg AB X Brandenburger Tor B B-AB 5555 Berli",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Altstadt Köpenick",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4466938,
+    "lng": 13.5769665,
+    "is_mock": false
+  },
+  {
+    "id": "045575124e705a1c",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=79",
+    "title": "SPNV-Bahnhof bedient",
+    "published_at": "2026-12-16T00:06:14.104Z",
+    "ingested_at": "2026-12-16T00:06:14.104Z",
+    "raw_excerpt": "Prign) OPR 4142 Dossow X Drachhausen SPN 6969 Drachhausen Drahendorf LOS 5968 Drahendorf Drahnsdorf LDS 6858 Drahnsdorf X Dranse OPR 4043 Dranse Drasdo EE 7555 Drasdo Drebkau SPN CB-C 7468 Drebkau X Dreesch UM 3764 Drense Dreetz OPR 4841 Dreetz Drehnow SPN CB-C 6970",
+    "ai_summary": "Prign) OPR 4142 Dossow X Drachhausen SPN 6969 Drachhausen Drahendorf LOS 5968 Drahendorf Drahnsdorf LDS 6858 Drahnsdorf X Dranse OPR 4043 Dranse Drasdo EE 7555 Drasdo Drebkau SPN CB-C 7468 Drebkau X Dreesch UM 3764 Drense Dreetz OPR 4841 Dreetz Drehnow SPN CB-C 6970",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 79).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 79,
+    "pdf_excerpt": "Prign) OPR 4142 Dossow X Drachhausen SPN 6969 Drachhausen Drahendorf LOS 5968 Drahendorf Drahnsdorf LDS 6858 Drahnsdorf X Dranse OPR 4043 Dranse Drasdo EE 7555 Drasdo Drebkau SPN CB-C 7468 Drebkau X Dreesch UM 3764 Drense Dreetz OPR 4841 Dreetz Drehnow SPN CB-C 6970",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Rahnsdorf",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "71f0bf49c4d0899e",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=81",
+    "title": "Name der Wabe bzw.",
+    "published_at": "2026-12-16T00:06:14.104Z",
+    "ingested_at": "2026-12-16T00:06:14.104Z",
+    "raw_excerpt": "n (PR) Falkenhagen Gewerbepark Prignitz (PR) PR 4037 Falkenhagen (PR) X Falkenhain LDS 6858 Drahnsdorf Falkenrehde HVL P-C/B-C 5548 Falkenrehde Falkensee HVL B-C 5350 Falkensee X X Falkenthal OHV 4654 Falkenthal Falkenwalde UM 3864 Hohengüstow Fangschleuse LOS B-C 5762 Fan",
+    "ai_summary": "n (PR) Falkenhagen Gewerbepark Prignitz (PR) PR 4037 Falkenhagen (PR) X Falkenhain LDS 6858 Drahnsdorf Falkenrehde HVL P-C/B-C 5548 Falkenrehde Falkensee HVL B-C 5350 Falkensee X X Falkenthal OHV 4654 Falkenthal Falkenwalde UM 3864 Hohengüstow Fangschleuse LOS B-C 5762 Fan",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 81).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 81,
+    "pdf_excerpt": "n (PR) Falkenhagen Gewerbepark Prignitz (PR) PR 4037 Falkenhagen (PR) X Falkenhain LDS 6858 Drahnsdorf Falkenrehde HVL P-C/B-C 5548 Falkenrehde Falkensee HVL B-C 5350 Falkensee X X Falkenthal OHV 4654 Falkenthal Falkenwalde UM 3864 Hohengüstow Fangschleuse LOS B-C 5762 Fan",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Rahnsdorf",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "2f718f8ac9533f70",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=35",
+    "title": "Die Mitnahme von Kindern unter 6 Jahren, eines Kinderwagens und Gepäck ist zugelassen. Es gilt der Teil",
+    "published_at": "2026-12-16T00:06:14.102Z",
+    "ingested_at": "2026-12-16T00:06:14.102Z",
+    "raw_excerpt": "des Schülertickets Berlin AB sind berechtigt, die Linie 369 zwischen den Haltestellen „Waldfriedhof Müggelheim“ und „Gosen, Müggelpark“ zu nutzen.",
+    "ai_summary": "des Schülertickets Berlin AB sind berechtigt, die Linie 369 zwischen den Haltestellen „Waldfriedhof Müggelheim“ und „Gosen, Müggelpark“ zu nutzen.",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 35).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 35,
+    "pdf_excerpt": "des Schülertickets Berlin AB sind berechtigt, die Linie 369 zwischen den Haltestellen „Waldfriedhof Müggelheim“ und „Gosen, Müggelpark“ zu nutzen.",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Müggelheim",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "6befa9d895406fd5",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1751937.php",
+    "title": "Öffentliche Führungen durch die Gedenkstätte Köpenicker Blutwoche",
+    "published_at": "2026-12-15T13:13:00.000Z",
+    "ingested_at": "2026-12-16T00:06:10.092Z",
+    "raw_excerpt": "Ort: Ehem. Amtsgerichtsgefängnis Köpenick, Puchanstr. 12, 12555 Berlin Zeit: 16. Dezember 2026 und 6. Januar 2027, jeweils um 18 Uhr Die bezirkliche Gedenkstätte Köpenicker Blutwoche erinnert an eine bis dahin beispiellose Verhaftungs- und Gewaltwelle der Nationalsozialisten, die als „Köpenicker Blutwoche“ bekannt wurde. Vom 21. bis 26.",
+    "ai_summary": "Ort: Ehem. Amtsgerichtsgefängnis Köpenick, Puchanstr. 12, 12555 Berlin Zeit: 16. Dezember 2026 und 6. Januar 2027, jeweils um 18 Uhr Die bezirkliche Gedenkstätte Köpenicker Blutwoche erinnert an eine bis dahin beispiellose Verhaftungs- und Gewaltwelle der Nationalsozialisten, die als „Köpenicker Blutwoche“ bekannt wurde. Vom 21. bis 26.",
+    "tags": [
+      "verwaltung"
+    ],
+    "location": "Bahnhof Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1751937.php"
+      }
+    ],
+    "alias_ids": [],
+    "addresses": [
+      "Puchanstr. 12"
+    ],
+    "street": "Puchanstr.",
+    "geocode_precision": "address",
+    "lat": 52.4548173,
+    "lng": 13.5788551,
+    "is_mock": false
+  },
+  {
     "id": "132574a028f03ef0",
     "source_id": "bezirksamt-tk",
     "source": "Bezirksamt Treptow-Köpenick",
@@ -29,7 +577,8 @@
     "alias_ids": [],
     "district": "Treptow",
     "addresses": [],
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-16T00:06:09.191Z"
   },
   {
     "id": "85f24f5ffba88647",
@@ -64,7 +613,8 @@
     "geocode_precision": "area",
     "lat": 52.4450491,
     "lng": 13.5754153,
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-16T00:06:09.191Z"
   },
   {
     "id": "9ea3e04b523a9e48",
@@ -173,7 +723,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-14T20:32:41.950Z"
+    "last_seen_at": "2026-12-16T00:06:09.191Z"
   },
   {
     "id": "f2822edbe11a09e4",
@@ -487,7 +1037,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-14T20:32:41.950Z"
+    "last_seen_at": "2026-12-16T00:06:09.191Z"
   },
   {
     "id": "87fa63865bb4034d",
@@ -518,7 +1068,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-14T20:32:41.950Z"
+    "last_seen_at": "2026-12-16T00:06:09.191Z"
   },
   {
     "id": "e09d5d929089698e",
@@ -754,7 +1304,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-14T20:32:41.950Z"
+    "last_seen_at": "2026-12-16T00:06:09.191Z"
   },
   {
     "id": "f7e0e52c82f39ab5",
@@ -1025,7 +1575,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-14T20:32:41.950Z"
+    "last_seen_at": "2026-12-16T00:06:09.191Z"
   },
   {
     "id": "4c4ddfa31fb8aeca",
@@ -1378,7 +1928,7 @@
     "lat": 52.445424,
     "lng": 13.5933567,
     "is_mock": false,
-    "last_seen_at": "2026-12-14T20:32:41.950Z"
+    "last_seen_at": "2026-12-16T00:06:09.191Z"
   },
   {
     "id": "afdf58e18cb20713",
@@ -1412,7 +1962,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-14T20:32:41.950Z"
+    "last_seen_at": "2026-12-16T00:06:09.191Z"
   },
   {
     "id": "e50bbfe66bdd0e64",
@@ -1445,7 +1995,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-14T20:32:41.950Z"
+    "last_seen_at": "2026-12-16T00:06:09.191Z"
   },
   {
     "id": "a150f221d6c46180",

@@ -1,242 +1,5 @@
 [
   {
-    "id": "f579f7840fae4ddf",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298058&ls=40&c=13&date_start=06.12.2026",
-    "title": "Kinder Kinder",
-    "published_at": "2026-12-06T12:59:52.539Z",
-    "ingested_at": "2026-12-06T12:59:52.539Z",
-    "raw_excerpt": "Logo Kulturküche Bohnsdorf Kinder Kinder Ausstellungen Termin: 14.12.2026 13:00 - 18:00 Uhr Veranstaltungsort: Kulturküche Bohnsdorf in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 14. Dezember um 13:00 in Kulturküche Bohnsdorf.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-14T12:00:00.000Z",
-    "event_end_at": "2026-12-14T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-13T18:54:19.295Z",
-    "venue": "Kulturküche Bohnsdorf",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298058"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Bohnsdorf",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4015333,
-    "lng": 13.5704821,
-    "is_mock": false
-  },
-  {
-    "id": "f0723361b21646dc",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=293752&ls=40&c=13&date_start=06.12.2026",
-    "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
-    "published_at": "2026-12-06T12:59:52.540Z",
-    "ingested_at": "2026-12-06T12:59:52.541Z",
-    "raw_excerpt": "Dokumentationszentrum NS-Zwangsarbeit Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken Ausstellungen Termin: 15.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 15. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-15T09:00:00.000Z",
-    "event_end_at": "2026-12-15T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-13T18:54:19.295Z",
-    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=293752"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4526094,
-    "lng": 13.5187979,
-    "is_mock": false
-  },
-  {
-    "id": "8f3c2807cb816f86",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=295565&ls=40&c=13&date_start=06.12.2026",
-    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
-    "published_at": "2026-12-06T12:59:52.539Z",
-    "ingested_at": "2026-12-06T12:59:52.540Z",
-    "raw_excerpt": "dznsza Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen Ausstellungen Termin: 15.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 15. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-15T09:00:00.000Z",
-    "event_end_at": "2026-12-15T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-13T18:54:19.295Z",
-    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=295565"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4526094,
-    "lng": 13.5187979,
-    "is_mock": false
-  },
-  {
-    "id": "f8686288f93b788d",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=296735&ls=40&c=13&date_start=06.12.2026",
-    "title": "„Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal",
-    "published_at": "2026-12-06T12:59:52.541Z",
-    "ingested_at": "2026-12-06T12:59:52.541Z",
-    "raw_excerpt": "CCB Fotoclub Berlin Treptow / Montage Pressestelle TK „Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal Ausstellungen Termin: 15.12.2026 12:00 - 19:00 Uhr Veranstaltungsort: Galerie Rathaus Johannisthal in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 15. Dezember um 12:00 in Galerie Rathaus Johannisthal.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-15T11:00:00.000Z",
-    "event_end_at": "2026-12-15T18:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-13T18:54:19.295Z",
-    "venue": "Galerie Rathaus Johannisthal",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=296735"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Johannisthal",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "is_mock": false
-  },
-  {
-    "id": "b46a2b092bb48342",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298058&ls=40&c=13&date_start=06.12.2026",
-    "title": "Kinder Kinder",
-    "published_at": "2026-12-06T12:59:52.542Z",
-    "ingested_at": "2026-12-06T12:59:52.542Z",
-    "raw_excerpt": "Logo Kulturküche Bohnsdorf Kinder Kinder Ausstellungen Termin: 15.12.2026 13:00 - 18:00 Uhr Veranstaltungsort: Kulturküche Bohnsdorf in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 15. Dezember um 13:00 in Kulturküche Bohnsdorf.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-15T12:00:00.000Z",
-    "event_end_at": "2026-12-15T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-13T18:54:19.295Z",
-    "venue": "Kulturküche Bohnsdorf",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298058"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Bohnsdorf",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4015333,
-    "lng": 13.5704821,
-    "is_mock": false
-  },
-  {
-    "id": "348d91e25e12f7ad",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=299654&ls=40&c=13&date_start=06.12.2026",
-    "title": "Konzert: Maria Viksnina Solo",
-    "published_at": "2026-12-06T12:59:52.542Z",
-    "ingested_at": "2026-12-06T12:59:52.542Z",
-    "raw_excerpt": "Kulturhaus Baumschulenweg Konzert: Maria Viksnina Solo Musik, Konzerte Weihnachtszeit, Jahreswechsel Termin: 15.12.2026 19:00 Uhr Veranstaltungsort: Kulturhaus Baumschulenweg in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 15. Dezember um 19:00 in Kulturhaus Baumschulenweg.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-15T18:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-13T18:54:19.295Z",
-    "venue": "Kulturhaus Baumschulenweg",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=299654"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.465534,
-    "lng": 13.4893339,
-    "is_mock": false
-  },
-  {
     "id": "98ff5d782c962a23",
     "source_id": "berlin-events",
     "source": "Berlin.de Veranstaltungskalender",
@@ -1383,6 +1146,554 @@
     "is_mock": false
   },
   {
+    "id": "827252c100ad299f",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=126",
+    "title": "Trebitz \tLDS \t6570 \tTrebitz",
+    "published_at": "2026-12-16T00:06:14.107Z",
+    "ingested_at": "2026-12-16T00:06:14.107Z",
+    "raw_excerpt": "L FF-C 5771 Alt Zeschdorf Treppeln LOS 6573 Treppeln Treppendorf LDS 6863 Lübben/Spreewald Treptower Park B B-AB 5555 Berlin AB X Treuenbrietzen PM 6547 Treuenbrietzen X Treuenbrietzen Süd PM 6547 Treuenbrietzen X Treuenhof u. Wilhelmshof MOL B-C 5462 Strausberg Trieplatz",
+    "ai_summary": "L FF-C 5771 Alt Zeschdorf Treppeln LOS 6573 Treppeln Treppendorf LDS 6863 Lübben/Spreewald Treptower Park B B-AB 5555 Berlin AB X Treuenbrietzen PM 6547 Treuenbrietzen X Treuenbrietzen Süd PM 6547 Treuenbrietzen X Treuenhof u. Wilhelmshof MOL B-C 5462 Strausberg Trieplatz",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 126).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 126,
+    "pdf_excerpt": "L FF-C 5771 Alt Zeschdorf Treppeln LOS 6573 Treppeln Treppendorf LDS 6863 Lübben/Spreewald Treptower Park B B-AB 5555 Berlin AB X Treuenbrietzen PM 6547 Treuenbrietzen X Treuenbrietzen Süd PM 6547 Treuenbrietzen X Treuenhof u. Wilhelmshof MOL B-C 5462 Strausberg Trieplatz",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "a25ac065f89a8b13",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=131",
+    "title": "Woltersdorf \tTF \t6453",
+    "published_at": "2026-12-16T00:06:14.107Z",
+    "ingested_at": "2026-12-16T00:06:14.107Z",
+    "raw_excerpt": "hkow OSL 7566 Leeskow (OSL) Wriezen MOL 5167 Wriezen X Wuhletal B B-AB 5656 Berlin AB X Wuhlheide B B-AB 5656 Berlin AB X Seite 66",
+    "ai_summary": "hkow OSL 7566 Leeskow (OSL) Wriezen MOL 5167 Wriezen X Wuhletal B B-AB 5656 Berlin AB X Wuhlheide B B-AB 5656 Berlin AB X Seite 66",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 131).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 131,
+    "pdf_excerpt": "hkow OSL 7566 Leeskow (OSL) Wriezen MOL 5167 Wriezen X Wuhletal B B-AB 5656 Berlin AB X Wuhlheide B B-AB 5656 Berlin AB X Seite 66",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "8ffcd23158f92658",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=114",
+    "title": "N \t7073 \tHeinersbrück",
+    "published_at": "2026-12-16T00:06:14.106Z",
+    "ingested_at": "2026-12-16T00:06:14.106Z",
+    "raw_excerpt": "Merz LOS 6269 Ragow-Merz Ragow Försterei LOS 6269 Ragow-Merz Rahnisdorf EE 7451 Rahnisdorf Rahnsdorf B B-AB 5656 Berlin AB X Rambow bei Kleinow PR 4334 Viesecke Rambow bei Mellen PR 4127 Nausdorf Raminshof OPR 3940 Wernikow Randow OPR 3942 Groß Haßlow Rangsdorf TF B-C 60",
+    "ai_summary": "Merz LOS 6269 Ragow-Merz Ragow Försterei LOS 6269 Ragow-Merz Rahnisdorf EE 7451 Rahnisdorf Rahnsdorf B B-AB 5656 Berlin AB X Rambow bei Kleinow PR 4334 Viesecke Rambow bei Mellen PR 4127 Nausdorf Raminshof OPR 3940 Wernikow Randow OPR 3942 Groß Haßlow Rangsdorf TF B-C 60",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 114).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 114,
+    "pdf_excerpt": "Merz LOS 6269 Ragow-Merz Ragow Försterei LOS 6269 Ragow-Merz Rahnisdorf EE 7451 Rahnisdorf Rahnsdorf B B-AB 5656 Berlin AB X Rambow bei Kleinow PR 4334 Viesecke Rambow bei Mellen PR 4127 Nausdorf Raminshof OPR 3940 Wernikow Randow OPR 3942 Groß Haßlow Rangsdorf TF B-C 60",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Rahnsdorf",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "bac71096989c5c1c",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=119",
+    "title": "Schönborn (b Doberlug) \tEE \t7657 \tSchönborn (Doberl) \tX",
+    "published_at": "2026-12-16T00:06:14.106Z",
+    "ingested_at": "2026-12-16T00:06:14.106Z",
+    "raw_excerpt": "Beelitz Schönefeld LDS B-C 5957 BER FLH (Schönefeld) X Schönefeld bei Luckenwalde TF 6454 Schöneweide b Luckw. Schönefeld bei Niederg. TF 6746 Schönefeld b Jüterbg Schöneiche TF 6257 Schöneiche b. Zossen Schöneiche b. Berlin LOS B-C 5560 Schöneiche b. Bln. Schöneiche bei Dahme/Ma",
+    "ai_summary": "Beelitz Schönefeld LDS B-C 5957 BER FLH (Schönefeld) X Schönefeld bei Luckenwalde TF 6454 Schöneweide b Luckw. Schönefeld bei Niederg. TF 6746 Schönefeld b Jüterbg Schöneiche TF 6257 Schöneiche b. Zossen Schöneiche b. Berlin LOS B-C 5560 Schöneiche b. Bln. Schöneiche bei Dahme/Ma",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 119).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 119,
+    "pdf_excerpt": "Beelitz Schönefeld LDS B-C 5957 BER FLH (Schönefeld) X Schönefeld bei Luckenwalde TF 6454 Schöneweide b Luckw. Schönefeld bei Niederg. TF 6746 Schönefeld b Jüterbg Schöneiche TF 6257 Schöneiche b. Zossen Schöneiche b. Berlin LOS B-C 5560 Schöneiche b. Bln. Schöneiche bei Dahme/Ma",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "8c01afea72a24be7",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=120",
+    "title": "ABl. Nr. 55 / 14. Dezember 2026 \t4140",
+    "published_at": "2026-12-16T00:06:14.106Z",
+    "ingested_at": "2026-12-16T00:06:14.106Z",
+    "raw_excerpt": "Waben- nummer Name der Wabe bzw. Flächenzone DB S- Bahn HANS ODEG NEB BOB SPNV-Bahnhof bedient Schöneweide bei Luckenwalde TF 6454 Schöneweide b Luckw. Schönfeld BAR 5161 Tempelfelde Schönfeld OPR 4841 Dreetz Schönfeld OSL 7064 Kittlitz Schönfeld PR 4131 Premslin Schönfeld bei Kl",
+    "ai_summary": "Waben- nummer Name der Wabe bzw. Flächenzone DB S- Bahn HANS ODEG NEB BOB SPNV-Bahnhof bedient Schöneweide bei Luckenwalde TF 6454 Schöneweide b Luckw. Schönfeld BAR 5161 Tempelfelde Schönfeld OPR 4841 Dreetz Schönfeld OSL 7064 Kittlitz Schönfeld PR 4131 Premslin Schönfeld bei Kl",
+    "tags": [
+      "verkehr"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 120).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 120,
+    "pdf_excerpt": "Waben- nummer Name der Wabe bzw. Flächenzone DB S- Bahn HANS ODEG NEB BOB SPNV-Bahnhof bedient Schöneweide bei Luckenwalde TF 6454 Schöneweide b Luckw. Schönfeld BAR 5161 Tempelfelde Schönfeld OPR 4841 Dreetz Schönfeld OSL 7064 Kittlitz Schönfeld PR 4131 Premslin Schönfeld bei Kl",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "87af7dfe1514234b",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=118",
+    "title": "SPNV-Bahnhof bedient",
+    "published_at": "2026-12-16T00:06:14.106Z",
+    "ingested_at": "2026-12-16T00:06:14.106Z",
+    "raw_excerpt": "axdorf Schabernack PR 3738 Meyenburg Schacksdorf EE 7661 Schacksdorf Schäcksdorf LDS 6858 Drahnsdorf Schadewitz EE 7757 Gruhno Schadow LOS 6669 Niewisch Schäferei MOL 5473 Golzow (MOL) Schäpe PM 6148 Schäpe Schapow UM 3660 Schönermark b. Prenz Scharfenberg OPR 4141 Scharfe",
+    "ai_summary": "axdorf Schabernack PR 3738 Meyenburg Schacksdorf EE 7661 Schacksdorf Schäcksdorf LDS 6858 Drahnsdorf Schadewitz EE 7757 Gruhno Schadow LOS 6669 Niewisch Schäferei MOL 5473 Golzow (MOL) Schäpe PM 6148 Schäpe Schapow UM 3660 Schönermark b. Prenz Scharfenberg OPR 4141 Scharfe",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 118).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 118,
+    "pdf_excerpt": "axdorf Schabernack PR 3738 Meyenburg Schacksdorf EE 7661 Schacksdorf Schäcksdorf LDS 6858 Drahnsdorf Schadewitz EE 7757 Gruhno Schadow LOS 6669 Niewisch Schäferei MOL 5473 Golzow (MOL) Schäpe PM 6148 Schäpe Schapow UM 3660 Schönermark b. Prenz Scharfenberg OPR 4141 Scharfe",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Rahnsdorf",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "859c700d78507d2b",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=88",
+    "title": "Großwudicke \tHVL \t5337 \tGroßwudicke \tX",
+    "published_at": "2026-12-16T00:06:14.105Z",
+    "ingested_at": "2026-12-16T00:06:14.105Z",
+    "raw_excerpt": "6541 Grubo Gruhno EE 7757 Gruhno Grumsin UM 4463 Altkünkendorf Grüna TF 6651 Neuhof (TF) Grünaue HVL 5439 Mögelin Grünberg UM 3667 Bagemühl Grünbergallee B B-AB 5656 Berlin AB X Grüneberg OHV 4753 Grüneberg X X Grünefeld HVL B-C 5249 Paaren im Glien Grüneiche PM 6143",
+    "ai_summary": "6541 Grubo Gruhno EE 7757 Gruhno Grumsin UM 4463 Altkünkendorf Grüna TF 6651 Neuhof (TF) Grünaue HVL 5439 Mögelin Grünberg UM 3667 Bagemühl Grünbergallee B B-AB 5656 Berlin AB X Grüneberg OHV 4753 Grüneberg X X Grünefeld HVL B-C 5249 Paaren im Glien Grüneiche PM 6143",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 88).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 88,
+    "pdf_excerpt": "6541 Grubo Gruhno EE 7757 Gruhno Grumsin UM 4463 Altkünkendorf Grüna TF 6651 Neuhof (TF) Grünaue HVL 5439 Mögelin Grünberg UM 3667 Bagemühl Grünbergallee B B-AB 5656 Berlin AB X Grüneberg OHV 4753 Grüneberg X X Grünefeld HVL B-C 5249 Paaren im Glien Grüneiche PM 6143",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Grünau",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "51293b6329f41728",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=93",
+    "title": "Jeserig/Fläming \tPM \t6541 \tGrubo",
+    "published_at": "2026-12-16T00:06:14.105Z",
+    "ingested_at": "2026-12-16T00:06:14.105Z",
+    "raw_excerpt": "imsthal X Joachimsthal Kaiserbahnhof BAR 4561 Joachimsthal X Jocksdorf SPN 7375 Simmersdorf Johannisthal OHV 4951 Hohenbruch Jühnsdorf TF B-C 6055 Jühnsdorf Julianenhof MOL 5366 Pritzhagen Julius-Leber-Brücke (Kolonnenstraße) B B-AB 5555 Berlin AB X Jülitz HVL 4939 Großders",
+    "ai_summary": "imsthal X Joachimsthal Kaiserbahnhof BAR 4561 Joachimsthal X Jocksdorf SPN 7375 Simmersdorf Johannisthal OHV 4951 Hohenbruch Jühnsdorf TF B-C 6055 Jühnsdorf Julianenhof MOL 5366 Pritzhagen Julius-Leber-Brücke (Kolonnenstraße) B B-AB 5555 Berlin AB X Jülitz HVL 4939 Großders",
+    "tags": [
+      "verkehr"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 93).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 93,
+    "pdf_excerpt": "imsthal X Joachimsthal Kaiserbahnhof BAR 4561 Joachimsthal X Jocksdorf SPN 7375 Simmersdorf Johannisthal OHV 4951 Hohenbruch Jühnsdorf TF B-C 6055 Jühnsdorf Julianenhof MOL 5366 Pritzhagen Julius-Leber-Brücke (Kolonnenstraße) B B-AB 5555 Berlin AB X Jülitz HVL 4939 Großders",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Johannisthal",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "dc8fdbd2a9a558ee",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=99",
+    "title": "Krewitz \tUM \t3758 \tBuchenhain",
+    "published_at": "2026-12-16T00:06:14.105Z",
+    "ingested_at": "2026-12-16T00:06:14.105Z",
+    "raw_excerpt": "60 Gollmitz (UM) Krohnhorst UM 4060 Krohnhorst Kroppen OSL 8062 Kroppen Krossen LDS 6858 Drahnsdorf Krugau LDS 6664 Dürrenhofe Kruge MOL 5063 Gersdorf (MOL) Krügersdorf LOS 6369 Beeskow Krüllenkempe OPR 4738 Lohm Krumbeck PR 3834 Lütkendorf Krummenpfahl MOL 4964 Dannenber",
+    "ai_summary": "60 Gollmitz (UM) Krohnhorst UM 4060 Krohnhorst Kroppen OSL 8062 Kroppen Krossen LDS 6858 Drahnsdorf Krugau LDS 6664 Dürrenhofe Kruge MOL 5063 Gersdorf (MOL) Krügersdorf LOS 6369 Beeskow Krüllenkempe OPR 4738 Lohm Krumbeck PR 3834 Lütkendorf Krummenpfahl MOL 4964 Dannenber",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 99).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 99,
+    "pdf_excerpt": "60 Gollmitz (UM) Krohnhorst UM 4060 Krohnhorst Kroppen OSL 8062 Kroppen Krossen LDS 6858 Drahnsdorf Krugau LDS 6664 Dürrenhofe Kruge MOL 5063 Gersdorf (MOL) Krügersdorf LOS 6369 Beeskow Krüllenkempe OPR 4738 Lohm Krumbeck PR 3834 Lütkendorf Krummenpfahl MOL 4964 Dannenber",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Rahnsdorf",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "81cd1bd5ebd3aad7",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=67",
+    "title": "Altbuchhorst \tLOS \tB-C \t5762 \tFangschleuse",
+    "published_at": "2026-12-16T00:06:14.104Z",
+    "ingested_at": "2026-12-16T00:06:14.104Z",
+    "raw_excerpt": "Altfriesack Alt-Galow UM 4467 Schöneberg Altgarz HVL 5039 Rhinow Altgaul MOL 4966 Altranft Altglienicke B B-AB 5656 Berlin AB X Altglietzen MOL 4867 Hohenwutzen Altglobsow OHV 4251 Altglobsow Altgolßen LDS 6759 Golßen Althüttendorf BAR 4562 Althüttendorf Altkünkendorf UM",
+    "ai_summary": "Altfriesack Alt-Galow UM 4467 Schöneberg Altgarz HVL 5039 Rhinow Altgaul MOL 4966 Altranft Altglienicke B B-AB 5656 Berlin AB X Altglietzen MOL 4867 Hohenwutzen Altglobsow OHV 4251 Altglobsow Altgolßen LDS 6759 Golßen Althüttendorf BAR 4562 Althüttendorf Altkünkendorf UM",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 67).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 67,
+    "pdf_excerpt": "Altfriesack Alt-Galow UM 4467 Schöneberg Altgarz HVL 5039 Rhinow Altgaul MOL 4966 Altranft Altglienicke B B-AB 5656 Berlin AB X Altglietzen MOL 4867 Hohenwutzen Altglobsow OHV 4251 Altglobsow Altgolßen LDS 6759 Golßen Althüttendorf BAR 4562 Althüttendorf Altkünkendorf UM",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Altglienicke",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "76dac2d0333ff2c0",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=70",
+    "title": "Berlin Nordbahnhof \tB \tB-AB \t5555 \tBerlin AB \tX",
+    "published_at": "2026-12-16T00:06:14.104Z",
+    "ingested_at": "2026-12-16T00:06:14.104Z",
+    "raw_excerpt": "B-AB 5656 Berlin AB X X X Berlin Zoologischer Garten B B-AB 5555 Berlin AB X X X Berlin-Adlershof B B-AB 5656 Berlin AB X Berlin-Blankenburg B B-AB 5656 Berlin AB X Berlin-Buch B B-AB 5656 Berlin AB X Berlin-Charlottenburg B B-AB 5555 Berlin AB X X X Berlinchen OPR",
+    "ai_summary": "B-AB 5656 Berlin AB X X X Berlin Zoologischer Garten B B-AB 5555 Berlin AB X X X Berlin-Adlershof B B-AB 5656 Berlin AB X Berlin-Blankenburg B B-AB 5656 Berlin AB X Berlin-Buch B B-AB 5656 Berlin AB X Berlin-Charlottenburg B B-AB 5555 Berlin AB X X X Berlinchen OPR",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 70).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 70,
+    "pdf_excerpt": "B-AB 5656 Berlin AB X X X Berlin Zoologischer Garten B B-AB 5555 Berlin AB X X X Berlin-Adlershof B B-AB 5656 Berlin AB X Berlin-Blankenburg B B-AB 5656 Berlin AB X Berlin-Buch B B-AB 5656 Berlin AB X Berlin-Charlottenburg B B-AB 5555 Berlin AB X X X Berlinchen OPR",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Adlershof",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "ac9ad0404105a8af",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=73",
+    "title": "Bornsdorf \tLDS \t7160 \tBornsdorf",
+    "published_at": "2026-12-16T00:06:14.104Z",
+    "ingested_at": "2026-12-16T00:06:14.104Z",
+    "raw_excerpt": "MOL 4865 Bralitz Brand LDS 6661 Brand Brand Tropical Island LDS 6661 Brand X Brandenburg Altstadt BRB BRB-AB 5742 Brandenburg AB X Brandenburg an der Havel BRB BRB-AB 5742 Brandenburg AB Brandenburg Hbf BRB BRB-AB 5742 Brandenburg AB X Brandenburger Tor B B-AB 5555 Berli",
+    "ai_summary": "MOL 4865 Bralitz Brand LDS 6661 Brand Brand Tropical Island LDS 6661 Brand X Brandenburg Altstadt BRB BRB-AB 5742 Brandenburg AB X Brandenburg an der Havel BRB BRB-AB 5742 Brandenburg AB Brandenburg Hbf BRB BRB-AB 5742 Brandenburg AB X Brandenburger Tor B B-AB 5555 Berli",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Altstadt Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 73).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 73,
+    "pdf_excerpt": "MOL 4865 Bralitz Brand LDS 6661 Brand Brand Tropical Island LDS 6661 Brand X Brandenburg Altstadt BRB BRB-AB 5742 Brandenburg AB X Brandenburg an der Havel BRB BRB-AB 5742 Brandenburg AB Brandenburg Hbf BRB BRB-AB 5742 Brandenburg AB X Brandenburger Tor B B-AB 5555 Berli",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Altstadt Köpenick",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4466938,
+    "lng": 13.5769665,
+    "is_mock": false
+  },
+  {
+    "id": "045575124e705a1c",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=79",
+    "title": "SPNV-Bahnhof bedient",
+    "published_at": "2026-12-16T00:06:14.104Z",
+    "ingested_at": "2026-12-16T00:06:14.104Z",
+    "raw_excerpt": "Prign) OPR 4142 Dossow X Drachhausen SPN 6969 Drachhausen Drahendorf LOS 5968 Drahendorf Drahnsdorf LDS 6858 Drahnsdorf X Dranse OPR 4043 Dranse Drasdo EE 7555 Drasdo Drebkau SPN CB-C 7468 Drebkau X Dreesch UM 3764 Drense Dreetz OPR 4841 Dreetz Drehnow SPN CB-C 6970",
+    "ai_summary": "Prign) OPR 4142 Dossow X Drachhausen SPN 6969 Drachhausen Drahendorf LOS 5968 Drahendorf Drahnsdorf LDS 6858 Drahnsdorf X Dranse OPR 4043 Dranse Drasdo EE 7555 Drasdo Drebkau SPN CB-C 7468 Drebkau X Dreesch UM 3764 Drense Dreetz OPR 4841 Dreetz Drehnow SPN CB-C 6970",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 79).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 79,
+    "pdf_excerpt": "Prign) OPR 4142 Dossow X Drachhausen SPN 6969 Drachhausen Drahendorf LOS 5968 Drahendorf Drahnsdorf LDS 6858 Drahnsdorf X Dranse OPR 4043 Dranse Drasdo EE 7555 Drasdo Drebkau SPN CB-C 7468 Drebkau X Dreesch UM 3764 Drense Dreetz OPR 4841 Dreetz Drehnow SPN CB-C 6970",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Rahnsdorf",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "71f0bf49c4d0899e",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=81",
+    "title": "Name der Wabe bzw.",
+    "published_at": "2026-12-16T00:06:14.104Z",
+    "ingested_at": "2026-12-16T00:06:14.104Z",
+    "raw_excerpt": "n (PR) Falkenhagen Gewerbepark Prignitz (PR) PR 4037 Falkenhagen (PR) X Falkenhain LDS 6858 Drahnsdorf Falkenrehde HVL P-C/B-C 5548 Falkenrehde Falkensee HVL B-C 5350 Falkensee X X Falkenthal OHV 4654 Falkenthal Falkenwalde UM 3864 Hohengüstow Fangschleuse LOS B-C 5762 Fan",
+    "ai_summary": "n (PR) Falkenhagen Gewerbepark Prignitz (PR) PR 4037 Falkenhagen (PR) X Falkenhain LDS 6858 Drahnsdorf Falkenrehde HVL P-C/B-C 5548 Falkenrehde Falkensee HVL B-C 5350 Falkensee X X Falkenthal OHV 4654 Falkenthal Falkenwalde UM 3864 Hohengüstow Fangschleuse LOS B-C 5762 Fan",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 81).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 81,
+    "pdf_excerpt": "n (PR) Falkenhagen Gewerbepark Prignitz (PR) PR 4037 Falkenhagen (PR) X Falkenhain LDS 6858 Drahnsdorf Falkenrehde HVL P-C/B-C 5548 Falkenrehde Falkensee HVL B-C 5350 Falkensee X X Falkenthal OHV 4654 Falkenthal Falkenwalde UM 3864 Hohengüstow Fangschleuse LOS B-C 5762 Fan",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Rahnsdorf",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "2f718f8ac9533f70",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634#page=35",
+    "title": "Die Mitnahme von Kindern unter 6 Jahren, eines Kinderwagens und Gepäck ist zugelassen. Es gilt der Teil",
+    "published_at": "2026-12-16T00:06:14.102Z",
+    "ingested_at": "2026-12-16T00:06:14.102Z",
+    "raw_excerpt": "des Schülertickets Berlin AB sind berechtigt, die Linie 369 zwischen den Haltestellen „Waldfriedhof Müggelheim“ und „Gosen, Müggelpark“ zu nutzen.",
+    "ai_summary": "des Schülertickets Berlin AB sind berechtigt, die Linie 369 zwischen den Haltestellen „Waldfriedhof Müggelheim“ und „Gosen, Müggelpark“ zu nutzen.",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 35).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634",
+    "pdf_page": 35,
+    "pdf_excerpt": "des Schülertickets Berlin AB sind berechtigt, die Linie 369 zwischen den Haltestellen „Waldfriedhof Müggelheim“ und „Gosen, Müggelpark“ zu nutzen.",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_55_4021_4176_online.pdf?ts=1797233634"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Müggelheim",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "6befa9d895406fd5",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1751937.php",
+    "title": "Öffentliche Führungen durch die Gedenkstätte Köpenicker Blutwoche",
+    "published_at": "2026-12-15T13:13:00.000Z",
+    "ingested_at": "2026-12-16T00:06:10.092Z",
+    "raw_excerpt": "Ort: Ehem. Amtsgerichtsgefängnis Köpenick, Puchanstr. 12, 12555 Berlin Zeit: 16. Dezember 2026 und 6. Januar 2027, jeweils um 18 Uhr Die bezirkliche Gedenkstätte Köpenicker Blutwoche erinnert an eine bis dahin beispiellose Verhaftungs- und Gewaltwelle der Nationalsozialisten, die als „Köpenicker Blutwoche“ bekannt wurde. Vom 21. bis 26.",
+    "ai_summary": "Ort: Ehem. Amtsgerichtsgefängnis Köpenick, Puchanstr. 12, 12555 Berlin Zeit: 16. Dezember 2026 und 6. Januar 2027, jeweils um 18 Uhr Die bezirkliche Gedenkstätte Köpenicker Blutwoche erinnert an eine bis dahin beispiellose Verhaftungs- und Gewaltwelle der Nationalsozialisten, die als „Köpenicker Blutwoche“ bekannt wurde. Vom 21. bis 26.",
+    "tags": [
+      "verwaltung"
+    ],
+    "location": "Bahnhof Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1751937.php"
+      }
+    ],
+    "alias_ids": [],
+    "addresses": [
+      "Puchanstr. 12"
+    ],
+    "street": "Puchanstr.",
+    "geocode_precision": "address",
+    "lat": 52.4548173,
+    "lng": 13.5788551,
+    "is_mock": false
+  },
+  {
     "id": "132574a028f03ef0",
     "source_id": "bezirksamt-tk",
     "source": "Bezirksamt Treptow-Köpenick",
@@ -1412,7 +1723,8 @@
     "alias_ids": [],
     "district": "Treptow",
     "addresses": [],
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-16T00:06:09.191Z"
   },
   {
     "id": "85f24f5ffba88647",
@@ -1447,7 +1759,8 @@
     "geocode_precision": "area",
     "lat": 52.4450491,
     "lng": 13.5754153,
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-16T00:06:09.191Z"
   },
   {
     "id": "4d24a1a7e81582bc",
@@ -1518,7 +1831,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-14T20:32:41.950Z"
+    "last_seen_at": "2026-12-16T00:06:09.191Z"
   },
   {
     "id": "fa5d7b771eb5a8e4",
@@ -1554,7 +1867,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-14T20:32:41.950Z"
+    "last_seen_at": "2026-12-16T00:06:09.191Z"
   },
   {
     "id": "87fa63865bb4034d",
@@ -1585,7 +1898,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-14T20:32:41.950Z"
+    "last_seen_at": "2026-12-16T00:06:09.191Z"
   },
   {
     "id": "773f2cffda29eae8",
@@ -1622,7 +1935,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-14T20:32:41.950Z"
+    "last_seen_at": "2026-12-16T00:06:09.191Z"
   },
   {
     "id": "af5b50daa03a8382",
@@ -1657,7 +1970,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-14T20:32:41.950Z"
+    "last_seen_at": "2026-12-16T00:06:09.191Z"
   },
   {
     "id": "9ec6aba9d04c4608",
@@ -1695,7 +2008,7 @@
     "lat": 52.445424,
     "lng": 13.5933567,
     "is_mock": false,
-    "last_seen_at": "2026-12-14T20:32:41.950Z"
+    "last_seen_at": "2026-12-16T00:06:09.191Z"
   },
   {
     "id": "afdf58e18cb20713",
@@ -1729,7 +2042,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-14T20:32:41.950Z"
+    "last_seen_at": "2026-12-16T00:06:09.191Z"
   },
   {
     "id": "e50bbfe66bdd0e64",
@@ -1762,7 +2075,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-14T20:32:41.950Z"
+    "last_seen_at": "2026-12-16T00:06:09.191Z"
   },
   {
     "id": "a150f221d6c46180",
@@ -1795,6 +2108,243 @@
     "addresses": [],
     "is_mock": false,
     "last_seen_at": "2026-12-14T20:32:41.950Z"
+  },
+  {
+    "id": "b46a2b092bb48342",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298058&ls=40&c=13&date_start=06.12.2026",
+    "title": "Kinder Kinder",
+    "published_at": "2026-12-06T12:59:52.542Z",
+    "ingested_at": "2026-12-06T12:59:52.542Z",
+    "raw_excerpt": "Logo Kulturküche Bohnsdorf Kinder Kinder Ausstellungen Termin: 15.12.2026 13:00 - 18:00 Uhr Veranstaltungsort: Kulturküche Bohnsdorf in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 15. Dezember um 13:00 in Kulturküche Bohnsdorf.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-15T12:00:00.000Z",
+    "event_end_at": "2026-12-15T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
+    "venue": "Kulturküche Bohnsdorf",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298058"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Bohnsdorf",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4015333,
+    "lng": 13.5704821,
+    "is_mock": false
+  },
+  {
+    "id": "348d91e25e12f7ad",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=299654&ls=40&c=13&date_start=06.12.2026",
+    "title": "Konzert: Maria Viksnina Solo",
+    "published_at": "2026-12-06T12:59:52.542Z",
+    "ingested_at": "2026-12-06T12:59:52.542Z",
+    "raw_excerpt": "Kulturhaus Baumschulenweg Konzert: Maria Viksnina Solo Musik, Konzerte Weihnachtszeit, Jahreswechsel Termin: 15.12.2026 19:00 Uhr Veranstaltungsort: Kulturhaus Baumschulenweg in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 15. Dezember um 19:00 in Kulturhaus Baumschulenweg.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-15T18:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
+    "venue": "Kulturhaus Baumschulenweg",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=299654"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.465534,
+    "lng": 13.4893339,
+    "is_mock": false
+  },
+  {
+    "id": "f8686288f93b788d",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=296735&ls=40&c=13&date_start=06.12.2026",
+    "title": "„Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal",
+    "published_at": "2026-12-06T12:59:52.541Z",
+    "ingested_at": "2026-12-06T12:59:52.541Z",
+    "raw_excerpt": "CCB Fotoclub Berlin Treptow / Montage Pressestelle TK „Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal Ausstellungen Termin: 15.12.2026 12:00 - 19:00 Uhr Veranstaltungsort: Galerie Rathaus Johannisthal in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 15. Dezember um 12:00 in Galerie Rathaus Johannisthal.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-15T11:00:00.000Z",
+    "event_end_at": "2026-12-15T18:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
+    "venue": "Galerie Rathaus Johannisthal",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=296735"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Johannisthal",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "is_mock": false
+  },
+  {
+    "id": "f0723361b21646dc",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=293752&ls=40&c=13&date_start=06.12.2026",
+    "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
+    "published_at": "2026-12-06T12:59:52.540Z",
+    "ingested_at": "2026-12-06T12:59:52.541Z",
+    "raw_excerpt": "Dokumentationszentrum NS-Zwangsarbeit Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken Ausstellungen Termin: 15.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 15. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-15T09:00:00.000Z",
+    "event_end_at": "2026-12-15T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=293752"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
+  },
+  {
+    "id": "f579f7840fae4ddf",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298058&ls=40&c=13&date_start=06.12.2026",
+    "title": "Kinder Kinder",
+    "published_at": "2026-12-06T12:59:52.539Z",
+    "ingested_at": "2026-12-06T12:59:52.539Z",
+    "raw_excerpt": "Logo Kulturküche Bohnsdorf Kinder Kinder Ausstellungen Termin: 14.12.2026 13:00 - 18:00 Uhr Veranstaltungsort: Kulturküche Bohnsdorf in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 14. Dezember um 13:00 in Kulturküche Bohnsdorf.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-14T12:00:00.000Z",
+    "event_end_at": "2026-12-14T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
+    "venue": "Kulturküche Bohnsdorf",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298058"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Bohnsdorf",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4015333,
+    "lng": 13.5704821,
+    "is_mock": false
+  },
+  {
+    "id": "8f3c2807cb816f86",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=295565&ls=40&c=13&date_start=06.12.2026",
+    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
+    "published_at": "2026-12-06T12:59:52.539Z",
+    "ingested_at": "2026-12-06T12:59:52.540Z",
+    "raw_excerpt": "dznsza Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen Ausstellungen Termin: 15.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 15. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-15T09:00:00.000Z",
+    "event_end_at": "2026-12-15T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=295565"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
   },
   {
     "id": "1b6c5358bf3c6fe1",
@@ -8872,592 +9422,6 @@
     ],
     "street": "Beutelweg",
     "geocode_precision": "address",
-    "is_mock": false,
-    "last_seen_at": "2026-11-23T14:11:26.457Z"
-  },
-  {
-    "id": "efac072e011fd11d",
-    "source_id": "amtsblatt-berlin",
-    "source": "Amtsblatt für Berlin",
-    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_50_3597_3680_online.pdf?ts=1794559521#page=80",
-    "title": "ABl. Nr. 50 / 13. November 2026 \t3676",
-    "published_at": "2026-11-13T11:57:55.828Z",
-    "ingested_at": "2026-11-13T11:57:55.828Z",
-    "raw_excerpt": "ABl. Nr. 50 / 13. November 2026 3676 Gerichte Gerichte Aufgebote Amtsgericht Köpenick Aktenzeichen 71 II 11/26 Herr Frank Nitschke, Rinntaler Steig 4, 12559 Berlin, hat den Antrag auf Kraftloserklärung mehrerer abhandengekommener Urkunden bei Gericht eingereicht. Es handelt sich um den Grundschuldb",
-    "ai_summary": "ABl. Nr. 50 / 13. November 2026 3676 Gerichte Gerichte Aufgebote Amtsgericht Köpenick Aktenzeichen 71 II 11/26 Herr Frank Nitschke, Rinntaler Steig 4, 12559 Berlin, hat den Antrag auf Kraftloserklärung mehrerer abhandengekommener Urkunden bei Gericht eingereicht. Es handelt sich um den Grundschuldb",
-    "tags": [
-      "politik",
-      "verwaltung"
-    ],
-    "location": "Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.5,
-    "election_relevant": false,
-    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 80).",
-    "document_type": "pdf",
-    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_50_3597_3680_online.pdf?ts=1794559521",
-    "pdf_page": 80,
-    "pdf_excerpt": "ABl. Nr. 50 / 13. November 2026 3676 Gerichte Gerichte Aufgebote Amtsgericht Köpenick Aktenzeichen 71 II 11/26 Herr Frank Nitschke, Rinntaler Steig 4, 12559 Berlin, hat den Antrag auf Kraftloserklärung mehrerer abhandengekommener Urkunden bei Gericht eingereicht. Es handelt sich um den Grundschuldb",
-    "source_refs": [
-      {
-        "name": "Amtsblatt für Berlin",
-        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_50_3597_3680_online.pdf?ts=1794559521"
-      }
-    ],
-    "alias_ids": [],
-    "addresses": [],
-    "geocode_precision": "area",
-    "lat": 52.4450491,
-    "lng": 13.5754153,
-    "is_mock": false,
-    "last_seen_at": "2026-11-19T12:37:24.932Z"
-  },
-  {
-    "id": "12f3228401a16b40",
-    "source_id": "amtsblatt-berlin",
-    "source": "Amtsblatt für Berlin",
-    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_50_3597_3680_online.pdf?ts=1794559521#page=81",
-    "title": "ABl. Nr. 50 / 13. November 2026 \t3677",
-    "published_at": "2026-11-13T11:57:55.828Z",
-    "ingested_at": "2026-11-13T11:57:55.828Z",
-    "raw_excerpt": "ABl. Nr. 50 / 13. November 2026 3677 Gerichte Amtsgericht Köpenick Aktenzeichen 71 II 07/26 Der Grundschuldbrief, Gruppe 02, Briefnummer 16959377, über die im Grundbuch des Amtsgerichts Köpenick, Gemarkung Treptow, Blatt 15671N, in Abteilung III Nummer 4 eingetragene Grundschuld zu 105 000 Euro 15",
-    "ai_summary": "ABl. Nr. 50 / 13. November 2026 3677 Gerichte Amtsgericht Köpenick Aktenzeichen 71 II 07/26 Der Grundschuldbrief, Gruppe 02, Briefnummer 16959377, über die im Grundbuch des Amtsgerichts Köpenick, Gemarkung Treptow, Blatt 15671N, in Abteilung III Nummer 4 eingetragene Grundschuld zu 105 000 Euro 15",
-    "tags": [
-      "verwaltung"
-    ],
-    "location": "Bahnhof Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.5,
-    "election_relevant": false,
-    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 81).",
-    "document_type": "pdf",
-    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_50_3597_3680_online.pdf?ts=1794559521",
-    "pdf_page": 81,
-    "pdf_excerpt": "ABl. Nr. 50 / 13. November 2026 3677 Gerichte Amtsgericht Köpenick Aktenzeichen 71 II 07/26 Der Grundschuldbrief, Gruppe 02, Briefnummer 16959377, über die im Grundbuch des Amtsgerichts Köpenick, Gemarkung Treptow, Blatt 15671N, in Abteilung III Nummer 4 eingetragene Grundschuld zu 105 000 Euro 15",
-    "source_refs": [
-      {
-        "name": "Amtsblatt für Berlin",
-        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_50_3597_3680_online.pdf?ts=1794559521"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "area",
-    "lat": 52.4582123,
-    "lng": 13.5823726,
-    "is_mock": false,
-    "last_seen_at": "2026-11-19T12:37:24.932Z"
-  },
-  {
-    "id": "9830d6dd4d9f95cd",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1739060.php",
-    "title": "Neue Spielgeräte für den Kinderspielplatz Philipp-Jacob-Rauch-Straße 64 in Müggelheim",
-    "published_at": "2026-11-13T11:50:00.000Z",
-    "ingested_at": "2026-11-13T11:57:49.148Z",
-    "raw_excerpt": "Die Arbeiten beginnen voraussichtlich bereits in der 47. KW 2026 (16. bis 22. November 2026) Das Straßen- und Grünflächenamt tauscht die alten, in die Jahre gekommenen Spielgeräte auf diesem Spielplatz komplett gegen neue aus und erweitert dabei zusätzlich das Spielangebot. Für die Ausführung der Arbeiten muss der Spielplatz aus Sicherheitsgründen mit einem stabilen Bauzaun eingezäunt werden und ist nicht nutzbar.",
-    "ai_summary": "Die Arbeiten beginnen voraussichtlich bereits in der 47. KW 2026 (16. bis 22. November 2026) Das Straßen- und Grünflächenamt tauscht die alten, in die Jahre gekommenen Spielgeräte auf diesem Spielplatz komplett gegen neue aus und erweitert dabei zusätzlich das Spielangebot. Für die Ausführung der Arbeiten muss der Spielplatz aus Sicherheitsgründen mit einem stabilen Bauzaun eingezäunt werden und ist nicht nutzbar.",
-    "tags": [
-      "verwaltung",
-      "verkehr",
-      "infrastruktur"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1739060.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Müggelheim",
-    "addresses": [
-      "Rauch-Straße 64"
-    ],
-    "street": "Rauch-Straße",
-    "geocode_precision": "address",
-    "lat": 52.4153263,
-    "lng": 13.6497516,
-    "is_mock": false,
-    "last_seen_at": "2026-11-23T14:11:26.457Z"
-  },
-  {
-    "id": "af2b540cafb551fe",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738969.php",
-    "title": "Wenn Clowns grau werden: BULABAN bringt Humor und Fantasie nach Treptow-Köpenick",
-    "published_at": "2026-11-13T09:22:00.000Z",
-    "ingested_at": "2026-11-13T11:57:49.149Z",
-    "raw_excerpt": "Das Bezirksamt möchte auf die Pressemitteilung vom ABC-Hirschgarten aufmerksam machen: Zeit: Donnerstag, 10. Dezember 2026, 10 Uhr und Samstag, 12. Dezember, 16 Uhr Ort: ABC Hirschgarten – Saal, Hirschgartenstraße 14, 12555 Berlin Jeder weiß, dass Clowns niemals so handeln, wie es von ihnen erwartet wird: Aus Gehen wird Stürzen, Sitzen sieht aus wie Tanzen, ihr Essen ist lebendig und macht eine Sauerei …",
-    "ai_summary": "Das Bezirksamt möchte auf die Pressemitteilung vom ABC-Hirschgarten aufmerksam machen: Zeit: Donnerstag, 10. Dezember 2026, 10 Uhr und Samstag, 12. Dezember, 16 Uhr Ort: ABC Hirschgarten – Saal, Hirschgartenstraße 14, 12555 Berlin Jeder weiß, dass Clowns niemals so handeln, wie es von ihnen erwartet wird: Aus Gehen wird Stürzen, Sitzen sieht aus wie Tanzen, ihr Essen ist lebendig und macht eine Sauerei …",
-    "tags": [
-      "verwaltung",
-      "verkehr"
-    ],
-    "location": "Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738969.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [
-      "Hirschgartenstraße 14"
-    ],
-    "street": "Hirschgartenstraße",
-    "geocode_precision": "address",
-    "lat": 52.4559155,
-    "lng": 13.5970528,
-    "is_mock": false,
-    "last_seen_at": "2026-11-23T14:11:26.457Z"
-  },
-  {
-    "id": "5f95be3190dec0e7",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738966.php",
-    "title": "Chanukka gemeinsam feiern: Jüdisches Lichterfest in der Alten Schule Adlershof",
-    "published_at": "2026-11-13T08:25:00.000Z",
-    "ingested_at": "2026-11-13T11:57:49.149Z",
-    "raw_excerpt": "Ein Nachmittag mit Kreativität, Musik und Begegnung – offen für Menschen aller Religionen und Weltanschauungen Veranstaltungsinformationen * Datum: Sonntag, 6. Dezember 2026 * Zeit: 14 bis 18 Uhr * Ort: Kulturzentrum Alte Schule Adlershof, Dörpfeldstraße 54, 12489 Berlin * Eintritt:",
-    "ai_summary": "Ein Nachmittag mit Kreativität, Musik und Begegnung – offen für Menschen aller Religionen und Weltanschauungen Veranstaltungsinformationen * Datum: Sonntag, 6. Dezember 2026 * Zeit: 14 bis 18 Uhr * Ort: Kulturzentrum Alte Schule Adlershof, Dörpfeldstraße 54, 12489 Berlin * Eintritt:",
-    "tags": [
-      "verwaltung",
-      "verkehr",
-      "infrastruktur"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738966.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Adlershof",
-    "addresses": [
-      "Dörpfeldstraße 54"
-    ],
-    "street": "Dörpfeldstraße",
-    "geocode_precision": "address",
-    "lat": 52.4388584,
-    "lng": 13.5498617,
-    "is_mock": false,
-    "last_seen_at": "2026-11-23T14:11:26.457Z"
-  },
-  {
-    "id": "6a9faf753538cecc",
-    "source_id": "polizei-berlin",
-    "source": "Polizei Berlin",
-    "source_url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1712872.php",
-    "title": "Festnahmen nach versuchtem Totschlag – Sieben Personen in Untersuchungshaft",
-    "published_at": "2026-11-12T14:45:00.000Z",
-    "ingested_at": "2026-11-13T11:57:46.807Z",
-    "raw_excerpt": "Ereignisort: Treptow-Köpenick",
-    "ai_summary": "Treptow-Köpenick",
-    "tags": [
-      "sicherheit"
-    ],
-    "location": "Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Die Meldung nennt Treptow-Köpenick oder einen Ort im Köpenicker Kerngebiet.",
-    "source_refs": [
-      {
-        "name": "Polizei Berlin",
-        "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1712872.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "area",
-    "lat": 52.4450491,
-    "lng": 13.5754153,
-    "is_mock": false,
-    "last_seen_at": "2026-11-22T12:21:21.355Z"
-  },
-  {
-    "id": "f5fc444b955bd17c",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738582.php",
-    "title": "Besser Radfahren über die Landesgrenze: Grünauer Weg nach Pflasterbearbeitung wird eingeweiht",
-    "published_at": "2026-11-12T11:48:00.000Z",
-    "ingested_at": "2026-11-13T11:57:49.149Z",
-    "raw_excerpt": "Zeit: 20. November 2026, um 13 Uhr Ort: Grünauer Weg im Ortsteil Schmöckwitz Bezirk Treptow-Köpenick und Gemeinde Eichwalde weihen verbesserte Radwegeverbindung gemeinsam ein Der Grünauer Weg in Schmöckwitz ist auf einem rund 350 Meter langen Abschnitt erfolgreich mit dem Verfahren „Precision Grinding“ bearbeitet worden. Das Kopfsteinpflaster wurde abgeschliffen und geglättet, sodass eine deutlich besser befahrbare Oberfläche für Radfahrende entstanden ist.",
-    "ai_summary": "Zeit: 20. November 2026, um 13 Uhr Ort: Grünauer Weg im Ortsteil Schmöckwitz Bezirk Treptow-Köpenick und Gemeinde Eichwalde weihen verbesserte Radwegeverbindung gemeinsam ein Der Grünauer Weg in Schmöckwitz ist auf einem rund 350 Meter langen Abschnitt erfolgreich mit dem Verfahren „Precision Grinding“ bearbeitet worden. Das Kopfsteinpflaster wurde abgeschliffen und geglättet, sodass eine deutlich besser befahrbare Oberfläche für Radfahrende entstanden ist.",
-    "tags": [
-      "verwaltung",
-      "verkehr"
-    ],
-    "location": "Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738582.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Grünau",
-    "addresses": [],
-    "geocode_precision": "area",
-    "lat": 52.4450491,
-    "lng": 13.5754153,
-    "is_mock": false,
-    "last_seen_at": "2026-11-23T14:11:26.457Z"
-  },
-  {
-    "id": "db982430185be0e7",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738460.php",
-    "title": "Köpenick die Weihnachtsinsel 2026",
-    "published_at": "2026-11-12T10:45:00.000Z",
-    "ingested_at": "2026-11-12T12:20:40.613Z",
-    "raw_excerpt": "Vom 11. bis 13. Dezember verwandelt sich die Schlossinsel wieder in ein festlichen Weihnachtsmarkt. Wenn der Duft von Glühwein und frisch gebackenem Stollen durch die Altstadt zieht, festliche Musik erklingt und die Lichter glänzen, ist es wieder so weit: Die Schlossinsel Köpenick wird zur Weihnachtsinsel! Vom 11. bis 13. Dezember 2026 lädt der traditionelle Weihnachtsmarkt unter dem Motto „Köpenick – die Weihnachtsinsel“ Groß und Klein zu einem stimmungsvollen Adventswochenende ein.",
-    "ai_summary": "Vom 11. bis 13. Dezember verwandelt sich die Schlossinsel wieder in ein festlichen Weihnachtsmarkt. Wenn der Duft von Glühwein und frisch gebackenem Stollen durch die Altstadt zieht, festliche Musik erklingt und die Lichter glänzen, ist es wieder so weit: Die Schlossinsel Köpenick wird zur Weihnachtsinsel! Vom 11. bis 13. Dezember 2026 lädt der traditionelle Weihnachtsmarkt unter dem Motto „Köpenick – die Weihnachtsinsel“ Groß und Klein zu einem stimmungsvollen Adventswochenende ein.",
-    "tags": [
-      "verwaltung",
-      "verkehr"
-    ],
-    "location": "Altstadt Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738460.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Altstadt Köpenick",
-    "addresses": [],
-    "geocode_precision": "area",
-    "lat": 52.4466938,
-    "lng": 13.5769665,
-    "is_mock": false,
-    "last_seen_at": "2026-11-23T14:11:26.457Z"
-  },
-  {
-    "id": "78a92d36a40ee44d",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738453.php",
-    "title": "Spielplatz Mosischstraße 10 in Baumschulenweg: Vorübergehende Sperrung vom 16.11.2026 bis voraussichtlich 15.01.2027",
-    "published_at": "2026-11-12T10:26:00.000Z",
-    "ingested_at": "2026-11-12T12:20:40.613Z",
-    "raw_excerpt": "Zeit: 16. November 2026 bis 15. Januar 2027 Ort: Spielplatz in der Mosischstraße 10 / Ecke Schöntaler Weg Der beliebte Spielplatz in der Mosischstraße 10 / Ecke Schöntaler Weg muss aus Sicherheitsgründen vorübergehend gesperrt werden. Die Sperrung ist für den Zeitraum vom 16. November 2026 bis voraussichtlich 15. Januar 2027 vorgesehen. Hintergrund ist der geplante Abriss der angrenzenden Turnhalle, an deren Stelle ein Neubau entstehen soll.",
-    "ai_summary": "Zeit: 16. November 2026 bis 15. Januar 2027 Ort: Spielplatz in der Mosischstraße 10 / Ecke Schöntaler Weg Der beliebte Spielplatz in der Mosischstraße 10 / Ecke Schöntaler Weg muss aus Sicherheitsgründen vorübergehend gesperrt werden. Die Sperrung ist für den Zeitraum vom 16. November 2026 bis voraussichtlich 15. Januar 2027 vorgesehen. Hintergrund ist der geplante Abriss der angrenzenden Turnhalle, an deren Stelle ein Neubau entstehen soll.",
-    "tags": [
-      "verwaltung",
-      "verkehr",
-      "infrastruktur"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738453.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [
-      "Mosischstraße 10"
-    ],
-    "street": "Mosischstraße",
-    "geocode_precision": "address",
-    "lat": 52.4682737,
-    "lng": 13.4853258,
-    "is_mock": false,
-    "last_seen_at": "2026-11-23T14:11:26.457Z"
-  },
-  {
-    "id": "4575473c487d8972",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738443.php",
-    "title": "Adventskonzerte 2026 der Chorgemeinschaft „pro musica“ am 28. und 29. November",
-    "published_at": "2026-11-12T10:24:00.000Z",
-    "ingested_at": "2026-11-12T12:20:40.613Z",
-    "raw_excerpt": "Zeit: Samstag, 28. November 2026, 11 Uhr, Sonntag, 29. November 2026, 11 Uhr Ort: Rathaus Treptow, Neue Krugallee 4, 12435 Berlin Eintritt: 10,00 Euro Alle Jahre wieder kommt das Christuskind auf die Erde nieder „wo wir Menschen sind!“: So lautet das Motto des diesjährigen Adventsprogramms der Chorgemeinschaft „pro musica“ Treptow e.V. Das meint zum einen: wo wir Menschen uns aufhalten, ob daheim oder in der Fremde; es meint aber zugleich:",
-    "ai_summary": "Zeit: Samstag, 28. November 2026, 11 Uhr, Sonntag, 29. November 2026, 11 Uhr Ort: Rathaus Treptow, Neue Krugallee 4, 12435 Berlin Eintritt: 10,00 Euro Alle Jahre wieder kommt das Christuskind auf die Erde nieder „wo wir Menschen sind!“: So lautet das Motto des diesjährigen Adventsprogramms der Chorgemeinschaft „pro musica“ Treptow e.V. Das meint zum einen: wo wir Menschen uns aufhalten, ob daheim oder in der Fremde; es meint aber zugleich:",
-    "tags": [
-      "verwaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738443.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [
-      "Krugallee 4"
-    ],
-    "street": "Krugallee",
-    "geocode_precision": "address",
-    "lat": 52.4684559,
-    "lng": 13.4942225,
-    "is_mock": false,
-    "last_seen_at": "2026-11-23T14:11:26.457Z"
-  },
-  {
-    "id": "6fab69d42b80f3e4",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738450.php",
-    "title": "Volkshochschule Baumschulenweg: Bauvorbereitende Maßnahmen in der Grünanlage Mörikestraße und auf den angrenzenden Freiflächen der Volkshochschule",
-    "published_at": "2026-11-12T10:10:00.000Z",
-    "ingested_at": "2026-11-12T12:20:40.613Z",
-    "raw_excerpt": "Das Bezirksamt plant eine Aufwertung der Grünanlage Mörikestraße sowie der Freiflächen rund um die Volkshochschule (VHS) Baumschulenweg. Die Maßnahme liegt im Fördergebiet „Baumschulenstraße – Köpenicker Landstraße”: https://baume-ecke-koepenicker.de/foerdergebiet/. Im Jahr 2023/2024 wurde im Rahmen des LZ-Förderprogramms das Freiraumkonzept „Freiraumachse Baumschulenweg” erarbeitet.",
-    "ai_summary": "Das Bezirksamt plant eine Aufwertung der Grünanlage Mörikestraße sowie der Freiflächen rund um die Volkshochschule (VHS) Baumschulenweg. Die Maßnahme liegt im Fördergebiet „Baumschulenstraße – Köpenicker Landstraße”: https://baume-ecke-koepenicker.de/foerdergebiet/. Im Jahr 2023/2024 wurde im Rahmen des LZ-Förderprogramms das Freiraumkonzept „Freiraumachse Baumschulenweg” erarbeitet.",
-    "tags": [
-      "verwaltung",
-      "verkehr",
-      "infrastruktur"
-    ],
-    "location": "Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738450.php"
-      }
-    ],
-    "alias_ids": [],
-    "addresses": [],
-    "geocode_precision": "area",
-    "lat": 52.4450491,
-    "lng": 13.5754153,
-    "is_mock": false,
-    "last_seen_at": "2026-11-23T14:11:26.457Z"
-  },
-  {
-    "id": "1ab083b13c0299ac",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738449.php",
-    "title": "Bezirksamt begrünt Spielplätze an der Engelhardstraße",
-    "published_at": "2026-11-12T10:03:00.000Z",
-    "ingested_at": "2026-11-12T12:20:40.613Z",
-    "raw_excerpt": "Das Straßen- und Grünflächenamt begann in dieser Woche mit den Pflanzarbeiten auf der dreieckigen Grünfläche zwischen Engelhardstraße und Nieberstraße. Dort entsteht seit rund einem Jahr ein naturnaher Spielplatz. Auch auf dem Spielplatz an der Engelhardstraße / Ecke Johannisthaler Park wird die bestehende Bepflanzung im Zuge der Arbeiten erneuert und ergänzt.",
-    "ai_summary": "Das Straßen- und Grünflächenamt begann in dieser Woche mit den Pflanzarbeiten auf der dreieckigen Grünfläche zwischen Engelhardstraße und Nieberstraße. Dort entsteht seit rund einem Jahr ein naturnaher Spielplatz. Auch auf dem Spielplatz an der Engelhardstraße / Ecke Johannisthaler Park wird die bestehende Bepflanzung im Zuge der Arbeiten erneuert und ergänzt.",
-    "tags": [
-      "verwaltung",
-      "verkehr"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738449.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Johannisthal",
-    "addresses": [],
-    "is_mock": false,
-    "last_seen_at": "2026-11-23T14:11:26.457Z"
-  },
-  {
-    "id": "95e1dbf28beae2ef",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738252.php",
-    "title": "Wuhletreff – Programmhighlights im Dezember 2026",
-    "published_at": "2026-11-12T09:57:00.000Z",
-    "ingested_at": "2026-11-12T12:20:40.613Z",
-    "raw_excerpt": "Ein Ort der Begegnung – gefördert vom Bezirksamt Treptow-Köpenick Der Dezember im Wuhletreff in Köpenick-Nord bietet wieder zahlreiche Gelegenheiten für Begegnung, Kultur und Bewegung. Die beliebte Begegnungsstätte lädt mit einem vielseitigen Programm insbesondere Seniorinnen und Senioren, aber auch andere interessierte Nachbar*innen herzlich ein. Hier eine Auswahl besonderer Veranstaltungen im Dezember: “Frühstücks-Lesung”",
-    "ai_summary": "Ein Ort der Begegnung – gefördert vom Bezirksamt Treptow-Köpenick Der Dezember im Wuhletreff in Köpenick-Nord bietet wieder zahlreiche Gelegenheiten für Begegnung, Kultur und Bewegung. Die beliebte Begegnungsstätte lädt mit einem vielseitigen Programm insbesondere Seniorinnen und Senioren, aber auch andere interessierte Nachbar*innen herzlich ein. Hier eine Auswahl besonderer Veranstaltungen im Dezember: “Frühstücks-Lesung”",
-    "tags": [
-      "verwaltung",
-      "wahl"
-    ],
-    "location": "Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.6,
-    "election_relevant": true,
-    "election_topic": "Wahl 2026",
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738252.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "area",
-    "lat": 52.4450491,
-    "lng": 13.5754153,
-    "is_mock": false,
-    "last_seen_at": "2026-11-23T14:11:26.457Z"
-  },
-  {
-    "id": "3cfa53b9a6078ddf",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738240.php",
-    "title": "Baume Adventsmarkt lädt zum Start in die Vorweihnachtszeit ein",
-    "published_at": "2026-11-12T07:25:00.000Z",
-    "ingested_at": "2026-11-12T12:20:40.613Z",
-    "raw_excerpt": "* Zeit: Samstag, 28. November 2026, 12 bis 18 Uhr * Ort: Vorplatz der Volkshochschule, Baumschulenstraße 80, 12437 Berlin * Eintritt: frei Am Samstag, 28. November 2026, findet der Baume Adventsmarkt auf dem Vorplatz der Volkshochschule in der Baumschulenstraße statt. Von 12 bis 18 Uhr erwartet die Besucherinnen und Besucher ein vielfältiges Angebot aus dem Kiez mit Verkaufsständen, Musik und einem Programm für Kinder. Der Eintritt ist frei.",
-    "ai_summary": "* Zeit: Samstag, 28. November 2026, 12 bis 18 Uhr * Ort: Vorplatz der Volkshochschule, Baumschulenstraße 80, 12437 Berlin * Eintritt: frei Am Samstag, 28. November 2026, findet der Baume Adventsmarkt auf dem Vorplatz der Volkshochschule in der Baumschulenstraße statt. Von 12 bis 18 Uhr erwartet die Besucherinnen und Besucher ein vielfältiges Angebot aus dem Kiez mit Verkaufsständen, Musik und einem Programm für Kinder. Der Eintritt ist frei.",
-    "tags": [
-      "verwaltung",
-      "verkehr",
-      "infrastruktur"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738240.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [
-      "Baumschulenstraße 80"
-    ],
-    "street": "Baumschulenstraße",
-    "geocode_precision": "address",
-    "lat": 52.4601527,
-    "lng": 13.4804661,
-    "is_mock": false,
-    "last_seen_at": "2026-11-23T14:11:26.457Z"
-  },
-  {
-    "id": "afb6b391062c4744",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1737980.php",
-    "title": "Lesung mit Jana Heinicke: \"Muttergefühle\" am 26. November 2026 in der Stadtteilbibliothek Friedrichshagen",
-    "published_at": "2026-11-12T07:00:00.000Z",
-    "ingested_at": "2026-11-12T12:20:40.613Z",
-    "raw_excerpt": "Zeit: Donnerstag, 26. November 2026, 19:00 Uhr Ort: Stadtteilbibliothek Friedrichshagen, Peter-Hille-Straße 1, 12587 Berlin Im Rahmen der Lesereihe „ZUSAMMEN HALTEN – Frauen verbinden, Resilienz stärken“ ist die Berliner Autorin und Herausgeberin Jana Heinicke am Donnerstag, 26. November 2026, um 19 Uhr in der Stadtteilbibliothek Friedrichshagen zu Gast. Sie stellt die von ihr herausgegebene Anthologie “Muttergefühle. Das Schönste, aber auch das Schwerste” vor.",
-    "ai_summary": "Zeit: Donnerstag, 26. November 2026, 19:00 Uhr Ort: Stadtteilbibliothek Friedrichshagen, Peter-Hille-Straße 1, 12587 Berlin Im Rahmen der Lesereihe „ZUSAMMEN HALTEN – Frauen verbinden, Resilienz stärken“ ist die Berliner Autorin und Herausgeberin Jana Heinicke am Donnerstag, 26. November 2026, um 19 Uhr in der Stadtteilbibliothek Friedrichshagen zu Gast. Sie stellt die von ihr herausgegebene Anthologie “Muttergefühle. Das Schönste, aber auch das Schwerste” vor.",
-    "tags": [
-      "verwaltung",
-      "verkehr"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1737980.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Friedrichshagen",
-    "addresses": [
-      "Hille-Straße 1"
-    ],
-    "street": "Hille-Straße",
-    "geocode_precision": "address",
-    "lat": 52.4548452,
-    "lng": 13.6214007,
-    "is_mock": false,
-    "last_seen_at": "2026-11-23T14:11:26.457Z"
-  },
-  {
-    "id": "9cb739d8b201d525",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738179.php",
-    "title": "Älteste Berlinerin feiert ihren 112. Geburtstag",
-    "published_at": "2026-11-11T15:59:00.000Z",
-    "ingested_at": "2026-11-12T12:20:40.613Z",
-    "raw_excerpt": "Gertrud Oertel, wohnhaft im Bezirk Treptow-Köpenick, feiert am heutigen 11. November 2026 ihren 112. Geburtstag. Bereits im vergangenen Jahr hatte sie an diesem besonderen Datum ihren 111. Geburtstag begangen. Zu ihrem diesjährigen Ehrentag gratulierten Bezirksbürgermeister Oliver Igel und Sozialstadträtin Carolin Weingart Frau Oertel persönlich. Mit 112 Jahren blickt Gertrud Oertel auf mehr als ein Jahrhundert bewegter Zeitgeschichte zurück.",
-    "ai_summary": "Gertrud Oertel, wohnhaft im Bezirk Treptow-Köpenick, feiert am heutigen 11. November 2026 ihren 112. Geburtstag. Bereits im vergangenen Jahr hatte sie an diesem besonderen Datum ihren 111. Geburtstag begangen. Zu ihrem diesjährigen Ehrentag gratulierten Bezirksbürgermeister Oliver Igel und Sozialstadträtin Carolin Weingart Frau Oertel persönlich. Mit 112 Jahren blickt Gertrud Oertel auf mehr als ein Jahrhundert bewegter Zeitgeschichte zurück.",
-    "tags": [
-      "verwaltung"
-    ],
-    "location": "Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1738179.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "area",
-    "lat": 52.4450491,
-    "lng": 13.5754153,
     "is_mock": false,
     "last_seen_at": "2026-11-23T14:11:26.457Z"
   }
