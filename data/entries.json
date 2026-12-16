@@ -1146,6 +1146,121 @@
     "is_mock": false
   },
   {
+    "id": "f4ce9fe8a76fa296",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_53_3801_3956_online.pdf?ts=1796374052#page=142",
+    "title": "ABl. Nr. 53 / 4. Dezember 2026 \t3942",
+    "published_at": "2026-12-16T15:10:16.703Z",
+    "ingested_at": "2026-12-16T15:10:16.703Z",
+    "raw_excerpt": "Bezirksämter ABl. Nr. 53 / 4. Dezember 2026 3942 Treptow-Köpenick Widmung einer öffentlichen Grün- und Erholungsanlage im Bezirk Treptow-Köpenick in 12489 Berlin Bekanntmachung vom 18. Februar 2026 TiefGrün GSO 9 Telefon: 90297-5814 oder 90297-0, intern 9297-5814 I. Widmung Die Grundstücke in 1248",
+    "ai_summary": "Bezirksämter ABl. Nr. 53 / 4. Dezember 2026 3942 Treptow-Köpenick Widmung einer öffentlichen Grün- und Erholungsanlage im Bezirk Treptow-Köpenick in 12489 Berlin Bekanntmachung vom 18. Februar 2026 TiefGrün GSO 9 Telefon: 90297-5814 oder 90297-0, intern 9297-5814 I. Widmung Die Grundstücke in 1248",
+    "tags": [
+      "sonstiges"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 142).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_53_3801_3956_online.pdf?ts=1796374052",
+    "pdf_page": 142,
+    "pdf_excerpt": "Bezirksämter ABl. Nr. 53 / 4. Dezember 2026 3942 Treptow-Köpenick Widmung einer öffentlichen Grün- und Erholungsanlage im Bezirk Treptow-Köpenick in 12489 Berlin Bekanntmachung vom 18. Februar 2026 TiefGrün GSO 9 Telefon: 90297-5814 oder 90297-0, intern 9297-5814 I. Widmung Die Grundstücke in 1248",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_53_3801_3956_online.pdf?ts=1796374052"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
+    "id": "79cad13adaa1c57d",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_53_3801_3956_online.pdf?ts=1796374052#page=143",
+    "title": "ABl. Nr. 53 / 4. Dezember 2026 \t3943",
+    "published_at": "2026-12-16T15:10:16.703Z",
+    "ingested_at": "2026-12-16T15:10:16.703Z",
+    "raw_excerpt": "ügung ist der Widerspruch statthaft. Er ist innerhalb eines Monats nach Bekanntgabe beim Bezirksamt Treptow-Köpenick von Berlin, Abteilung Stadtentwicklung, Straßen, Grünflächen und Umwelt, Straßen- und Grünflächenamt, Neue Krugallee 4 (Rathaus Treptow), 12435 Berlin, einzulegen. Es wird darauf hing",
+    "ai_summary": "ügung ist der Widerspruch statthaft. Er ist innerhalb eines Monats nach Bekanntgabe beim Bezirksamt Treptow-Köpenick von Berlin, Abteilung Stadtentwicklung, Straßen, Grünflächen und Umwelt, Straßen- und Grünflächenamt, Neue Krugallee 4 (Rathaus Treptow), 12435 Berlin, einzulegen. Es wird darauf hing",
+    "tags": [
+      "verkehr",
+      "verwaltung"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 143).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_53_3801_3956_online.pdf?ts=1796374052",
+    "pdf_page": 143,
+    "pdf_excerpt": "ügung ist der Widerspruch statthaft. Er ist innerhalb eines Monats nach Bekanntgabe beim Bezirksamt Treptow-Köpenick von Berlin, Abteilung Stadtentwicklung, Straßen, Grünflächen und Umwelt, Straßen- und Grünflächenamt, Neue Krugallee 4 (Rathaus Treptow), 12435 Berlin, einzulegen. Es wird darauf hing",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_53_3801_3956_online.pdf?ts=1796374052"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [
+      "Krugallee 4"
+    ],
+    "street": "Krugallee",
+    "geocode_precision": "address",
+    "lat": 52.4684559,
+    "lng": 13.4942225,
+    "is_mock": false
+  },
+  {
+    "id": "722b372f0f524e01",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_53_3801_3956_online.pdf?ts=1796374052#page=144",
+    "title": "ABl. Nr. 53 / 4. Dezember 2026 \t3944",
+    "published_at": "2026-12-16T15:10:16.703Z",
+    "ingested_at": "2026-12-16T15:10:16.703Z",
+    "raw_excerpt": "Bezirksämter ABl. Nr. 53 / 4. Dezember 2026 3944 Treptow-Köpenick Grundstücksnummerierungen Bekanntmachung vom 26. November 2026 Verm 35 Telefon: 90297-2183 oder 90297-0, intern 9297-2183 Das Bezirksamt Treptow-Köpenick von Berlin, Stadtentwicklungsamt, Fachbereich Vermessung, hat folgende Grundstü",
+    "ai_summary": "Bezirksämter ABl. Nr. 53 / 4. Dezember 2026 3944 Treptow-Köpenick Grundstücksnummerierungen Bekanntmachung vom 26. November 2026 Verm 35 Telefon: 90297-2183 oder 90297-0, intern 9297-2183 Das Bezirksamt Treptow-Köpenick von Berlin, Stadtentwicklungsamt, Fachbereich Vermessung, hat folgende Grundstü",
+    "tags": [
+      "verwaltung"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 144).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_53_3801_3956_online.pdf?ts=1796374052",
+    "pdf_page": 144,
+    "pdf_excerpt": "Bezirksämter ABl. Nr. 53 / 4. Dezember 2026 3944 Treptow-Köpenick Grundstücksnummerierungen Bekanntmachung vom 26. November 2026 Verm 35 Telefon: 90297-2183 oder 90297-0, intern 9297-2183 Das Bezirksamt Treptow-Köpenick von Berlin, Stadtentwicklungsamt, Fachbereich Vermessung, hat folgende Grundstü",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_53_3801_3956_online.pdf?ts=1796374052"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
     "id": "827252c100ad299f",
     "source_id": "amtsblatt-berlin",
     "source": "Amtsblatt für Berlin",
@@ -1177,7 +1292,8 @@
     "alias_ids": [],
     "district": "Treptow",
     "addresses": [],
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "a25ac065f89a8b13",
@@ -1211,7 +1327,8 @@
     "alias_ids": [],
     "district": "Treptow",
     "addresses": [],
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "8ffcd23158f92658",
@@ -1245,7 +1362,8 @@
     "alias_ids": [],
     "district": "Rahnsdorf",
     "addresses": [],
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "bac71096989c5c1c",
@@ -1279,7 +1397,8 @@
     "alias_ids": [],
     "district": "Treptow",
     "addresses": [],
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "8c01afea72a24be7",
@@ -1313,7 +1432,8 @@
     "alias_ids": [],
     "district": "Treptow",
     "addresses": [],
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "87af7dfe1514234b",
@@ -1347,7 +1467,8 @@
     "alias_ids": [],
     "district": "Rahnsdorf",
     "addresses": [],
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "859c700d78507d2b",
@@ -1381,7 +1502,8 @@
     "alias_ids": [],
     "district": "Grünau",
     "addresses": [],
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "51293b6329f41728",
@@ -1415,7 +1537,8 @@
     "alias_ids": [],
     "district": "Johannisthal",
     "addresses": [],
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "dc8fdbd2a9a558ee",
@@ -1449,7 +1572,8 @@
     "alias_ids": [],
     "district": "Rahnsdorf",
     "addresses": [],
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "81cd1bd5ebd3aad7",
@@ -1483,7 +1607,8 @@
     "alias_ids": [],
     "district": "Altglienicke",
     "addresses": [],
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "76dac2d0333ff2c0",
@@ -1517,7 +1642,8 @@
     "alias_ids": [],
     "district": "Adlershof",
     "addresses": [],
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "ac9ad0404105a8af",
@@ -1554,7 +1680,8 @@
     "geocode_precision": "area",
     "lat": 52.4466938,
     "lng": 13.5769665,
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "045575124e705a1c",
@@ -1588,7 +1715,8 @@
     "alias_ids": [],
     "district": "Rahnsdorf",
     "addresses": [],
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "71f0bf49c4d0899e",
@@ -1622,7 +1750,8 @@
     "alias_ids": [],
     "district": "Rahnsdorf",
     "addresses": [],
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "2f718f8ac9533f70",
@@ -1656,7 +1785,8 @@
     "alias_ids": [],
     "district": "Müggelheim",
     "addresses": [],
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "6befa9d895406fd5",
@@ -1691,7 +1821,8 @@
     "geocode_precision": "address",
     "lat": 52.4548173,
     "lng": 13.5788551,
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "132574a028f03ef0",
@@ -1724,7 +1855,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T00:06:09.191Z"
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "85f24f5ffba88647",
@@ -1760,7 +1891,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-16T00:06:09.191Z"
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "4d24a1a7e81582bc",
@@ -1797,7 +1928,8 @@
     "geocode_precision": "area",
     "lat": 52.4466938,
     "lng": 13.5769665,
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "88f419d91532e03d",
@@ -1831,7 +1963,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-16T00:06:09.191Z"
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "fa5d7b771eb5a8e4",
@@ -1867,7 +1999,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-16T00:06:09.191Z"
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "87fa63865bb4034d",
@@ -1898,7 +2030,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T00:06:09.191Z"
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "773f2cffda29eae8",
@@ -1935,7 +2067,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-16T00:06:09.191Z"
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "af5b50daa03a8382",
@@ -1970,7 +2102,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-16T00:06:09.191Z"
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "9ec6aba9d04c4608",
@@ -2008,7 +2140,7 @@
     "lat": 52.445424,
     "lng": 13.5933567,
     "is_mock": false,
-    "last_seen_at": "2026-12-16T00:06:09.191Z"
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "afdf58e18cb20713",
@@ -2042,7 +2174,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-16T00:06:09.191Z"
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "e50bbfe66bdd0e64",
@@ -2075,7 +2207,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T00:06:09.191Z"
+    "last_seen_at": "2026-12-16T15:10:04.636Z"
   },
   {
     "id": "a150f221d6c46180",
@@ -9313,116 +9445,5 @@
     "addresses": [],
     "geocode_precision": "venue",
     "is_mock": false
-  },
-  {
-    "id": "9d2ca296962beed4",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298205&ls=30&c=13&date_start=14.11.2026",
-    "title": "Lesung mit Miriam Stein: Die unverschämte Frau am 19. November 2026 in der Mittelpunktbibliothek Köpenick",
-    "published_at": "2026-11-14T11:16:05.990Z",
-    "ingested_at": "2026-11-14T11:16:05.990Z",
-    "raw_excerpt": "BA-TK Lesung mit Miriam Stein: Die unverschämte Frau am 19. November 2026 in der Mittelpunktbibliothek Köpenick Lesungen, Vorträge Termin: 19.11.2026 19:00 Uhr Veranstaltungsort: Mittelpunktbibliothek Köpenick in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 19. November um 19:00 in Mittelpunktbibliothek Köpenick.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-19T18:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-19T12:37:24.932Z",
-    "venue": "Mittelpunktbibliothek Köpenick",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298205"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4458824,
-    "lng": 13.57904,
-    "is_mock": false
-  },
-  {
-    "id": "78dda46185302755",
-    "source_id": "polizei-berlin",
-    "source": "Polizei Berlin",
-    "source_url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1739442.php",
-    "title": "Trunkenheitsfahrt endet in Verkehrsunfall",
-    "published_at": "2026-11-14T09:45:00.000Z",
-    "ingested_at": "2026-11-14T11:16:04.200Z",
-    "raw_excerpt": "Ereignisort: Treptow-Köpenick",
-    "ai_summary": "Treptow-Köpenick",
-    "tags": [
-      "sicherheit",
-      "verkehr"
-    ],
-    "location": "Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Die Meldung nennt Treptow-Köpenick oder einen Ort im Köpenicker Kerngebiet.",
-    "source_refs": [
-      {
-        "name": "Polizei Berlin",
-        "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1739442.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "area",
-    "lat": 52.4450491,
-    "lng": 13.5754153,
-    "is_mock": false,
-    "last_seen_at": "2026-11-24T14:39:10.880Z"
-  },
-  {
-    "id": "bac4930433527794",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1739250.php",
-    "title": "Baumfällungen in der Woche vom 16. bis 20. November 2026",
-    "published_at": "2026-11-13T12:53:00.000Z",
-    "ingested_at": "2026-11-14T11:16:06.520Z",
-    "raw_excerpt": "Das Straßen- und Grünflächenamt muss in der Woche vom 16. bis 20. November 2026 (47. Kalenderwoche) aus Gründen der Verkehrssicherheit folgende Bäume fällen: Schmöckwitz Beutelweg 16.11. * Baum-Nr.: 1/1 * Baumart: Linde * Umfang in cm: 126 * Höhe in m: 18 * Fällgrund: Pilzbefall im Stammfuß Altglienicke Kalker Str. 19.11. * Baum-Nr.: 19/2 * Baumart: Robinie * Umfang in cm: 152 * Höhe in m: 15 * Fällgrund: Wurzelstockfäule Köpenick Straße zum Müggelhort 19.11.",
-    "ai_summary": "Das Straßen- und Grünflächenamt muss in der Woche vom 16. bis 20. November 2026 (47. Kalenderwoche) aus Gründen der Verkehrssicherheit folgende Bäume fällen: Schmöckwitz Beutelweg 16.11. * Baum-Nr.: 1/1 * Baumart: Linde * Umfang in cm: 126 * Höhe in m: 18 * Fällgrund: Pilzbefall im Stammfuß Altglienicke Kalker Str. 19.11. * Baum-Nr.: 19/2 * Baumart: Robinie * Umfang in cm: 152 * Höhe in m: 15 * Fällgrund: Wurzelstockfäule Köpenick Straße zum Müggelhort 19.11.",
-    "tags": [
-      "verwaltung",
-      "verkehr",
-      "infrastruktur"
-    ],
-    "location": "Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1739250.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Schmöckwitz",
-    "addresses": [
-      "Beutelweg 16"
-    ],
-    "street": "Beutelweg",
-    "geocode_precision": "address",
-    "is_mock": false,
-    "last_seen_at": "2026-11-23T14:11:26.457Z"
   }
 ]
