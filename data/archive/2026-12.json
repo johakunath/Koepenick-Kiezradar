@@ -115,6 +115,39 @@
     "is_mock": false
   },
   {
+    "id": "d148149661856639",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1752847.php",
+    "title": "\"Ein Leuchtturm, der über Berlin hinausstrahlt\" - Regionalmagazin Treptow-Köpenick feiert 35. Geburtstag",
+    "published_at": "2026-12-16T15:07:00.000Z",
+    "ingested_at": "2026-12-17T10:50:30.672Z",
+    "raw_excerpt": "Im Dezember 1991 begann mit der ersten Ausgabe des „Köpenicker Seniorenblatts“ eine damals noch nicht absehbare Erfolgsgeschichte: Ein Magazin, das in Berlin seinesgleichen sucht, und weit darüber hinaus bekannt ist. Der Titel lautet inzwischen „Regionalmagazin Treptow-Köpenick“, es erscheint sechsmal im Jahr kostenlos im Umfang von knapp 100 DIN-A4-Seiten. Texte und Fotos werden von einer 21-köpfigen ehrenamtlichen Redaktion erstellt.",
+    "ai_summary": "Im Dezember 1991 begann mit der ersten Ausgabe des „Köpenicker Seniorenblatts“ eine damals noch nicht absehbare Erfolgsgeschichte: Ein Magazin, das in Berlin seinesgleichen sucht, und weit darüber hinaus bekannt ist. Der Titel lautet inzwischen „Regionalmagazin Treptow-Köpenick“, es erscheint sechsmal im Jahr kostenlos im Umfang von knapp 100 DIN-A4-Seiten. Texte und Fotos werden von einer 21-köpfigen ehrenamtlichen Redaktion erstellt.",
+    "tags": [
+      "verwaltung"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1752847.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
     "id": "827252c100ad299f",
     "source_id": "amtsblatt-berlin",
     "source": "Amtsblatt für Berlin",
@@ -676,7 +709,7 @@
     "lat": 52.4548173,
     "lng": 13.5788551,
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-17T10:50:29.279Z"
   },
   {
     "id": "132574a028f03ef0",
@@ -709,7 +742,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-17T10:50:29.279Z"
   },
   {
     "id": "85f24f5ffba88647",
@@ -745,7 +778,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-17T10:50:29.279Z"
   },
   {
     "id": "9ea3e04b523a9e48",
@@ -1169,7 +1202,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-17T10:50:29.279Z"
   },
   {
     "id": "87fa63865bb4034d",
@@ -1200,7 +1233,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-17T10:50:29.279Z"
   },
   {
     "id": "e09d5d929089698e",
@@ -1436,7 +1469,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-17T10:50:29.279Z"
   },
   {
     "id": "f7e0e52c82f39ab5",
@@ -1707,7 +1740,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-17T10:50:29.279Z"
   },
   {
     "id": "4c4ddfa31fb8aeca",
@@ -2060,7 +2093,7 @@
     "lat": 52.445424,
     "lng": 13.5933567,
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-17T10:50:29.279Z"
   },
   {
     "id": "afdf58e18cb20713",
@@ -2094,7 +2127,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-17T10:50:29.279Z"
   },
   {
     "id": "e50bbfe66bdd0e64",
