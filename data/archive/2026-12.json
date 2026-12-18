@@ -1,5 +1,330 @@
 [
   {
+    "id": "7ba1840827dc0c24",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719#page=128",
+    "title": "ABl. Nr. 56 / 18. Dezember 2026 \t4304",
+    "published_at": "2026-12-18T10:24:21.557Z",
+    "ingested_at": "2026-12-18T10:24:21.557Z",
+    "raw_excerpt": "ABl. Nr. 56 / 18. Dezember 2026 4304 Gerichte Gerichte Aufgebote Amtsgericht Köpenick Aktenzeichen 71 II 04/26 Herr Jörg Anders, Sitio Sta Cruz, Tubod, Minglanilla, Cebu Philippinen, haben den Antrag auf Kraftloserklärung einer abhandengekommenen Urkunde bei Gericht eingereicht. Es handelt sich um",
+    "ai_summary": "ABl. Nr. 56 / 18. Dezember 2026 4304 Gerichte Gerichte Aufgebote Amtsgericht Köpenick Aktenzeichen 71 II 04/26 Herr Jörg Anders, Sitio Sta Cruz, Tubod, Minglanilla, Cebu Philippinen, haben den Antrag auf Kraftloserklärung einer abhandengekommenen Urkunde bei Gericht eingereicht. Es handelt sich um",
+    "tags": [
+      "politik",
+      "verwaltung"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 128).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719",
+    "pdf_page": 128,
+    "pdf_excerpt": "ABl. Nr. 56 / 18. Dezember 2026 4304 Gerichte Gerichte Aufgebote Amtsgericht Köpenick Aktenzeichen 71 II 04/26 Herr Jörg Anders, Sitio Sta Cruz, Tubod, Minglanilla, Cebu Philippinen, haben den Antrag auf Kraftloserklärung einer abhandengekommenen Urkunde bei Gericht eingereicht. Es handelt sich um",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719"
+      }
+    ],
+    "alias_ids": [],
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
+    "id": "79267153b8574ba2",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719#page=108",
+    "title": "Ortsteil Marienfelde",
+    "published_at": "2026-12-18T10:24:21.556Z",
+    "ingested_at": "2026-12-18T10:24:21.556Z",
+    "raw_excerpt": "d Geoinformation, Zimmer 4033, IV. Etage, John-F.-Kennedy-Platz 1, 10825 Berlin, eingesehen werden. Treptow-Köpenick Beschluss über die Aufstellung eines Bebauungsplans Bekanntmachung vom 8. Dezember 2026 Stapl 208 Telefon: 90297-2632 oder 90297-0, intern 9297-2632 Das Bezirksamt Treptow-Köpenick vo",
+    "ai_summary": "d Geoinformation, Zimmer 4033, IV. Etage, John-F.-Kennedy-Platz 1, 10825 Berlin, eingesehen werden. Treptow-Köpenick Beschluss über die Aufstellung eines Bebauungsplans Bekanntmachung vom 8. Dezember 2026 Stapl 208 Telefon: 90297-2632 oder 90297-0, intern 9297-2632 Das Bezirksamt Treptow-Köpenick vo",
+    "tags": [
+      "infrastruktur",
+      "verwaltung"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 108).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719",
+    "pdf_page": 108,
+    "pdf_excerpt": "d Geoinformation, Zimmer 4033, IV. Etage, John-F.-Kennedy-Platz 1, 10825 Berlin, eingesehen werden. Treptow-Köpenick Beschluss über die Aufstellung eines Bebauungsplans Bekanntmachung vom 8. Dezember 2026 Stapl 208 Telefon: 90297-2632 oder 90297-0, intern 9297-2632 Das Bezirksamt Treptow-Köpenick vo",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [
+      "Kennedy-Platz 1"
+    ],
+    "street": "Kennedy-Platz",
+    "geocode_precision": "address",
+    "is_mock": false
+  },
+  {
+    "id": "041aab00cb952bf9",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719#page=56",
+    "title": "ABl. Nr. 56 / 18. Dezember 2026 \t4232",
+    "published_at": "2026-12-18T10:24:21.554Z",
+    "ingested_at": "2026-12-18T10:24:21.554Z",
+    "raw_excerpt": "Veröffentlichungen ABl. Nr. 56 / 18. Dezember 2026 4232 4.937 938 Bezirksbaum III-2 Köpenick Lichtenberg Zehlendorf <=2021 Knotennummer „Bezugsfrei“ Fallzahl „Vermietet“ Fallzahl 5 6.048 58 5.665 26 6.048 - Ø Kaufpreis in € /m² Wohnfläche Legende Endknoten Baujahr 759 400 1.6) Für den Endk",
+    "ai_summary": "Veröffentlichungen ABl. Nr. 56 / 18. Dezember 2026 4232 4.937 938 Bezirksbaum III-2 Köpenick Lichtenberg Zehlendorf <=2021 Knotennummer „Bezugsfrei“ Fallzahl „Vermietet“ Fallzahl 5 6.048 58 5.665 26 6.048 - Ø Kaufpreis in € /m² Wohnfläche Legende Endknoten Baujahr 759 400 1.6) Für den Endk",
+    "tags": [
+      "infrastruktur"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 56).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719",
+    "pdf_page": 56,
+    "pdf_excerpt": "Veröffentlichungen ABl. Nr. 56 / 18. Dezember 2026 4232 4.937 938 Bezirksbaum III-2 Köpenick Lichtenberg Zehlendorf <=2021 Knotennummer „Bezugsfrei“ Fallzahl „Vermietet“ Fallzahl 5 6.048 58 5.665 26 6.048 - Ø Kaufpreis in € /m² Wohnfläche Legende Endknoten Baujahr 759 400 1.6) Für den Endk",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719"
+      }
+    ],
+    "alias_ids": [],
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
+    "id": "0518d4ca87d58f02",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719#page=58",
+    "title": "ABl. Nr. 56 / 18. Dezember 2026 \t4234",
+    "published_at": "2026-12-18T10:24:21.554Z",
+    "ingested_at": "2026-12-18T10:24:21.554Z",
+    "raw_excerpt": "/ 18. Dezember 2026 4234 4.072 1.405 Bezirksbaum IV-2 Reinickendorf Tempelhof Hohenschönhausen Treptow <=2021 Knotennummer „Bezugsfrei“ Fallzahl „Vermietet“ Fallzahl 3 5.303 158 3.993 41 5.303 - Ø Kaufpreis in € /m² Wohnfläche Legende Endknoten Baujahr 1.334 1.135 1.8) Für den Endknoten 1",
+    "ai_summary": "/ 18. Dezember 2026 4234 4.072 1.405 Bezirksbaum IV-2 Reinickendorf Tempelhof Hohenschönhausen Treptow <=2021 Knotennummer „Bezugsfrei“ Fallzahl „Vermietet“ Fallzahl 3 5.303 158 3.993 41 5.303 - Ø Kaufpreis in € /m² Wohnfläche Legende Endknoten Baujahr 1.334 1.135 1.8) Für den Endknoten 1",
+    "tags": [
+      "infrastruktur"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 58).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719",
+    "pdf_page": 58,
+    "pdf_excerpt": "/ 18. Dezember 2026 4234 4.072 1.405 Bezirksbaum IV-2 Reinickendorf Tempelhof Hohenschönhausen Treptow <=2021 Knotennummer „Bezugsfrei“ Fallzahl „Vermietet“ Fallzahl 3 5.303 158 3.993 41 5.303 - Ø Kaufpreis in € /m² Wohnfläche Legende Endknoten Baujahr 1.334 1.135 1.8) Für den Endknoten 1",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "b107456865c4b2d4",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719#page=69",
+    "title": "ABl. Nr. 56 / 18. Dezember 2026 \t4245",
+    "published_at": "2026-12-18T10:24:21.554Z",
+    "ingested_at": "2026-12-18T10:24:21.554Z",
+    "raw_excerpt": "en und Wohnen Beschluss über die Aufstellung des vorhabenbezogenen Bebauungsplans 9-20 VE im Bezirk Treptow-Köpenick, Ortsteil Adlershof Bekanntmachung vom 1. Dezember 2026 Stadt II W 27 Telefon: 90173-4825 oder 90173-0, intern 9173-4825 Die Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen ha",
+    "ai_summary": "en und Wohnen Beschluss über die Aufstellung des vorhabenbezogenen Bebauungsplans 9-20 VE im Bezirk Treptow-Köpenick, Ortsteil Adlershof Bekanntmachung vom 1. Dezember 2026 Stadt II W 27 Telefon: 90173-4825 oder 90173-0, intern 9173-4825 Die Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen ha",
+    "tags": [
+      "politik",
+      "infrastruktur",
+      "verwaltung"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 69).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719",
+    "pdf_page": 69,
+    "pdf_excerpt": "en und Wohnen Beschluss über die Aufstellung des vorhabenbezogenen Bebauungsplans 9-20 VE im Bezirk Treptow-Köpenick, Ortsteil Adlershof Bekanntmachung vom 1. Dezember 2026 Stadt II W 27 Telefon: 90173-4825 oder 90173-0, intern 9173-4825 Die Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen ha",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Adlershof",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
+    "id": "efbc053ee91eb1c0",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719#page=1",
+    "title": "Zeitraum vom 22. Dezember 2027 bis 21. Dezember 2033 . . . . . . . 4217",
+    "published_at": "2026-12-18T10:24:21.551Z",
+    "ingested_at": "2026-12-18T10:24:21.551Z",
+    "raw_excerpt": ". 4219, 4235 Beschluss über die Aufstellung des vorhabenbezogenen Bebauungsplans 9-20 VE im Bezirk Treptow-Köpenick, Ortsteil Adlershof . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4245 Fortschreibung Begrenzung Mietzuschuss gemäß § 2 Absatz 4 und 7 des Wohnra",
+    "ai_summary": ". 4219, 4235 Beschluss über die Aufstellung des vorhabenbezogenen Bebauungsplans 9-20 VE im Bezirk Treptow-Köpenick, Ortsteil Adlershof . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4245 Fortschreibung Begrenzung Mietzuschuss gemäß § 2 Absatz 4 und 7 des Wohnra",
+    "tags": [
+      "infrastruktur"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 1).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719",
+    "pdf_page": 1,
+    "pdf_excerpt": ". 4219, 4235 Beschluss über die Aufstellung des vorhabenbezogenen Bebauungsplans 9-20 VE im Bezirk Treptow-Köpenick, Ortsteil Adlershof . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4245 Fortschreibung Begrenzung Mietzuschuss gemäß § 2 Absatz 4 und 7 des Wohnra",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Adlershof",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
+    "id": "6eafc7e54e67467f",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1753658.php",
+    "title": "Sportlerehrung am 16. Dezember 2026",
+    "published_at": "2026-12-17T15:51:00.000Z",
+    "ingested_at": "2026-12-18T10:24:17.436Z",
+    "raw_excerpt": "Am 16. Dezember 2026 fand die diesjährige Sportlerehrung des Bezirksamtes Treptow-Köpenick in den Räumen der Merian-Schule statt. Bezirksbürgermeister Guido Filips und Bezirksstadtrat Marco Brauchmann ehrten auch in diesem Jahr wieder herausragende Sportlerinnen und Sportler aus dem Bezirk Treptow-Köpenick. Mit einer Vielzahl erfolgreicher Teilnahmen an den Welt-, Europa- und Deutschen Meisterschaften ist der Bezirk wieder eine sehr erfolgreiche sportliche Region in Deutschland.",
+    "ai_summary": "Am 16. Dezember 2026 fand die diesjährige Sportlerehrung des Bezirksamtes Treptow-Köpenick in den Räumen der Merian-Schule statt. Bezirksbürgermeister Guido Filips und Bezirksstadtrat Marco Brauchmann ehrten auch in diesem Jahr wieder herausragende Sportlerinnen und Sportler aus dem Bezirk Treptow-Köpenick. Mit einer Vielzahl erfolgreicher Teilnahmen an den Welt-, Europa- und Deutschen Meisterschaften ist der Bezirk wieder eine sehr erfolgreiche sportliche Region in Deutschland.",
+    "tags": [
+      "verwaltung",
+      "infrastruktur"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1753658.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
+    "id": "2c855643a68d6967",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1753600.php",
+    "title": "Ein Name mit Kiezbezug – 33. Grundschule heißt jetzt „Grundschule am Märchenviertel“",
+    "published_at": "2026-12-17T14:17:00.000Z",
+    "ingested_at": "2026-12-18T10:24:17.436Z",
+    "raw_excerpt": "Das Bezirksamt Treptow-Köpenick hat die offizielle Namensgebung der 33. Grundschule in der Hirtestraße 10 in Berlin-Köpenick beschlossen. Die Schule trägt nun den Namen „Grundschule am Märchenviertel“. Bereits am 24. September 2026 hatten sich die Mitglieder der Schulkonferenz einstimmig für den neuen Schulnamen ausgesprochen.",
+    "ai_summary": "Das Bezirksamt Treptow-Köpenick hat die offizielle Namensgebung der 33. Grundschule in der Hirtestraße 10 in Berlin-Köpenick beschlossen. Die Schule trägt nun den Namen „Grundschule am Märchenviertel“. Bereits am 24. September 2026 hatten sich die Mitglieder der Schulkonferenz einstimmig für den neuen Schulnamen ausgesprochen.",
+    "tags": [
+      "verwaltung",
+      "verkehr",
+      "infrastruktur"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1753600.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [
+      "Hirtestraße 10"
+    ],
+    "street": "Hirtestraße",
+    "geocode_precision": "address",
+    "lat": 52.4608589,
+    "lng": 13.5845636,
+    "is_mock": false
+  },
+  {
+    "id": "f944bb37a9d5eba2",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1753260.php",
+    "title": "Zielturm an der Regattastrecke Grünau erfolgreich saniert",
+    "published_at": "2026-12-17T10:40:00.000Z",
+    "ingested_at": "2026-12-18T10:24:17.436Z",
+    "raw_excerpt": "Am 15. Dezember 2026 erfolgte die Bauabnahme des sanierten Zielturms an der Regattastrecke Grünau. In nur gut 7 Monaten konnte die Sanierungsmaßnahme unter Einhaltung des vorgesehenen Kostenrahmens erfolgreich abgeschlossen werden. Die Baumaßnahme umfasste insbesondere Stahlbau- und Betonsanierungsarbeiten, die Erneuerung der Fenster sowie Abdichtungs- und Installationsarbeiten.",
+    "ai_summary": "Am 15. Dezember 2026 erfolgte die Bauabnahme des sanierten Zielturms an der Regattastrecke Grünau. In nur gut 7 Monaten konnte die Sanierungsmaßnahme unter Einhaltung des vorgesehenen Kostenrahmens erfolgreich abgeschlossen werden. Die Baumaßnahme umfasste insbesondere Stahlbau- und Betonsanierungsarbeiten, die Erneuerung der Fenster sowie Abdichtungs- und Installationsarbeiten.",
+    "tags": [
+      "verwaltung",
+      "infrastruktur"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1753260.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Grünau",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
     "id": "f4ce9fe8a76fa296",
     "source_id": "amtsblatt-berlin",
     "source": "Amtsblatt für Berlin",
@@ -145,7 +470,8 @@
     "geocode_precision": "area",
     "lat": 52.4450491,
     "lng": 13.5754153,
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "827252c100ad299f",
@@ -180,7 +506,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "a25ac065f89a8b13",
@@ -215,7 +541,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "8ffcd23158f92658",
@@ -250,7 +576,7 @@
     "district": "Rahnsdorf",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "bac71096989c5c1c",
@@ -285,7 +611,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "8c01afea72a24be7",
@@ -320,7 +646,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "87af7dfe1514234b",
@@ -355,7 +681,7 @@
     "district": "Rahnsdorf",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "859c700d78507d2b",
@@ -390,7 +716,7 @@
     "district": "Grünau",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "51293b6329f41728",
@@ -425,7 +751,7 @@
     "district": "Johannisthal",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "dc8fdbd2a9a558ee",
@@ -460,7 +786,7 @@
     "district": "Rahnsdorf",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "81cd1bd5ebd3aad7",
@@ -495,7 +821,7 @@
     "district": "Altglienicke",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "76dac2d0333ff2c0",
@@ -530,7 +856,7 @@
     "district": "Adlershof",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "ac9ad0404105a8af",
@@ -568,7 +894,7 @@
     "lat": 52.4466938,
     "lng": 13.5769665,
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "045575124e705a1c",
@@ -603,7 +929,7 @@
     "district": "Rahnsdorf",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "71f0bf49c4d0899e",
@@ -638,7 +964,7 @@
     "district": "Rahnsdorf",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "2f718f8ac9533f70",
@@ -673,7 +999,7 @@
     "district": "Müggelheim",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "6befa9d895406fd5",
@@ -709,7 +1035,7 @@
     "lat": 52.4548173,
     "lng": 13.5788551,
     "is_mock": false,
-    "last_seen_at": "2026-12-17T10:50:29.279Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "132574a028f03ef0",
@@ -742,7 +1068,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-17T10:50:29.279Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "85f24f5ffba88647",
@@ -778,7 +1104,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-17T10:50:29.279Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "9ea3e04b523a9e48",
@@ -854,7 +1180,7 @@
     "lat": 52.4466938,
     "lng": 13.5769665,
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "88f419d91532e03d",
@@ -888,7 +1214,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "f2822edbe11a09e4",
@@ -1202,7 +1528,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-17T10:50:29.279Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "87fa63865bb4034d",
@@ -1233,7 +1559,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-17T10:50:29.279Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "e09d5d929089698e",
@@ -1469,7 +1795,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-17T10:50:29.279Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "f7e0e52c82f39ab5",

@@ -1,202 +1,5 @@
 [
   {
-    "id": "8d261aef22d0a75f",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=293752&ls=40&c=13&date_start=08.12.2026",
-    "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
-    "published_at": "2026-12-08T15:16:04.242Z",
-    "ingested_at": "2026-12-08T15:16:04.242Z",
-    "raw_excerpt": "Dokumentationszentrum NS-Zwangsarbeit Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken Ausstellungen Termin: 17.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 17. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-17T09:00:00.000Z",
-    "event_end_at": "2026-12-17T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-13T18:54:19.295Z",
-    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=293752"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4526094,
-    "lng": 13.5187979,
-    "is_mock": false
-  },
-  {
-    "id": "9fe2d01b753bf2bd",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=295565&ls=40&c=13&date_start=08.12.2026",
-    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
-    "published_at": "2026-12-08T15:16:04.241Z",
-    "ingested_at": "2026-12-08T15:16:04.242Z",
-    "raw_excerpt": "dznsza Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen Ausstellungen Termin: 17.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 17. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-17T09:00:00.000Z",
-    "event_end_at": "2026-12-17T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-13T18:54:19.295Z",
-    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=295565"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4526094,
-    "lng": 13.5187979,
-    "is_mock": false
-  },
-  {
-    "id": "021d9d2d0750aad4",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=296735&ls=40&c=13&date_start=08.12.2026",
-    "title": "„Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal",
-    "published_at": "2026-12-08T15:16:04.242Z",
-    "ingested_at": "2026-12-08T15:16:04.242Z",
-    "raw_excerpt": "CCB Fotoclub Berlin Treptow / Montage Pressestelle TK „Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal Ausstellungen Termin: 17.12.2026 12:00 - 19:00 Uhr Veranstaltungsort: Galerie Rathaus Johannisthal in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 17. Dezember um 12:00 in Galerie Rathaus Johannisthal.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-17T11:00:00.000Z",
-    "event_end_at": "2026-12-17T18:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-13T18:54:19.295Z",
-    "venue": "Galerie Rathaus Johannisthal",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=296735"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Johannisthal",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "is_mock": false
-  },
-  {
-    "id": "9960d2abf5bbeed0",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298058&ls=40&c=13&date_start=08.12.2026",
-    "title": "Kinder Kinder",
-    "published_at": "2026-12-08T15:16:04.242Z",
-    "ingested_at": "2026-12-08T15:16:04.242Z",
-    "raw_excerpt": "Logo Kulturküche Bohnsdorf Kinder Kinder Ausstellungen Termin: 17.12.2026 13:00 - 18:00 Uhr Veranstaltungsort: Kulturküche Bohnsdorf in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 17. Dezember um 13:00 in Kulturküche Bohnsdorf.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-17T12:00:00.000Z",
-    "event_end_at": "2026-12-17T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-13T18:54:19.295Z",
-    "venue": "Kulturküche Bohnsdorf",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298058"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Bohnsdorf",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4015333,
-    "lng": 13.5704821,
-    "is_mock": false
-  },
-  {
-    "id": "5d9e60aab9617571",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=299750&ls=40&c=13&date_start=08.12.2026",
-    "title": "Lesung „Ich habe mich immer eingemischt - Erinnerung an Stefan Heym“",
-    "published_at": "2026-12-08T15:16:04.242Z",
-    "ingested_at": "2026-12-08T15:16:04.243Z",
-    "raw_excerpt": "BA-TK Lesung „Ich habe mich immer eingemischt - Erinnerung an Stefan Heym“ Lesungen, Vorträge Termin: 17.12.2026 18:00 Uhr Veranstaltungsort: Stefan- Heym- Bibliothek in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 17. Dezember um 18:00 in Stefan- Heym- Bibliothek.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-17T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-13T18:54:19.295Z",
-    "venue": "Stefan- Heym- Bibliothek",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=299750"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4391392,
-    "lng": 13.5495739,
-    "is_mock": false
-  },
-  {
     "id": "8f9bbe0c3f764dc7",
     "source_id": "berlin-events",
     "source": "Berlin.de Veranstaltungskalender",
@@ -988,6 +791,331 @@
     "is_mock": false
   },
   {
+    "id": "7ba1840827dc0c24",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719#page=128",
+    "title": "ABl. Nr. 56 / 18. Dezember 2026 \t4304",
+    "published_at": "2026-12-18T10:24:21.557Z",
+    "ingested_at": "2026-12-18T10:24:21.557Z",
+    "raw_excerpt": "ABl. Nr. 56 / 18. Dezember 2026 4304 Gerichte Gerichte Aufgebote Amtsgericht Köpenick Aktenzeichen 71 II 04/26 Herr Jörg Anders, Sitio Sta Cruz, Tubod, Minglanilla, Cebu Philippinen, haben den Antrag auf Kraftloserklärung einer abhandengekommenen Urkunde bei Gericht eingereicht. Es handelt sich um",
+    "ai_summary": "ABl. Nr. 56 / 18. Dezember 2026 4304 Gerichte Gerichte Aufgebote Amtsgericht Köpenick Aktenzeichen 71 II 04/26 Herr Jörg Anders, Sitio Sta Cruz, Tubod, Minglanilla, Cebu Philippinen, haben den Antrag auf Kraftloserklärung einer abhandengekommenen Urkunde bei Gericht eingereicht. Es handelt sich um",
+    "tags": [
+      "politik",
+      "verwaltung"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 128).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719",
+    "pdf_page": 128,
+    "pdf_excerpt": "ABl. Nr. 56 / 18. Dezember 2026 4304 Gerichte Gerichte Aufgebote Amtsgericht Köpenick Aktenzeichen 71 II 04/26 Herr Jörg Anders, Sitio Sta Cruz, Tubod, Minglanilla, Cebu Philippinen, haben den Antrag auf Kraftloserklärung einer abhandengekommenen Urkunde bei Gericht eingereicht. Es handelt sich um",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719"
+      }
+    ],
+    "alias_ids": [],
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
+    "id": "79267153b8574ba2",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719#page=108",
+    "title": "Ortsteil Marienfelde",
+    "published_at": "2026-12-18T10:24:21.556Z",
+    "ingested_at": "2026-12-18T10:24:21.556Z",
+    "raw_excerpt": "d Geoinformation, Zimmer 4033, IV. Etage, John-F.-Kennedy-Platz 1, 10825 Berlin, eingesehen werden. Treptow-Köpenick Beschluss über die Aufstellung eines Bebauungsplans Bekanntmachung vom 8. Dezember 2026 Stapl 208 Telefon: 90297-2632 oder 90297-0, intern 9297-2632 Das Bezirksamt Treptow-Köpenick vo",
+    "ai_summary": "d Geoinformation, Zimmer 4033, IV. Etage, John-F.-Kennedy-Platz 1, 10825 Berlin, eingesehen werden. Treptow-Köpenick Beschluss über die Aufstellung eines Bebauungsplans Bekanntmachung vom 8. Dezember 2026 Stapl 208 Telefon: 90297-2632 oder 90297-0, intern 9297-2632 Das Bezirksamt Treptow-Köpenick vo",
+    "tags": [
+      "infrastruktur",
+      "verwaltung"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 108).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719",
+    "pdf_page": 108,
+    "pdf_excerpt": "d Geoinformation, Zimmer 4033, IV. Etage, John-F.-Kennedy-Platz 1, 10825 Berlin, eingesehen werden. Treptow-Köpenick Beschluss über die Aufstellung eines Bebauungsplans Bekanntmachung vom 8. Dezember 2026 Stapl 208 Telefon: 90297-2632 oder 90297-0, intern 9297-2632 Das Bezirksamt Treptow-Köpenick vo",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [
+      "Kennedy-Platz 1"
+    ],
+    "street": "Kennedy-Platz",
+    "geocode_precision": "address",
+    "is_mock": false
+  },
+  {
+    "id": "041aab00cb952bf9",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719#page=56",
+    "title": "ABl. Nr. 56 / 18. Dezember 2026 \t4232",
+    "published_at": "2026-12-18T10:24:21.554Z",
+    "ingested_at": "2026-12-18T10:24:21.554Z",
+    "raw_excerpt": "Veröffentlichungen ABl. Nr. 56 / 18. Dezember 2026 4232 4.937 938 Bezirksbaum III-2 Köpenick Lichtenberg Zehlendorf <=2021 Knotennummer „Bezugsfrei“ Fallzahl „Vermietet“ Fallzahl 5 6.048 58 5.665 26 6.048 - Ø Kaufpreis in € /m² Wohnfläche Legende Endknoten Baujahr 759 400 1.6) Für den Endk",
+    "ai_summary": "Veröffentlichungen ABl. Nr. 56 / 18. Dezember 2026 4232 4.937 938 Bezirksbaum III-2 Köpenick Lichtenberg Zehlendorf <=2021 Knotennummer „Bezugsfrei“ Fallzahl „Vermietet“ Fallzahl 5 6.048 58 5.665 26 6.048 - Ø Kaufpreis in € /m² Wohnfläche Legende Endknoten Baujahr 759 400 1.6) Für den Endk",
+    "tags": [
+      "infrastruktur"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 56).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719",
+    "pdf_page": 56,
+    "pdf_excerpt": "Veröffentlichungen ABl. Nr. 56 / 18. Dezember 2026 4232 4.937 938 Bezirksbaum III-2 Köpenick Lichtenberg Zehlendorf <=2021 Knotennummer „Bezugsfrei“ Fallzahl „Vermietet“ Fallzahl 5 6.048 58 5.665 26 6.048 - Ø Kaufpreis in € /m² Wohnfläche Legende Endknoten Baujahr 759 400 1.6) Für den Endk",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719"
+      }
+    ],
+    "alias_ids": [],
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
+    "id": "0518d4ca87d58f02",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719#page=58",
+    "title": "ABl. Nr. 56 / 18. Dezember 2026 \t4234",
+    "published_at": "2026-12-18T10:24:21.554Z",
+    "ingested_at": "2026-12-18T10:24:21.554Z",
+    "raw_excerpt": "/ 18. Dezember 2026 4234 4.072 1.405 Bezirksbaum IV-2 Reinickendorf Tempelhof Hohenschönhausen Treptow <=2021 Knotennummer „Bezugsfrei“ Fallzahl „Vermietet“ Fallzahl 3 5.303 158 3.993 41 5.303 - Ø Kaufpreis in € /m² Wohnfläche Legende Endknoten Baujahr 1.334 1.135 1.8) Für den Endknoten 1",
+    "ai_summary": "/ 18. Dezember 2026 4234 4.072 1.405 Bezirksbaum IV-2 Reinickendorf Tempelhof Hohenschönhausen Treptow <=2021 Knotennummer „Bezugsfrei“ Fallzahl „Vermietet“ Fallzahl 3 5.303 158 3.993 41 5.303 - Ø Kaufpreis in € /m² Wohnfläche Legende Endknoten Baujahr 1.334 1.135 1.8) Für den Endknoten 1",
+    "tags": [
+      "infrastruktur"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 58).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719",
+    "pdf_page": 58,
+    "pdf_excerpt": "/ 18. Dezember 2026 4234 4.072 1.405 Bezirksbaum IV-2 Reinickendorf Tempelhof Hohenschönhausen Treptow <=2021 Knotennummer „Bezugsfrei“ Fallzahl „Vermietet“ Fallzahl 3 5.303 158 3.993 41 5.303 - Ø Kaufpreis in € /m² Wohnfläche Legende Endknoten Baujahr 1.334 1.135 1.8) Für den Endknoten 1",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
+    "id": "b107456865c4b2d4",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719#page=69",
+    "title": "ABl. Nr. 56 / 18. Dezember 2026 \t4245",
+    "published_at": "2026-12-18T10:24:21.554Z",
+    "ingested_at": "2026-12-18T10:24:21.554Z",
+    "raw_excerpt": "en und Wohnen Beschluss über die Aufstellung des vorhabenbezogenen Bebauungsplans 9-20 VE im Bezirk Treptow-Köpenick, Ortsteil Adlershof Bekanntmachung vom 1. Dezember 2026 Stadt II W 27 Telefon: 90173-4825 oder 90173-0, intern 9173-4825 Die Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen ha",
+    "ai_summary": "en und Wohnen Beschluss über die Aufstellung des vorhabenbezogenen Bebauungsplans 9-20 VE im Bezirk Treptow-Köpenick, Ortsteil Adlershof Bekanntmachung vom 1. Dezember 2026 Stadt II W 27 Telefon: 90173-4825 oder 90173-0, intern 9173-4825 Die Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen ha",
+    "tags": [
+      "politik",
+      "infrastruktur",
+      "verwaltung"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 69).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719",
+    "pdf_page": 69,
+    "pdf_excerpt": "en und Wohnen Beschluss über die Aufstellung des vorhabenbezogenen Bebauungsplans 9-20 VE im Bezirk Treptow-Köpenick, Ortsteil Adlershof Bekanntmachung vom 1. Dezember 2026 Stadt II W 27 Telefon: 90173-4825 oder 90173-0, intern 9173-4825 Die Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen ha",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Adlershof",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
+    "id": "efbc053ee91eb1c0",
+    "source_id": "amtsblatt-berlin",
+    "source": "Amtsblatt für Berlin",
+    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719#page=1",
+    "title": "Zeitraum vom 22. Dezember 2027 bis 21. Dezember 2033 . . . . . . . 4217",
+    "published_at": "2026-12-18T10:24:21.551Z",
+    "ingested_at": "2026-12-18T10:24:21.551Z",
+    "raw_excerpt": ". 4219, 4235 Beschluss über die Aufstellung des vorhabenbezogenen Bebauungsplans 9-20 VE im Bezirk Treptow-Köpenick, Ortsteil Adlershof . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4245 Fortschreibung Begrenzung Mietzuschuss gemäß § 2 Absatz 4 und 7 des Wohnra",
+    "ai_summary": ". 4219, 4235 Beschluss über die Aufstellung des vorhabenbezogenen Bebauungsplans 9-20 VE im Bezirk Treptow-Köpenick, Ortsteil Adlershof . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4245 Fortschreibung Begrenzung Mietzuschuss gemäß § 2 Absatz 4 und 7 des Wohnra",
+    "tags": [
+      "infrastruktur"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.5,
+    "election_relevant": false,
+    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 1).",
+    "document_type": "pdf",
+    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719",
+    "pdf_page": 1,
+    "pdf_excerpt": ". 4219, 4235 Beschluss über die Aufstellung des vorhabenbezogenen Bebauungsplans 9-20 VE im Bezirk Treptow-Köpenick, Ortsteil Adlershof . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4245 Fortschreibung Begrenzung Mietzuschuss gemäß § 2 Absatz 4 und 7 des Wohnra",
+    "source_refs": [
+      {
+        "name": "Amtsblatt für Berlin",
+        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_56_4177_4308_online.pdf?ts=1797576719"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Adlershof",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
+    "id": "6eafc7e54e67467f",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1753658.php",
+    "title": "Sportlerehrung am 16. Dezember 2026",
+    "published_at": "2026-12-17T15:51:00.000Z",
+    "ingested_at": "2026-12-18T10:24:17.436Z",
+    "raw_excerpt": "Am 16. Dezember 2026 fand die diesjährige Sportlerehrung des Bezirksamtes Treptow-Köpenick in den Räumen der Merian-Schule statt. Bezirksbürgermeister Guido Filips und Bezirksstadtrat Marco Brauchmann ehrten auch in diesem Jahr wieder herausragende Sportlerinnen und Sportler aus dem Bezirk Treptow-Köpenick. Mit einer Vielzahl erfolgreicher Teilnahmen an den Welt-, Europa- und Deutschen Meisterschaften ist der Bezirk wieder eine sehr erfolgreiche sportliche Region in Deutschland.",
+    "ai_summary": "Am 16. Dezember 2026 fand die diesjährige Sportlerehrung des Bezirksamtes Treptow-Köpenick in den Räumen der Merian-Schule statt. Bezirksbürgermeister Guido Filips und Bezirksstadtrat Marco Brauchmann ehrten auch in diesem Jahr wieder herausragende Sportlerinnen und Sportler aus dem Bezirk Treptow-Köpenick. Mit einer Vielzahl erfolgreicher Teilnahmen an den Welt-, Europa- und Deutschen Meisterschaften ist der Bezirk wieder eine sehr erfolgreiche sportliche Region in Deutschland.",
+    "tags": [
+      "verwaltung",
+      "infrastruktur"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1753658.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "area",
+    "lat": 52.4450491,
+    "lng": 13.5754153,
+    "is_mock": false
+  },
+  {
+    "id": "2c855643a68d6967",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1753600.php",
+    "title": "Ein Name mit Kiezbezug – 33. Grundschule heißt jetzt „Grundschule am Märchenviertel“",
+    "published_at": "2026-12-17T14:17:00.000Z",
+    "ingested_at": "2026-12-18T10:24:17.436Z",
+    "raw_excerpt": "Das Bezirksamt Treptow-Köpenick hat die offizielle Namensgebung der 33. Grundschule in der Hirtestraße 10 in Berlin-Köpenick beschlossen. Die Schule trägt nun den Namen „Grundschule am Märchenviertel“. Bereits am 24. September 2026 hatten sich die Mitglieder der Schulkonferenz einstimmig für den neuen Schulnamen ausgesprochen.",
+    "ai_summary": "Das Bezirksamt Treptow-Köpenick hat die offizielle Namensgebung der 33. Grundschule in der Hirtestraße 10 in Berlin-Köpenick beschlossen. Die Schule trägt nun den Namen „Grundschule am Märchenviertel“. Bereits am 24. September 2026 hatten sich die Mitglieder der Schulkonferenz einstimmig für den neuen Schulnamen ausgesprochen.",
+    "tags": [
+      "verwaltung",
+      "verkehr",
+      "infrastruktur"
+    ],
+    "location": "Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1753600.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [
+      "Hirtestraße 10"
+    ],
+    "street": "Hirtestraße",
+    "geocode_precision": "address",
+    "lat": 52.4608589,
+    "lng": 13.5845636,
+    "is_mock": false
+  },
+  {
+    "id": "f944bb37a9d5eba2",
+    "source_id": "bezirksamt-tk",
+    "source": "Bezirksamt Treptow-Köpenick",
+    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1753260.php",
+    "title": "Zielturm an der Regattastrecke Grünau erfolgreich saniert",
+    "published_at": "2026-12-17T10:40:00.000Z",
+    "ingested_at": "2026-12-18T10:24:17.436Z",
+    "raw_excerpt": "Am 15. Dezember 2026 erfolgte die Bauabnahme des sanierten Zielturms an der Regattastrecke Grünau. In nur gut 7 Monaten konnte die Sanierungsmaßnahme unter Einhaltung des vorgesehenen Kostenrahmens erfolgreich abgeschlossen werden. Die Baumaßnahme umfasste insbesondere Stahlbau- und Betonsanierungsarbeiten, die Erneuerung der Fenster sowie Abdichtungs- und Installationsarbeiten.",
+    "ai_summary": "Am 15. Dezember 2026 erfolgte die Bauabnahme des sanierten Zielturms an der Regattastrecke Grünau. In nur gut 7 Monaten konnte die Sanierungsmaßnahme unter Einhaltung des vorgesehenen Kostenrahmens erfolgreich abgeschlossen werden. Die Baumaßnahme umfasste insbesondere Stahlbau- und Betonsanierungsarbeiten, die Erneuerung der Fenster sowie Abdichtungs- und Installationsarbeiten.",
+    "tags": [
+      "verwaltung",
+      "infrastruktur"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.7,
+    "political_relevance_score": 0.3,
+    "election_relevant": false,
+    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
+    "source_refs": [
+      {
+        "name": "Bezirksamt Treptow-Köpenick",
+        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1753260.php"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Grünau",
+    "addresses": [],
+    "is_mock": false
+  },
+  {
     "id": "f4ce9fe8a76fa296",
     "source_id": "amtsblatt-berlin",
     "source": "Amtsblatt für Berlin",
@@ -1133,7 +1261,8 @@
     "geocode_precision": "area",
     "lat": 52.4450491,
     "lng": 13.5754153,
-    "is_mock": false
+    "is_mock": false,
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "827252c100ad299f",
@@ -1168,7 +1297,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "a25ac065f89a8b13",
@@ -1203,7 +1332,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "8ffcd23158f92658",
@@ -1238,7 +1367,7 @@
     "district": "Rahnsdorf",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "bac71096989c5c1c",
@@ -1273,7 +1402,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "8c01afea72a24be7",
@@ -1308,7 +1437,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "87af7dfe1514234b",
@@ -1343,7 +1472,7 @@
     "district": "Rahnsdorf",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "859c700d78507d2b",
@@ -1378,7 +1507,7 @@
     "district": "Grünau",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "51293b6329f41728",
@@ -1413,7 +1542,7 @@
     "district": "Johannisthal",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "dc8fdbd2a9a558ee",
@@ -1448,7 +1577,7 @@
     "district": "Rahnsdorf",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "81cd1bd5ebd3aad7",
@@ -1483,7 +1612,7 @@
     "district": "Altglienicke",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "76dac2d0333ff2c0",
@@ -1518,7 +1647,7 @@
     "district": "Adlershof",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "ac9ad0404105a8af",
@@ -1556,7 +1685,7 @@
     "lat": 52.4466938,
     "lng": 13.5769665,
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "045575124e705a1c",
@@ -1591,7 +1720,7 @@
     "district": "Rahnsdorf",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "71f0bf49c4d0899e",
@@ -1626,7 +1755,7 @@
     "district": "Rahnsdorf",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "2f718f8ac9533f70",
@@ -1661,7 +1790,7 @@
     "district": "Müggelheim",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "6befa9d895406fd5",
@@ -1697,7 +1826,7 @@
     "lat": 52.4548173,
     "lng": 13.5788551,
     "is_mock": false,
-    "last_seen_at": "2026-12-17T10:50:29.279Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "132574a028f03ef0",
@@ -1730,7 +1859,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-17T10:50:29.279Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "85f24f5ffba88647",
@@ -1766,7 +1895,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-17T10:50:29.279Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "4d24a1a7e81582bc",
@@ -1804,7 +1933,7 @@
     "lat": 52.4466938,
     "lng": 13.5769665,
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "88f419d91532e03d",
@@ -1838,7 +1967,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-16T15:10:04.636Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "fa5d7b771eb5a8e4",
@@ -1874,7 +2003,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-17T10:50:29.279Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "87fa63865bb4034d",
@@ -1905,7 +2034,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-17T10:50:29.279Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "773f2cffda29eae8",
@@ -1942,7 +2071,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-17T10:50:29.279Z"
+    "last_seen_at": "2026-12-18T10:24:16.186Z"
   },
   {
     "id": "af5b50daa03a8382",
@@ -1978,6 +2107,203 @@
     "lng": 13.5754153,
     "is_mock": false,
     "last_seen_at": "2026-12-17T10:50:29.279Z"
+  },
+  {
+    "id": "8d261aef22d0a75f",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=293752&ls=40&c=13&date_start=08.12.2026",
+    "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
+    "published_at": "2026-12-08T15:16:04.242Z",
+    "ingested_at": "2026-12-08T15:16:04.242Z",
+    "raw_excerpt": "Dokumentationszentrum NS-Zwangsarbeit Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken Ausstellungen Termin: 17.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 17. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-17T09:00:00.000Z",
+    "event_end_at": "2026-12-17T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=293752"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
+  },
+  {
+    "id": "021d9d2d0750aad4",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=296735&ls=40&c=13&date_start=08.12.2026",
+    "title": "„Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal",
+    "published_at": "2026-12-08T15:16:04.242Z",
+    "ingested_at": "2026-12-08T15:16:04.242Z",
+    "raw_excerpt": "CCB Fotoclub Berlin Treptow / Montage Pressestelle TK „Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal Ausstellungen Termin: 17.12.2026 12:00 - 19:00 Uhr Veranstaltungsort: Galerie Rathaus Johannisthal in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 17. Dezember um 12:00 in Galerie Rathaus Johannisthal.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-17T11:00:00.000Z",
+    "event_end_at": "2026-12-17T18:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
+    "venue": "Galerie Rathaus Johannisthal",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=296735"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Johannisthal",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "is_mock": false
+  },
+  {
+    "id": "9960d2abf5bbeed0",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298058&ls=40&c=13&date_start=08.12.2026",
+    "title": "Kinder Kinder",
+    "published_at": "2026-12-08T15:16:04.242Z",
+    "ingested_at": "2026-12-08T15:16:04.242Z",
+    "raw_excerpt": "Logo Kulturküche Bohnsdorf Kinder Kinder Ausstellungen Termin: 17.12.2026 13:00 - 18:00 Uhr Veranstaltungsort: Kulturküche Bohnsdorf in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 17. Dezember um 13:00 in Kulturküche Bohnsdorf.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-17T12:00:00.000Z",
+    "event_end_at": "2026-12-17T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
+    "venue": "Kulturküche Bohnsdorf",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298058"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Bohnsdorf",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4015333,
+    "lng": 13.5704821,
+    "is_mock": false
+  },
+  {
+    "id": "5d9e60aab9617571",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=299750&ls=40&c=13&date_start=08.12.2026",
+    "title": "Lesung „Ich habe mich immer eingemischt - Erinnerung an Stefan Heym“",
+    "published_at": "2026-12-08T15:16:04.242Z",
+    "ingested_at": "2026-12-08T15:16:04.243Z",
+    "raw_excerpt": "BA-TK Lesung „Ich habe mich immer eingemischt - Erinnerung an Stefan Heym“ Lesungen, Vorträge Termin: 17.12.2026 18:00 Uhr Veranstaltungsort: Stefan- Heym- Bibliothek in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 17. Dezember um 18:00 in Stefan- Heym- Bibliothek.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-17T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
+    "venue": "Stefan- Heym- Bibliothek",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=299750"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4391392,
+    "lng": 13.5495739,
+    "is_mock": false
+  },
+  {
+    "id": "9fe2d01b753bf2bd",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=295565&ls=40&c=13&date_start=08.12.2026",
+    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
+    "published_at": "2026-12-08T15:16:04.241Z",
+    "ingested_at": "2026-12-08T15:16:04.242Z",
+    "raw_excerpt": "dznsza Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen Ausstellungen Termin: 17.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 17. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-17T09:00:00.000Z",
+    "event_end_at": "2026-12-17T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-13T18:54:19.295Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=295565"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
   },
   {
     "id": "4f6181d8b173c25d",
@@ -9109,335 +9435,6 @@
     "geocode_precision": "venue",
     "lat": 52.4526094,
     "lng": 13.5187979,
-    "is_mock": false
-  },
-  {
-    "id": "082838736ee0d317",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1740212.php",
-    "title": "KungerKiezTheater zeigt neue Weihnachtsproduktion für Kinder",
-    "published_at": "2026-11-17T11:00:00.000Z",
-    "ingested_at": "2026-11-23T14:11:28.103Z",
-    "raw_excerpt": "",
-    "ai_summary": "Offizielle Meldung des Bezirksamts Treptow-Köpenick. Details stehen in der Originalquelle.",
-    "tags": [
-      "verwaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1740212.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "is_mock": false
-  },
-  {
-    "id": "44be3d52b7ac12fa",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1740173.php",
-    "title": "Anlieferung der Hausbäume für Treptow-Köpenick am 11. November 2026",
-    "published_at": "2026-11-17T06:47:00.000Z",
-    "ingested_at": "2026-11-17T12:53:15.179Z",
-    "raw_excerpt": "Im Rahmen des Begrünungsprojekts Hausbäume für Treptow-Köpenick sind am 11. November 2026 insgesamt 42 Hausbäume im Bezirk angeliefert worden. Mit der Lieferung beginnt die nächste Umsetzungsphase: die Bäume werden in den kommenden Wochen nach und nach von einer Fachfirma auf den Grundstücken der teilnehmenden Hauseigentümer*innen, Wohnungsbaugenossenschaften und sozialen Einrichtungen im gesamten Bezirk gepflanzt.",
-    "ai_summary": "Im Rahmen des Begrünungsprojekts Hausbäume für Treptow-Köpenick sind am 11. November 2026 insgesamt 42 Hausbäume im Bezirk angeliefert worden. Mit der Lieferung beginnt die nächste Umsetzungsphase: die Bäume werden in den kommenden Wochen nach und nach von einer Fachfirma auf den Grundstücken der teilnehmenden Hauseigentümer*innen, Wohnungsbaugenossenschaften und sozialen Einrichtungen im gesamten Bezirk gepflanzt.",
-    "tags": [
-      "verwaltung",
-      "infrastruktur"
-    ],
-    "location": "Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1740173.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "area",
-    "lat": 52.4450491,
-    "lng": 13.5754153,
-    "is_mock": false,
-    "last_seen_at": "2026-11-23T14:11:26.457Z"
-  },
-  {
-    "id": "2007531618581b30",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298058&ls=40&c=13&date_start=16.11.2026",
-    "title": "Kinder Kinder",
-    "published_at": "2026-11-16T12:31:03.617Z",
-    "ingested_at": "2026-11-16T12:31:03.617Z",
-    "raw_excerpt": "Logo Kulturküche Bohnsdorf Kinder Kinder Ausstellungen Termin: 23.11.2026 13:00 - 18:00 Uhr Veranstaltungsort: Kulturküche Bohnsdorf in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 23. November um 13:00 in Kulturküche Bohnsdorf.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-23T12:00:00.000Z",
-    "event_end_at": "2026-11-23T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-22T12:21:21.355Z",
-    "venue": "Kulturküche Bohnsdorf",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298058"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Bohnsdorf",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4015333,
-    "lng": 13.5704821,
-    "is_mock": false
-  },
-  {
-    "id": "8a8cd1cf3437078c",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1739597.php",
-    "title": "Korrektur:Bezirksamt beseitigt Schäden an der Fahrbahn in der Dörpfeldstraße und Ottomar-Geschke-Straße ab 16. November 2026",
-    "published_at": "2026-11-16T07:08:00.000Z",
-    "ingested_at": "2026-11-16T12:31:03.993Z",
-    "raw_excerpt": "Korrektur der Pressemitteilungvom 11. November 2026 Das Straßen- und Grünflächenamt saniert ab 16. November 2026 bis voraussichtlich März 2027 die Deckschicht der Fahrbahn in der Dörpfeldstraße und Ottomar-Geschke-Straße. Die Fahrbahn weist im Abschnitt zwischen den Einmündungen zur Waldstraße und Oberspreestraße erhebliche Schäden auf, der Zustand der Fahrbahn verschlechtert sich mit jedem Winter zunehmend.",
-    "ai_summary": "Korrektur der Pressemitteilungvom 11. November 2026 Das Straßen- und Grünflächenamt saniert ab 16. November 2026 bis voraussichtlich März 2027 die Deckschicht der Fahrbahn in der Dörpfeldstraße und Ottomar-Geschke-Straße. Die Fahrbahn weist im Abschnitt zwischen den Einmündungen zur Waldstraße und Oberspreestraße erhebliche Schäden auf, der Zustand der Fahrbahn verschlechtert sich mit jedem Winter zunehmend.",
-    "tags": [
-      "verwaltung",
-      "verkehr"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1739597.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "is_mock": false,
-    "last_seen_at": "2026-11-23T14:11:26.457Z"
-  },
-  {
-    "id": "d79c53b185cde289",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298262&ls=40&c=13&date_start=15.11.2026",
-    "title": "Ein Mann, ein Stück! – Frankes Lese-Theater Nr. 3: LYSISTRATA, eine Komödie von Aristophanes",
-    "published_at": "2026-11-15T11:48:48.972Z",
-    "ingested_at": "2026-11-15T11:48:48.972Z",
-    "raw_excerpt": "Holger Franke Ein Mann, ein Stück! – Frankes Lese-Theater Nr. 3: LYSISTRATA, eine Komödie von Aristophanes Lesungen, Vorträge Termin: 21.11.2026 19:00 Uhr Veranstaltungsort: KungerKiez Theater (Im Treptower Park Center/ 1. OG) in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 21. November um 19:00 in KungerKiez Theater (Im Treptower Park Center/ 1. OG).",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-21T18:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-21T12:17:12.719Z",
-    "venue": "KungerKiez Theater (Im Treptower Park Center/ 1. OG)",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298262"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "is_mock": false
-  },
-  {
-    "id": "7b8f9c987527ac69",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298256&ls=40&c=13&date_start=15.11.2026",
-    "title": "Ein Mann, ein Stück! – Frankes Lese-Theater Nr. 3: LYSISTRATA, eine Komödie von Aristophanes",
-    "published_at": "2026-11-15T11:48:48.972Z",
-    "ingested_at": "2026-11-15T11:48:48.973Z",
-    "raw_excerpt": "Kungerkiezinitiative e.V. Ein Mann, ein Stück! – Frankes Lese-Theater Nr. 3: LYSISTRATA, eine Komödie von Aristophanes Lesungen, Vorträge Bühnen, Filme Tanz, Theater Termin: 21.11.2026 19:00 Uhr Veranstaltungsort: KungerKiezTheater in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 21. November um 19:00 in KungerKiezTheater.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-21T18:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-21T12:17:12.719Z",
-    "venue": "KungerKiezTheater",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298256"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "is_mock": false
-  },
-  {
-    "id": "64b8662d0c61fa32",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298076&ls=40&c=13&date_start=15.11.2026",
-    "title": "Trickfilm-Workshop für Kinder im Museum Treptow am 21.11.2026",
-    "published_at": "2026-11-15T11:48:48.971Z",
-    "ingested_at": "2026-11-15T11:48:48.971Z",
-    "raw_excerpt": "Museen Treptow-Köpenick, Gestaltung: Claudia Bachmann Trickfilm-Workshop für Kinder im Museum Treptow am 21.11.2026 Kinder, Jugendliche Termin: 21.11.2026 14:00 - 18:00 Uhr Veranstaltungsort: Museum Treptow in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 21. November um 14:00 in Museum Treptow.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-21T13:00:00.000Z",
-    "event_end_at": "2026-11-21T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-21T12:17:12.719Z",
-    "venue": "Museum Treptow",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298076"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4434519,
-    "lng": 13.5022281,
-    "is_mock": false
-  },
-  {
-    "id": "2813fdd498f1033d",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=297992&ls=40&c=13&date_start=14.11.2026",
-    "title": "Ausstellung „Mélange Coloré III“ in der galerie grünstraße",
-    "published_at": "2026-11-14T11:16:06.406Z",
-    "ingested_at": "2026-11-14T11:16:06.406Z",
-    "raw_excerpt": "Wolfgang Domröse, \"Es fährt so spät durch die Nacht\" Ausstellung „Mélange Coloré III“ in der galerie grünstraße Ausstellungen Kunst, Kultur Termin: 21.11.2026 13:00 - 19:00 Uhr Veranstaltungsort: galerie grünstraße /collegium artis e.V. in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 21. November um 13:00 in galerie grünstraße /collegium artis e.V..",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung",
-      "verkehr"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-21T12:00:00.000Z",
-    "event_end_at": "2026-11-21T18:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-21T12:17:12.719Z",
-    "venue": "galerie grünstraße /collegium artis e.V.",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=297992"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "is_mock": false
-  },
-  {
-    "id": "746fc74fac82958b",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298073&ls=40&c=13&date_start=14.11.2026",
-    "title": "Vernissage Ausstellung „Unsichtbare Momente“ am 20. November 2026",
-    "published_at": "2026-11-14T11:16:06.404Z",
-    "ingested_at": "2026-11-14T11:16:06.404Z",
-    "raw_excerpt": "Mahtab Ebrahimzade Gedichte: Gabriele Martin Vernissage Ausstellung „Unsichtbare Momente“ am 20. November 2026 Ausstellungen Kunst, Kultur Termin: 20.11.2026 18:00 Uhr Veranstaltungsort: Rathaus Köpenick & Altstadt Köpenick in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 20. November um 18:00 in Rathaus Köpenick & Altstadt Köpenick.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Bahnhof Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-20T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-20T12:37:08.212Z",
-    "venue": "Rathaus Köpenick & Altstadt Köpenick",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298073"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Altstadt Köpenick",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4454164,
-    "lng": 13.5752346,
     "is_mock": false
   }
 ]
