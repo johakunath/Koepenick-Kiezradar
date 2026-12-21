@@ -1,204 +1,5 @@
 [
   {
-    "id": "69659726044d3841",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=295565&ls=40&c=13&date_start=10.12.2026",
-    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
-    "published_at": "2026-12-10T19:21:05.032Z",
-    "ingested_at": "2026-12-10T19:21:05.032Z",
-    "raw_excerpt": "dznsza Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen Ausstellungen Termin: 20.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 20. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-20T09:00:00.000Z",
-    "event_end_at": "2026-12-20T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-20T09:58:05.100Z",
-    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=295565"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4526094,
-    "lng": 13.5187979,
-    "is_mock": false
-  },
-  {
-    "id": "f6f04370c1b0522c",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=293752&ls=40&c=13&date_start=10.12.2026",
-    "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
-    "published_at": "2026-12-10T19:21:05.032Z",
-    "ingested_at": "2026-12-10T19:21:05.032Z",
-    "raw_excerpt": "Dokumentationszentrum NS-Zwangsarbeit Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken Ausstellungen Termin: 20.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 20. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-20T09:00:00.000Z",
-    "event_end_at": "2026-12-20T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-20T09:58:05.100Z",
-    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=293752"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4526094,
-    "lng": 13.5187979,
-    "is_mock": false
-  },
-  {
-    "id": "e09d5d929089698e",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=299642&ls=40&c=13&date_start=10.12.2026",
-    "title": "WinterWerkstatt 2026: \"Lesen und Zeichnen, Zeichnen und Lesen\" mit Marina Pohl",
-    "published_at": "2026-12-10T19:21:05.033Z",
-    "ingested_at": "2026-12-10T19:21:05.033Z",
-    "raw_excerpt": "Kulturhaus Baumschulenweg WinterWerkstatt 2026: \"Lesen und Zeichnen, Zeichnen und Lesen\" mit Marina Pohl Kunst, Kultur Termin: 20.12.2026 14:00 - 18:00 Uhr Veranstaltungsort: Kulturhaus Baumschulenweg in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 20. Dezember um 14:00 in Kulturhaus Baumschulenweg.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-20T13:00:00.000Z",
-    "event_end_at": "2026-12-20T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-20T09:58:05.100Z",
-    "venue": "Kulturhaus Baumschulenweg",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=299642"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.465534,
-    "lng": 13.4893339,
-    "is_mock": false
-  },
-  {
-    "id": "20043f5b0ca7153d",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298862&ls=40&c=13&date_start=10.12.2026",
-    "title": "Öffentliche Führung: Eine andere Italienische Reise",
-    "published_at": "2026-12-10T19:21:05.033Z",
-    "ingested_at": "2026-12-10T19:21:05.033Z",
-    "raw_excerpt": "dznsza Öffentliche Führung: Eine andere Italienische Reise Ausstellungen Bildung, Schule Termin: 20.12.2026 14:00 - 15:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 20. Dezember um 14:00 in Dokumentationszentrum NS-Zwangsarbeit.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-20T13:00:00.000Z",
-    "event_end_at": "2026-12-20T14:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-20T09:58:05.100Z",
-    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298862"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4526094,
-    "lng": 13.5187979,
-    "is_mock": false
-  },
-  {
-    "id": "79cc40bf7a61ef88",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=299471&ls=40&c=13&date_start=10.12.2026",
-    "title": "Weihnachtskonzert des Berolina-Chorensembles",
-    "published_at": "2026-12-10T19:21:05.033Z",
-    "ingested_at": "2026-12-10T19:21:05.034Z",
-    "raw_excerpt": "BA-TK Weihnachtskonzert des Berolina-Chorensembles Musik, Konzerte Weihnachtszeit, Jahreswechsel Termin: 20.12.2026 16:00 Uhr Veranstaltungsort: Verklärungskirche Adlershof in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 20. Dezember um 16:00 in Verklärungskirche Adlershof.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-12-20T15:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-12-20T09:58:05.100Z",
-    "venue": "Verklärungskirche Adlershof",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=299471"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Adlershof",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.437899,
-    "lng": 13.5511588,
-    "is_mock": false
-  },
-  {
     "id": "07c2d085555298c6",
     "source_id": "berlin-events",
     "source": "Berlin.de Veranstaltungskalender",
@@ -222,7 +23,7 @@
     "event_end_at": "2026-12-21T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-20T09:58:05.100Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -262,7 +63,7 @@
     "event_end_at": "2026-12-22T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-20T09:58:05.100Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -302,7 +103,7 @@
     "event_end_at": "2026-12-22T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-20T09:58:05.100Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -342,7 +143,7 @@
     "event_end_at": "2026-12-22T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-20T09:58:05.100Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -380,7 +181,7 @@
     "event_end_at": "2026-12-22T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-20T09:58:05.100Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -420,7 +221,7 @@
     "event_end_at": "2026-12-23T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-20T09:58:05.100Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -460,7 +261,7 @@
     "event_end_at": "2026-12-23T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-20T09:58:05.100Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -500,7 +301,7 @@
     "event_end_at": "2026-12-23T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-20T09:58:05.100Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -538,7 +339,7 @@
     "event_end_at": "2026-12-23T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-20T09:58:05.100Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -578,7 +379,7 @@
     "event_end_at": "2026-12-24T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-20T09:58:05.100Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -616,7 +417,7 @@
     "event_end_at": "2026-12-24T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-20T09:58:05.100Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -656,7 +457,7 @@
     "event_end_at": "2026-12-25T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-20T09:58:05.100Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -696,7 +497,7 @@
     "event_end_at": "2026-12-25T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-20T09:58:05.100Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -736,7 +537,7 @@
     "event_end_at": "2026-12-25T16:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-20T09:58:05.100Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -774,7 +575,7 @@
     "event_end_at": "2026-12-26T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-20T09:58:05.100Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -814,7 +615,7 @@
     "event_end_at": "2026-12-26T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-19T09:54:39.534Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -854,7 +655,7 @@
     "event_end_at": "2026-12-26T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-19T09:54:39.535Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -892,7 +693,7 @@
     "event_end_at": "2026-12-27T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-19T09:54:39.535Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -932,7 +733,7 @@
     "event_end_at": "2026-12-27T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-19T09:54:39.535Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -972,7 +773,7 @@
     "event_end_at": "2026-12-27T14:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-19T09:54:39.536Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -1012,7 +813,7 @@
     "event_end_at": "2026-12-28T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-19T09:54:39.536Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -1052,7 +853,7 @@
     "event_end_at": "2026-12-29T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-19T09:54:40.001Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -1092,7 +893,7 @@
     "event_end_at": "2026-12-29T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-19T09:54:40.001Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -1132,7 +933,7 @@
     "event_end_at": "2026-12-29T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-19T09:54:40.002Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -1170,7 +971,7 @@
     "event_end_at": "2026-12-29T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-19T09:54:40.002Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -1210,7 +1011,7 @@
     "event_end_at": "2026-12-30T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-19T09:54:40.002Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -1250,7 +1051,7 @@
     "event_end_at": "2026-12-30T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-19T09:54:40.002Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -1290,7 +1091,7 @@
     "event_end_at": "2026-12-30T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-19T09:54:40.003Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -1328,7 +1129,7 @@
     "event_end_at": "2026-12-30T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-19T09:54:40.003Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -1368,7 +1169,7 @@
     "event_end_at": "2026-12-31T18:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-19T09:54:40.003Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Galerie Rathaus Johannisthal",
     "source_refs": [
       {
@@ -1406,7 +1207,7 @@
     "event_end_at": "2026-12-31T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-19T09:54:40.003Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Kulturküche Bohnsdorf",
     "source_refs": [
       {
@@ -1420,6 +1221,46 @@
     "geocode_precision": "venue",
     "lat": 52.4015333,
     "lng": 13.5704821,
+    "is_mock": false
+  },
+  {
+    "id": "1cad7f5632cf9393",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=295565&ls=30&c=13&date_start=21.12.2026",
+    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
+    "published_at": "2026-12-21T11:37:00.111Z",
+    "ingested_at": "2026-12-21T11:37:00.111Z",
+    "raw_excerpt": "dznsza Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen Ausstellungen Termin: 01.01.2027 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 1. Januar um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2027-01-01T09:00:00.000Z",
+    "event_end_at": "2027-01-01T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-21T11:37:00.111Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=295565"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
     "is_mock": false
   },
   {
@@ -1446,7 +1287,243 @@
     "event_end_at": "2027-01-01T17:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-19T09:54:40.461Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=293752"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
+  },
+  {
+    "id": "f0c7f5fcb33c7185",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=296735&ls=30&c=13&date_start=21.12.2026",
+    "title": "„Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal",
+    "published_at": "2026-12-21T11:37:00.111Z",
+    "ingested_at": "2026-12-21T11:37:00.111Z",
+    "raw_excerpt": "CCB Fotoclub Berlin Treptow / Montage Pressestelle TK „Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal Ausstellungen Termin: 01.01.2027 12:00 - 17:00 Uhr Veranstaltungsort: Galerie Rathaus Johannisthal in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 1. Januar um 12:00 in Galerie Rathaus Johannisthal.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2027-01-01T11:00:00.000Z",
+    "event_end_at": "2027-01-01T16:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-21T11:37:00.111Z",
+    "venue": "Galerie Rathaus Johannisthal",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=296735"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Johannisthal",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "is_mock": false
+  },
+  {
+    "id": "f785be72e890d1f8",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=295565&ls=30&c=13&date_start=21.12.2026",
+    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
+    "published_at": "2026-12-21T11:37:00.112Z",
+    "ingested_at": "2026-12-21T11:37:00.112Z",
+    "raw_excerpt": "dznsza Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen Ausstellungen Termin: 02.01.2027 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 2. Januar um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2027-01-02T09:00:00.000Z",
+    "event_end_at": "2027-01-02T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-21T11:37:00.112Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=295565"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
+  },
+  {
+    "id": "970ea6dfb05cd90b",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=293752&ls=30&c=13&date_start=21.12.2026",
+    "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
+    "published_at": "2026-12-21T11:37:00.111Z",
+    "ingested_at": "2026-12-21T11:37:00.111Z",
+    "raw_excerpt": "Dokumentationszentrum NS-Zwangsarbeit Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken Ausstellungen Termin: 02.01.2027 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 2. Januar um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2027-01-02T09:00:00.000Z",
+    "event_end_at": "2027-01-02T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-21T11:37:00.111Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=293752"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
+  },
+  {
+    "id": "b64e2cc4cdf3d292",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=296735&ls=30&c=13&date_start=21.12.2026",
+    "title": "„Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal",
+    "published_at": "2026-12-21T11:37:00.112Z",
+    "ingested_at": "2026-12-21T11:37:00.112Z",
+    "raw_excerpt": "CCB Fotoclub Berlin Treptow / Montage Pressestelle TK „Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal Ausstellungen Termin: 02.01.2027 15:00 - 19:00 Uhr Veranstaltungsort: Galerie Rathaus Johannisthal in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 2. Januar um 15:00 in Galerie Rathaus Johannisthal.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2027-01-02T14:00:00.000Z",
+    "event_end_at": "2027-01-02T18:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-21T11:37:00.112Z",
+    "venue": "Galerie Rathaus Johannisthal",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=296735"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Johannisthal",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "is_mock": false
+  },
+  {
+    "id": "b29156b167edd298",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=295565&ls=30&c=13&date_start=21.12.2026",
+    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
+    "published_at": "2026-12-21T11:37:00.113Z",
+    "ingested_at": "2026-12-21T11:37:00.113Z",
+    "raw_excerpt": "dznsza Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen Ausstellungen Termin: 03.01.2027 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 3. Januar um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2027-01-03T09:00:00.000Z",
+    "event_end_at": "2027-01-03T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-21T11:37:00.113Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=295565"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
+  },
+  {
+    "id": "b7f997941c82ed31",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=293752&ls=30&c=13&date_start=21.12.2026",
+    "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
+    "published_at": "2026-12-21T11:37:00.112Z",
+    "ingested_at": "2026-12-21T11:37:00.112Z",
+    "raw_excerpt": "Dokumentationszentrum NS-Zwangsarbeit Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken Ausstellungen Termin: 03.01.2027 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 3. Januar um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2027-01-03T09:00:00.000Z",
+    "event_end_at": "2027-01-03T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-21T11:37:00.112Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
@@ -1486,12 +1563,408 @@
     "event_end_at": "2027-01-03T14:00:00.000Z",
     "event_date_precision": "time",
     "event_date_origin": "source",
-    "last_seen_at": "2026-12-19T09:54:40.463Z",
+    "last_seen_at": "2026-12-21T11:36:56.956Z",
     "venue": "Dokumentationszentrum NS-Zwangsarbeit",
     "source_refs": [
       {
         "name": "Berlin.de Veranstaltungskalender",
         "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298862"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
+  },
+  {
+    "id": "8535af3f8586a17d",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298058&ls=40&c=13&date_start=21.12.2026",
+    "title": "Kinder Kinder",
+    "published_at": "2026-12-21T11:37:00.762Z",
+    "ingested_at": "2026-12-21T11:37:00.762Z",
+    "raw_excerpt": "Logo Kulturküche Bohnsdorf Kinder Kinder Ausstellungen Termin: 04.01.2027 13:00 - 18:00 Uhr Veranstaltungsort: Kulturküche Bohnsdorf in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 4. Januar um 13:00 in Kulturküche Bohnsdorf.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2027-01-04T12:00:00.000Z",
+    "event_end_at": "2027-01-04T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-21T11:37:00.762Z",
+    "venue": "Kulturküche Bohnsdorf",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298058"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Bohnsdorf",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4015333,
+    "lng": 13.5704821,
+    "is_mock": false
+  },
+  {
+    "id": "45bd875a2a2f1622",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=293752&ls=40&c=13&date_start=21.12.2026",
+    "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
+    "published_at": "2026-12-21T11:37:00.763Z",
+    "ingested_at": "2026-12-21T11:37:00.763Z",
+    "raw_excerpt": "Dokumentationszentrum NS-Zwangsarbeit Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken Ausstellungen Termin: 05.01.2027 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 5. Januar um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2027-01-05T09:00:00.000Z",
+    "event_end_at": "2027-01-05T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-21T11:37:00.763Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=293752"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
+  },
+  {
+    "id": "7cf1b6c68e5a6411",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=295565&ls=40&c=13&date_start=21.12.2026",
+    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
+    "published_at": "2026-12-21T11:37:00.763Z",
+    "ingested_at": "2026-12-21T11:37:00.763Z",
+    "raw_excerpt": "dznsza Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen Ausstellungen Termin: 05.01.2027 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 5. Januar um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2027-01-05T09:00:00.000Z",
+    "event_end_at": "2027-01-05T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-21T11:37:00.763Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=295565"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
+  },
+  {
+    "id": "7f0905210738d791",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=296735&ls=40&c=13&date_start=21.12.2026",
+    "title": "„Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal",
+    "published_at": "2026-12-21T11:37:00.763Z",
+    "ingested_at": "2026-12-21T11:37:00.764Z",
+    "raw_excerpt": "CCB Fotoclub Berlin Treptow / Montage Pressestelle TK „Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal Ausstellungen Termin: 05.01.2027 12:00 - 19:00 Uhr Veranstaltungsort: Galerie Rathaus Johannisthal in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 5. Januar um 12:00 in Galerie Rathaus Johannisthal.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2027-01-05T11:00:00.000Z",
+    "event_end_at": "2027-01-05T18:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-21T11:37:00.763Z",
+    "venue": "Galerie Rathaus Johannisthal",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=296735"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Johannisthal",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "is_mock": false
+  },
+  {
+    "id": "6038e43efba0434e",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298058&ls=40&c=13&date_start=21.12.2026",
+    "title": "Kinder Kinder",
+    "published_at": "2026-12-21T11:37:00.764Z",
+    "ingested_at": "2026-12-21T11:37:00.764Z",
+    "raw_excerpt": "Logo Kulturküche Bohnsdorf Kinder Kinder Ausstellungen Termin: 05.01.2027 13:00 - 18:00 Uhr Veranstaltungsort: Kulturküche Bohnsdorf in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 5. Januar um 13:00 in Kulturküche Bohnsdorf.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2027-01-05T12:00:00.000Z",
+    "event_end_at": "2027-01-05T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-21T11:37:00.764Z",
+    "venue": "Kulturküche Bohnsdorf",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298058"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Bohnsdorf",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4015333,
+    "lng": 13.5704821,
+    "is_mock": false
+  },
+  {
+    "id": "24c5e6a153bcc715",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=295565&ls=40&c=13&date_start=21.12.2026",
+    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
+    "published_at": "2026-12-21T11:37:00.764Z",
+    "ingested_at": "2026-12-21T11:37:00.764Z",
+    "raw_excerpt": "dznsza Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen Ausstellungen Termin: 06.01.2027 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 6. Januar um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2027-01-06T09:00:00.000Z",
+    "event_end_at": "2027-01-06T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-21T11:37:00.764Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=295565"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
+  },
+  {
+    "id": "92f757e2e43194cd",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=293752&ls=40&c=13&date_start=21.12.2026",
+    "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
+    "published_at": "2026-12-21T11:37:00.764Z",
+    "ingested_at": "2026-12-21T11:37:00.764Z",
+    "raw_excerpt": "Dokumentationszentrum NS-Zwangsarbeit Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken Ausstellungen Termin: 06.01.2027 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 6. Januar um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2027-01-06T09:00:00.000Z",
+    "event_end_at": "2027-01-06T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-21T11:37:00.764Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=293752"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
+  },
+  {
+    "id": "3ee8c224119f43d8",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=296735&ls=40&c=13&date_start=21.12.2026",
+    "title": "„Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal",
+    "published_at": "2026-12-21T11:37:00.765Z",
+    "ingested_at": "2026-12-21T11:37:00.765Z",
+    "raw_excerpt": "CCB Fotoclub Berlin Treptow / Montage Pressestelle TK „Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal Ausstellungen Termin: 06.01.2027 12:00 - 19:00 Uhr Veranstaltungsort: Galerie Rathaus Johannisthal in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 6. Januar um 12:00 in Galerie Rathaus Johannisthal.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2027-01-06T11:00:00.000Z",
+    "event_end_at": "2027-01-06T18:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-21T11:37:00.765Z",
+    "venue": "Galerie Rathaus Johannisthal",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=296735"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Johannisthal",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "is_mock": false
+  },
+  {
+    "id": "1d7be16863956910",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298058&ls=40&c=13&date_start=21.12.2026",
+    "title": "Kinder Kinder",
+    "published_at": "2026-12-21T11:37:00.765Z",
+    "ingested_at": "2026-12-21T11:37:00.765Z",
+    "raw_excerpt": "Logo Kulturküche Bohnsdorf Kinder Kinder Ausstellungen Termin: 06.01.2027 13:00 - 18:00 Uhr Veranstaltungsort: Kulturküche Bohnsdorf in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 6. Januar um 13:00 in Kulturküche Bohnsdorf.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2027-01-06T12:00:00.000Z",
+    "event_end_at": "2027-01-06T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-21T11:37:00.765Z",
+    "venue": "Kulturküche Bohnsdorf",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298058"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Bohnsdorf",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4015333,
+    "lng": 13.5704821,
+    "is_mock": false
+  },
+  {
+    "id": "41c631d0bb7c379f",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=293752&ls=40&c=13&date_start=21.12.2026",
+    "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
+    "published_at": "2026-12-21T11:37:00.765Z",
+    "ingested_at": "2026-12-21T11:37:00.765Z",
+    "raw_excerpt": "Dokumentationszentrum NS-Zwangsarbeit Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken Ausstellungen Termin: 07.01.2027 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 7. Januar um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2027-01-07T09:00:00.000Z",
+    "event_end_at": "2027-01-07T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-21T11:37:00.765Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=293752"
       }
     ],
     "alias_ids": [],
@@ -1538,7 +2011,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "79267153b8574ba2",
@@ -1578,7 +2051,7 @@
     "street": "Kennedy-Platz",
     "geocode_precision": "address",
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "041aab00cb952bf9",
@@ -1615,7 +2088,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "0518d4ca87d58f02",
@@ -1650,7 +2123,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "b107456865c4b2d4",
@@ -1690,7 +2163,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "efbc053ee91eb1c0",
@@ -1728,7 +2201,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "6eafc7e54e67467f",
@@ -1763,7 +2236,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "2c855643a68d6967",
@@ -1802,7 +2275,7 @@
     "lat": 52.4608589,
     "lng": 13.5845636,
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "f944bb37a9d5eba2",
@@ -1834,7 +2307,7 @@
     "district": "Grünau",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "f4ce9fe8a76fa296",
@@ -1983,7 +2456,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "827252c100ad299f",
@@ -2018,7 +2491,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "a25ac065f89a8b13",
@@ -2053,7 +2526,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "8ffcd23158f92658",
@@ -2088,7 +2561,7 @@
     "district": "Rahnsdorf",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "bac71096989c5c1c",
@@ -2123,7 +2596,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "8c01afea72a24be7",
@@ -2158,7 +2631,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "87af7dfe1514234b",
@@ -2193,7 +2666,7 @@
     "district": "Rahnsdorf",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "859c700d78507d2b",
@@ -2228,7 +2701,7 @@
     "district": "Grünau",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "51293b6329f41728",
@@ -2263,7 +2736,7 @@
     "district": "Johannisthal",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "dc8fdbd2a9a558ee",
@@ -2298,7 +2771,7 @@
     "district": "Rahnsdorf",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "81cd1bd5ebd3aad7",
@@ -2333,7 +2806,7 @@
     "district": "Altglienicke",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "76dac2d0333ff2c0",
@@ -2368,7 +2841,7 @@
     "district": "Adlershof",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "ac9ad0404105a8af",
@@ -2406,7 +2879,7 @@
     "lat": 52.4466938,
     "lng": 13.5769665,
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "045575124e705a1c",
@@ -2441,7 +2914,7 @@
     "district": "Rahnsdorf",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "71f0bf49c4d0899e",
@@ -2476,7 +2949,7 @@
     "district": "Rahnsdorf",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "2f718f8ac9533f70",
@@ -2511,7 +2984,7 @@
     "district": "Müggelheim",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "6befa9d895406fd5",
@@ -2547,7 +3020,7 @@
     "lat": 52.4548173,
     "lng": 13.5788551,
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "132574a028f03ef0",
@@ -2580,7 +3053,7 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "85f24f5ffba88647",
@@ -2616,7 +3089,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "4d24a1a7e81582bc",
@@ -2654,7 +3127,7 @@
     "lat": 52.4466938,
     "lng": 13.5769665,
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "88f419d91532e03d",
@@ -2688,7 +3161,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "fa5d7b771eb5a8e4",
@@ -2724,7 +3197,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "87fa63865bb4034d",
@@ -2755,7 +3228,206 @@
     "district": "Treptow",
     "addresses": [],
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
+  },
+  {
+    "id": "e09d5d929089698e",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=299642&ls=40&c=13&date_start=10.12.2026",
+    "title": "WinterWerkstatt 2026: \"Lesen und Zeichnen, Zeichnen und Lesen\" mit Marina Pohl",
+    "published_at": "2026-12-10T19:21:05.033Z",
+    "ingested_at": "2026-12-10T19:21:05.033Z",
+    "raw_excerpt": "Kulturhaus Baumschulenweg WinterWerkstatt 2026: \"Lesen und Zeichnen, Zeichnen und Lesen\" mit Marina Pohl Kunst, Kultur Termin: 20.12.2026 14:00 - 18:00 Uhr Veranstaltungsort: Kulturhaus Baumschulenweg in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 20. Dezember um 14:00 in Kulturhaus Baumschulenweg.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-20T13:00:00.000Z",
+    "event_end_at": "2026-12-20T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-20T09:58:05.100Z",
+    "venue": "Kulturhaus Baumschulenweg",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=299642"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.465534,
+    "lng": 13.4893339,
+    "is_mock": false
+  },
+  {
+    "id": "20043f5b0ca7153d",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298862&ls=40&c=13&date_start=10.12.2026",
+    "title": "Öffentliche Führung: Eine andere Italienische Reise",
+    "published_at": "2026-12-10T19:21:05.033Z",
+    "ingested_at": "2026-12-10T19:21:05.033Z",
+    "raw_excerpt": "dznsza Öffentliche Führung: Eine andere Italienische Reise Ausstellungen Bildung, Schule Termin: 20.12.2026 14:00 - 15:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 20. Dezember um 14:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-20T13:00:00.000Z",
+    "event_end_at": "2026-12-20T14:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-20T09:58:05.100Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298862"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
+  },
+  {
+    "id": "79cc40bf7a61ef88",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=299471&ls=40&c=13&date_start=10.12.2026",
+    "title": "Weihnachtskonzert des Berolina-Chorensembles",
+    "published_at": "2026-12-10T19:21:05.033Z",
+    "ingested_at": "2026-12-10T19:21:05.034Z",
+    "raw_excerpt": "BA-TK Weihnachtskonzert des Berolina-Chorensembles Musik, Konzerte Weihnachtszeit, Jahreswechsel Termin: 20.12.2026 16:00 Uhr Veranstaltungsort: Verklärungskirche Adlershof in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 20. Dezember um 16:00 in Verklärungskirche Adlershof.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-20T15:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-20T09:58:05.100Z",
+    "venue": "Verklärungskirche Adlershof",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=299471"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Adlershof",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.437899,
+    "lng": 13.5511588,
+    "is_mock": false
+  },
+  {
+    "id": "69659726044d3841",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=295565&ls=40&c=13&date_start=10.12.2026",
+    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
+    "published_at": "2026-12-10T19:21:05.032Z",
+    "ingested_at": "2026-12-10T19:21:05.032Z",
+    "raw_excerpt": "dznsza Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen Ausstellungen Termin: 20.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 20. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-20T09:00:00.000Z",
+    "event_end_at": "2026-12-20T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-20T09:58:05.100Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=295565"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
+  },
+  {
+    "id": "f6f04370c1b0522c",
+    "source_id": "berlin-events",
+    "source": "Berlin.de Veranstaltungskalender",
+    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=293752&ls=40&c=13&date_start=10.12.2026",
+    "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
+    "published_at": "2026-12-10T19:21:05.032Z",
+    "ingested_at": "2026-12-10T19:21:05.032Z",
+    "raw_excerpt": "Dokumentationszentrum NS-Zwangsarbeit Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken Ausstellungen Termin: 20.12.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
+    "ai_summary": "Veranstaltung am 20. Dezember um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
+    "summary_origin": "fallback",
+    "tags": [
+      "veranstaltung"
+    ],
+    "location": "Treptow-Köpenick",
+    "location_relevant": true,
+    "local_relevance_score": 0.75,
+    "political_relevance_score": 0.1,
+    "election_relevant": false,
+    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
+    "event_start_at": "2026-12-20T09:00:00.000Z",
+    "event_end_at": "2026-12-20T17:00:00.000Z",
+    "event_date_precision": "time",
+    "event_date_origin": "source",
+    "last_seen_at": "2026-12-20T09:58:05.100Z",
+    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+    "source_refs": [
+      {
+        "name": "Berlin.de Veranstaltungskalender",
+        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=293752"
+      }
+    ],
+    "alias_ids": [],
+    "district": "Treptow",
+    "addresses": [],
+    "geocode_precision": "venue",
+    "lat": 52.4526094,
+    "lng": 13.5187979,
+    "is_mock": false
   },
   {
     "id": "773f2cffda29eae8",
@@ -2792,7 +3464,7 @@
     "lat": 52.4450491,
     "lng": 13.5754153,
     "is_mock": false,
-    "last_seen_at": "2026-12-20T09:58:05.100Z"
+    "last_seen_at": "2026-12-21T11:36:56.956Z"
   },
   {
     "id": "f7e0e52c82f39ab5",
@@ -8863,637 +9535,5 @@
     "lng": 13.4823779,
     "is_mock": false,
     "last_seen_at": "2026-12-10T19:21:01.366Z"
-  },
-  {
-    "id": "7e9a70e2f97e7a9e",
-    "source_id": "amtsblatt-berlin",
-    "source": "Amtsblatt für Berlin",
-    "source_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_51_3681_3756_online.pdf?ts=1795155100#page=14",
-    "title": "ABl. Nr. 51 / 20. November 2026 \t3694",
-    "published_at": "2026-11-21T12:17:23.982Z",
-    "ingested_at": "2026-11-21T12:17:23.982Z",
-    "raw_excerpt": "s Spranger Senatorin für Inneres und Sport, Berlin (Vorsitzende) Oliver Igel Bezirksbürgermeister Treptow-Köpenick, (Stellvertretender Vorsitzender) Aziz Bozkurt Staatssekretär für Soziales, Berlin Tanja Mildenberger (bis 30.08.2025) Staatssekretärin für Finanzen, Berlin Thomas Härtel Präsident",
-    "ai_summary": "s Spranger Senatorin für Inneres und Sport, Berlin (Vorsitzende) Oliver Igel Bezirksbürgermeister Treptow-Köpenick, (Stellvertretender Vorsitzender) Aziz Bozkurt Staatssekretär für Soziales, Berlin Tanja Mildenberger (bis 30.08.2025) Staatssekretärin für Finanzen, Berlin Thomas Härtel Präsident",
-    "tags": [
-      "politik"
-    ],
-    "location": "Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.5,
-    "election_relevant": false,
-    "ai_reasoning": "Köpenick-Bezug im Amtsblatt für Berlin (Seite 14).",
-    "document_type": "pdf",
-    "document_url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_51_3681_3756_online.pdf?ts=1795155100",
-    "pdf_page": 14,
-    "pdf_excerpt": "s Spranger Senatorin für Inneres und Sport, Berlin (Vorsitzende) Oliver Igel Bezirksbürgermeister Treptow-Köpenick, (Stellvertretender Vorsitzender) Aziz Bozkurt Staatssekretär für Soziales, Berlin Tanja Mildenberger (bis 30.08.2025) Staatssekretärin für Finanzen, Berlin Thomas Härtel Präsident",
-    "source_refs": [
-      {
-        "name": "Amtsblatt für Berlin",
-        "url": "https://www.berlin.de/landesverwaltungsamt/_assets/logistikservice/amtsblatt-fuer-berlin/abl_2026_51_3681_3756_online.pdf?ts=1795155100"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "area",
-    "lat": 52.4450491,
-    "lng": 13.5754153,
-    "is_mock": false,
-    "last_seen_at": "2026-12-10T19:21:01.366Z"
-  },
-  {
-    "id": "8f97e4dc5e7e8b15",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1742093.php",
-    "title": "„Wir gehören zur Stadt!“ – Workshop für Kinder und Jugendliche im Mellowpark",
-    "published_at": "2026-11-20T15:48:00.000Z",
-    "ingested_at": "2026-11-24T14:39:14.897Z",
-    "raw_excerpt": "Zeit: 23. bis 27. November 2026, täglich von 14 bis 18 Uhr Ort: Mellowpark, An der Wuhlheide 256, 12555 Berlin Wem gehört die Stadt? Wo können Kinder und Jugendliche ihre Freizeit verbringen, sich treffen, spielen oder einfach gemeinsam Zeit verbringen? Und wie müssten öffentliche Räume gestaltet sein, damit sich junge Menschen dort wohlfühlen? Mit diesen Fragen beschäftigt sich der fünftägige Kreativ-, Näh- und Bauworkshop „Wir gehören zur Stadt!“, der vom 23. bis 27.",
-    "ai_summary": "Zeit: 23. bis 27. November 2026, täglich von 14 bis 18 Uhr Ort: Mellowpark, An der Wuhlheide 256, 12555 Berlin Wem gehört die Stadt? Wo können Kinder und Jugendliche ihre Freizeit verbringen, sich treffen, spielen oder einfach gemeinsam Zeit verbringen? Und wie müssten öffentliche Räume gestaltet sein, damit sich junge Menschen dort wohlfühlen? Mit diesen Fragen beschäftigt sich der fünftägige Kreativ-, Näh- und Bauworkshop „Wir gehören zur Stadt!“, der vom 23. bis 27.",
-    "tags": [
-      "verwaltung",
-      "infrastruktur"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1742093.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "is_mock": false,
-    "last_seen_at": "2026-11-25T13:59:34.780Z"
-  },
-  {
-    "id": "da3e8b0dbe16b08f",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1742903.php",
-    "title": "Bezirkselternausschuss Kita in Treptow-Köpenick – eine wichtige Interessenvertretung für unsere Jüngsten gewinnt an Kontinuität",
-    "published_at": "2026-11-20T15:19:00.000Z",
-    "ingested_at": "2026-11-24T14:39:14.897Z",
-    "raw_excerpt": "Der Bezirkselternausschuss Kita (BEAK) in Treptow-Köpenick hat sich auch für das Kitajahr 2026/27 konstituiert und seine Arbeit aufgenommen. Damit wird eine wichtige Interessenvertretung für Eltern und Kinder im Bereich der frühkindlichen Bildung und Betreuung in unserem Bezirk fortgeführt. Besonders erfreulich ist, dass dieses Gremium, welches im vergangenen Jahr auf Initiative des Jugendstadtrates erstmals ins Leben gerufen wurde, sich nun erneut konstituiert hat.",
-    "ai_summary": "Der Bezirkselternausschuss Kita (BEAK) in Treptow-Köpenick hat sich auch für das Kitajahr 2026/27 konstituiert und seine Arbeit aufgenommen. Damit wird eine wichtige Interessenvertretung für Eltern und Kinder im Bereich der frühkindlichen Bildung und Betreuung in unserem Bezirk fortgeführt. Besonders erfreulich ist, dass dieses Gremium, welches im vergangenen Jahr auf Initiative des Jugendstadtrates erstmals ins Leben gerufen wurde, sich nun erneut konstituiert hat.",
-    "tags": [
-      "verwaltung",
-      "infrastruktur"
-    ],
-    "location": "Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1742903.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "area",
-    "lat": 52.4450491,
-    "lng": 13.5754153,
-    "is_mock": false,
-    "last_seen_at": "2026-11-25T13:59:34.780Z"
-  },
-  {
-    "id": "8ae92f6c0fd5d100",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1742081.php",
-    "title": "Köpenicker Salon: Weihnachtliche Klänge mit der Akkordeonistin Galyna Classe",
-    "published_at": "2026-11-20T14:53:00.000Z",
-    "ingested_at": "2026-11-21T12:17:14.319Z",
-    "raw_excerpt": "Zeit: 8. Dezember 2026, 18:30 Uhr Ort: Stadtteilzentrum des Rabenhaus e.V., Puchanstr. 9, 12555 Berlin Eintritt: 5 Euro Wenn draußen die Lichter funkeln und die Weihnachtszeit näher rückt, laden wir Sie zu einem ganz besonderen musikalischen Moment ein. Lassen Sie sich von den stimmungsvollen Klängen der Akkordeonistin Galyna Classe und ihrem E-Akkordeon verzaubern.",
-    "ai_summary": "Zeit: 8. Dezember 2026, 18:30 Uhr Ort: Stadtteilzentrum des Rabenhaus e.V., Puchanstr. 9, 12555 Berlin Eintritt: 5 Euro Wenn draußen die Lichter funkeln und die Weihnachtszeit näher rückt, laden wir Sie zu einem ganz besonderen musikalischen Moment ein. Lassen Sie sich von den stimmungsvollen Klängen der Akkordeonistin Galyna Classe und ihrem E-Akkordeon verzaubern.",
-    "tags": [
-      "verwaltung"
-    ],
-    "location": "Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1742081.php"
-      }
-    ],
-    "alias_ids": [],
-    "addresses": [
-      "Puchanstr. 9"
-    ],
-    "street": "Puchanstr.",
-    "geocode_precision": "address",
-    "lat": 52.4546904,
-    "lng": 13.5793944,
-    "is_mock": false,
-    "last_seen_at": "2026-11-25T13:59:34.780Z"
-  },
-  {
-    "id": "14fc9d9fea3ff080",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1742052.php",
-    "title": "Weihnachtshaus im Kulturzentrum Alte Schule Adlershof",
-    "published_at": "2026-11-20T14:10:00.000Z",
-    "ingested_at": "2026-11-21T12:17:14.320Z",
-    "raw_excerpt": "Zeit: 28. November 2026, 14:00 bis 19.00 Uhr. Ort: Kulturzentrum Alte Schule Adlershof Wir laden Sie herzlich ein, am Samstag, dem 28. November 2026, von 14:00 bis 19:00 Uhr das festliche Weihnachtshaus im Kulturzentrum Alte Schule Adlershof zu besuchen. Freuen Sie sich auf ein vielfältiges Programm für Groß und Klein – mit spannenden Beiträgen und stimmungsvollen Momenten.",
-    "ai_summary": "Zeit: 28. November 2026, 14:00 bis 19.00 Uhr. Ort: Kulturzentrum Alte Schule Adlershof Wir laden Sie herzlich ein, am Samstag, dem 28. November 2026, von 14:00 bis 19:00 Uhr das festliche Weihnachtshaus im Kulturzentrum Alte Schule Adlershof zu besuchen. Freuen Sie sich auf ein vielfältiges Programm für Groß und Klein – mit spannenden Beiträgen und stimmungsvollen Momenten.",
-    "tags": [
-      "verwaltung",
-      "infrastruktur"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1742052.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Adlershof",
-    "addresses": [],
-    "is_mock": false,
-    "last_seen_at": "2026-11-25T13:59:34.780Z"
-  },
-  {
-    "id": "ba9cb8d17c7db867",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1742021.php",
-    "title": "Treptow-Köpenick setzt ein starkes Zeichen gegen Gewalt an Frauen und Mädchen - Flaggenhissung am 25. November 2026 vor dem Rathaus Köpenick",
-    "published_at": "2026-11-20T13:14:00.000Z",
-    "ingested_at": "2026-11-21T12:17:14.320Z",
-    "raw_excerpt": "Im Monat November setzen zahlreiche Projekte, Beratungsstellen und das Bezirksamt Treptow-Köpenick unter dem Thema „Gemeinsam stark – Für ein Leben ohne Gewalt“ ein klares Zeichen gegen geschlechtsspezifische Gewalt und für Solidarität mit den Betroffenen. Bei vielfältigen Veranstaltungen wie Lesungen oder Workshops wird auf die Dringlichkeit des Themas aufmerksam gemacht. Am 25.",
-    "ai_summary": "Im Monat November setzen zahlreiche Projekte, Beratungsstellen und das Bezirksamt Treptow-Köpenick unter dem Thema „Gemeinsam stark – Für ein Leben ohne Gewalt“ ein klares Zeichen gegen geschlechtsspezifische Gewalt und für Solidarität mit den Betroffenen. Bei vielfältigen Veranstaltungen wie Lesungen oder Workshops wird auf die Dringlichkeit des Themas aufmerksam gemacht. Am 25.",
-    "tags": [
-      "verwaltung"
-    ],
-    "location": "Bahnhof Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1742021.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "area",
-    "lat": 52.4582123,
-    "lng": 13.5823726,
-    "is_mock": false,
-    "last_seen_at": "2026-11-24T14:39:10.880Z"
-  },
-  {
-    "id": "f98d75832266ed56",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=293752&ls=40&c=13&date_start=20.11.2026",
-    "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
-    "published_at": "2026-11-20T12:37:10.857Z",
-    "ingested_at": "2026-11-20T12:37:10.857Z",
-    "raw_excerpt": "Dokumentationszentrum NS-Zwangsarbeit Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken Ausstellungen Termin: 27.11.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 27. November um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-27T09:00:00.000Z",
-    "event_end_at": "2026-11-27T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-27T13:35:09.666Z",
-    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=293752"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4526094,
-    "lng": 13.5187979,
-    "is_mock": false
-  },
-  {
-    "id": "efe0e0b17eeb5e5b",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=296735&ls=40&c=13&date_start=20.11.2026",
-    "title": "„Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal",
-    "published_at": "2026-11-20T12:37:10.857Z",
-    "ingested_at": "2026-11-20T12:37:10.857Z",
-    "raw_excerpt": "CCB Fotoclub Berlin Treptow / Montage Pressestelle TK „Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal Ausstellungen Termin: 27.11.2026 12:00 - 17:00 Uhr Veranstaltungsort: Galerie Rathaus Johannisthal in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 27. November um 12:00 in Galerie Rathaus Johannisthal.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-27T11:00:00.000Z",
-    "event_end_at": "2026-11-27T16:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-27T13:35:09.666Z",
-    "venue": "Galerie Rathaus Johannisthal",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=296735"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Johannisthal",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "is_mock": false
-  },
-  {
-    "id": "f618507e6580370d",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298874&ls=40&c=13&date_start=20.11.2026",
-    "title": "Junge Bühne - KungerKiezTheater präsentiert: \"Elysion – auf der Suche nach dem Ich\"",
-    "published_at": "2026-11-20T12:37:10.857Z",
-    "ingested_at": "2026-11-20T12:37:10.858Z",
-    "raw_excerpt": "Michael Reinhold Schmitz Junge Bühne - KungerKiezTheater präsentiert: \"Elysion – auf der Suche nach dem Ich\" Tanz, Theater Termin: 27.11.2026 19:00 Uhr Veranstaltungsort: KungerKiez Theater (Im Treptower Park Center/ 1. OG) in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 27. November um 19:00 in KungerKiez Theater (Im Treptower Park Center/ 1. OG).",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-27T18:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-27T13:35:09.666Z",
-    "venue": "KungerKiez Theater (Im Treptower Park Center/ 1. OG)",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298874"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "is_mock": false
-  },
-  {
-    "id": "92dbc0138148ff65",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298973&ls=40&c=13&date_start=20.11.2026",
-    "title": "Ausstellungseröffnung „Guck mal auf den Stadtplan Berlin rechts unten“ in der Galerie Adlershof",
-    "published_at": "2026-11-20T12:37:10.857Z",
-    "ingested_at": "2026-11-20T12:37:10.857Z",
-    "raw_excerpt": "Benjamin Friedl Ausstellungseröffnung „Guck mal auf den Stadtplan Berlin rechts unten“ in der Galerie Adlershof Ausstellungen Termin: 27.11.2026 19:00 Uhr Veranstaltungsort: Galerie Adlershof im Kulturzentrum Alte Schule in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 27. November um 19:00 in Galerie Adlershof im Kulturzentrum Alte Schule.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-27T18:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-27T13:35:09.666Z",
-    "venue": "Galerie Adlershof im Kulturzentrum Alte Schule",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298973"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Adlershof",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "is_mock": false
-  },
-  {
-    "id": "14ed1f7daddad74c",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=292876&ls=40&c=13&date_start=20.11.2026",
-    "title": "„Vielfalt sichtbar machen“: Ausstellung über Frauen und queere Personen im Ehrenamt",
-    "published_at": "2026-11-20T12:37:10.856Z",
-    "ingested_at": "2026-11-20T12:37:10.856Z",
-    "raw_excerpt": "„Vielfalt sichtbar machen“: Ausstellung über Frauen und queere Personen im Ehrenamt Ausstellungen Frauen Kunst, Kultur Termin: 27.11.2026 08:00 Uhr Veranstaltungsort: Rathaus Treptow in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 27. November um 08:00 in Rathaus Treptow.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung",
-      "verwaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-27T07:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-27T13:35:09.666Z",
-    "venue": "Rathaus Treptow",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=292876"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4830803,
-    "lng": 13.4809153,
-    "is_mock": false
-  },
-  {
-    "id": "78134f289086eedd",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298052&ls=40&c=13&date_start=20.11.2026",
-    "title": "Workshop: Wie die Bilder laufen lernen",
-    "published_at": "2026-11-20T12:37:10.856Z",
-    "ingested_at": "2026-11-20T12:37:10.856Z",
-    "raw_excerpt": "Kulturhaus Baumschulenweg Workshop: Wie die Bilder laufen lernen Kunst, Kultur Bildung, Schule Infoveranstaltungen Termin: 27.11.2026 09:00 - 13:00 Uhr Veranstaltungsort: Kulturhaus baumschulenweg in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 27. November um 09:00 in Kulturhaus baumschulenweg.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-27T08:00:00.000Z",
-    "event_end_at": "2026-11-27T12:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-27T13:35:09.666Z",
-    "venue": "Kulturhaus baumschulenweg",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298052"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.465534,
-    "lng": 13.4893339,
-    "is_mock": false
-  },
-  {
-    "id": "cdad4b3261b25b9a",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=295565&ls=40&c=13&date_start=20.11.2026",
-    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
-    "published_at": "2026-11-20T12:37:10.856Z",
-    "ingested_at": "2026-11-20T12:37:10.856Z",
-    "raw_excerpt": "dznsza Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen Ausstellungen Termin: 27.11.2026 10:00 - 18:00 Uhr Veranstaltungsort: Dokumentationszentrum NS-Zwangsarbeit in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 27. November um 10:00 in Dokumentationszentrum NS-Zwangsarbeit.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-27T09:00:00.000Z",
-    "event_end_at": "2026-11-27T17:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-27T13:35:09.666Z",
-    "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=295565"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Treptow",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4526094,
-    "lng": 13.5187979,
-    "is_mock": false
-  },
-  {
-    "id": "06965b57a3241f8f",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298211&ls=40&c=13&date_start=20.11.2026",
-    "title": "Lesung mit Jana Heinicke: Muttergefühle am 26. November 2026 in der Stadtteilbibliothek Friedrichshagen",
-    "published_at": "2026-11-20T12:37:10.855Z",
-    "ingested_at": "2026-11-20T12:37:10.855Z",
-    "raw_excerpt": "BA-TK Lesung mit Jana Heinicke: Muttergefühle am 26. November 2026 in der Stadtteilbibliothek Friedrichshagen Lesungen, Vorträge Termin: 26.11.2026 19:00 Uhr Veranstaltungsort: Stadtteilbibliothek Friedrichshagen in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 26. November um 19:00 in Stadtteilbibliothek Friedrichshagen.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-26T18:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-26T13:39:03.783Z",
-    "venue": "Stadtteilbibliothek Friedrichshagen",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298211"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Friedrichshagen",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4548013,
-    "lng": 13.6214013,
-    "is_mock": false
-  },
-  {
-    "id": "8df388b7de184a1e",
-    "source_id": "berlin-events",
-    "source": "Berlin.de Veranstaltungskalender",
-    "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298064&ls=40&c=13&date_start=20.11.2026",
-    "title": "Reisevortrag - Hans Neumann: Mit dem Fahrrad durch Kanada",
-    "published_at": "2026-11-20T12:37:10.855Z",
-    "ingested_at": "2026-11-20T12:37:10.855Z",
-    "raw_excerpt": "Kulturküche Bohnsdorf Reisevortrag - Hans Neumann: Mit dem Fahrrad durch Kanada Lesungen, Vorträge Freizeit, Sport Termin: 26.11.2026 19:00 Uhr Veranstaltungsort: Kulturküche Bohnsdorf in Treptow-Köpenick ",
-    "ai_summary": "Veranstaltung am 26. November um 19:00 in Kulturküche Bohnsdorf.",
-    "summary_origin": "fallback",
-    "tags": [
-      "veranstaltung",
-      "verkehr"
-    ],
-    "location": "Treptow-Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.75,
-    "political_relevance_score": 0.1,
-    "election_relevant": false,
-    "ai_reasoning": "Veranstaltung im Bezirk Treptow-Köpenick.",
-    "event_start_at": "2026-11-26T18:00:00.000Z",
-    "event_date_precision": "time",
-    "event_date_origin": "source",
-    "last_seen_at": "2026-11-26T13:39:03.783Z",
-    "venue": "Kulturküche Bohnsdorf",
-    "source_refs": [
-      {
-        "name": "Berlin.de Veranstaltungskalender",
-        "url": "https://www.berlin.de/land/kalender/index.php?c=13&detail=298064"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Bohnsdorf",
-    "addresses": [],
-    "geocode_precision": "venue",
-    "lat": 52.4015333,
-    "lng": 13.5704821,
-    "is_mock": false
-  },
-  {
-    "id": "987063fb8265518a",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1741965.php",
-    "title": "Treptow-Köpenick beteiligt sich an Wunschbaum-Aktion für mehr Zusammenhalt",
-    "published_at": "2026-11-20T12:30:00.000Z",
-    "ingested_at": "2026-11-20T12:37:10.967Z",
-    "raw_excerpt": "Zeit: 24.11.2026 – 11.12.2026 Orte: * Rathaus Köpenick, Hauptmann-Ausstellung, Alt-Köpenick 21, 12555 Berlin sowie * Rathaus Treptow, Foyer, Neue Krugallee 4, 12435 Berlin Der Bezirk Treptow-Köpenick steht bereit, über 300 Sterne an Kinder und Jugendliche zu verteilen. Mit der Wunschbaumaktion 2026 des Vereins „Schenk doch mal ein Lächeln e.V.“ soll sozialbenachteiligten Kindern eine große Freude bereitet werden.",
-    "ai_summary": "Zeit: 24.11.2026 – 11.12.2026 Orte: * Rathaus Köpenick, Hauptmann-Ausstellung, Alt-Köpenick 21, 12555 Berlin sowie * Rathaus Treptow, Foyer, Neue Krugallee 4, 12435 Berlin Der Bezirk Treptow-Köpenick steht bereit, über 300 Sterne an Kinder und Jugendliche zu verteilen. Mit der Wunschbaumaktion 2026 des Vereins „Schenk doch mal ein Lächeln e.V.“ soll sozialbenachteiligten Kindern eine große Freude bereitet werden.",
-    "tags": [
-      "verwaltung",
-      "infrastruktur"
-    ],
-    "location": "Bahnhof Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1741965.php"
-      }
-    ],
-    "alias_ids": [],
-    "district": "Altstadt Köpenick",
-    "addresses": [
-      "Krugallee 4"
-    ],
-    "street": "Krugallee",
-    "geocode_precision": "address",
-    "lat": 52.4684559,
-    "lng": 13.4942225,
-    "is_mock": false,
-    "last_seen_at": "2026-11-24T14:39:10.880Z"
-  },
-  {
-    "id": "b2ca825e441330ce",
-    "source_id": "bezirksamt-tk",
-    "source": "Bezirksamt Treptow-Köpenick",
-    "source_url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1741555.php",
-    "title": "Allende-Viertel: Dritter Kiez-Weihnachtsmarkt im Seniorenheim",
-    "published_at": "2026-11-20T08:51:00.000Z",
-    "ingested_at": "2026-11-20T12:37:10.968Z",
-    "raw_excerpt": "Zeit: 4. Dezember 2026, 15:00 bis 16:00 Uhr Ort: Seniorenheim Müggelschlößchenweg, Müggelschlößchenweg 46, 12559 Berlin Am Freitag, den 4. Dezember 2026, findet von 15:00 bis 19:00 Uhr zum dritten Mal der Kiez-Weihnachtsmarkt im Seniorenheim Müggelschlößchenweg 46 in Berlin-Köpenick statt.",
-    "ai_summary": "Zeit: 4. Dezember 2026, 15:00 bis 16:00 Uhr Ort: Seniorenheim Müggelschlößchenweg, Müggelschlößchenweg 46, 12559 Berlin Am Freitag, den 4. Dezember 2026, findet von 15:00 bis 19:00 Uhr zum dritten Mal der Kiez-Weihnachtsmarkt im Seniorenheim Müggelschlößchenweg 46 in Berlin-Köpenick statt.",
-    "tags": [
-      "verwaltung"
-    ],
-    "location": "Köpenick",
-    "location_relevant": true,
-    "local_relevance_score": 0.7,
-    "political_relevance_score": 0.3,
-    "election_relevant": false,
-    "ai_reasoning": "Offizielle Pressemitteilung des Bezirksamts Treptow-Köpenick.",
-    "source_refs": [
-      {
-        "name": "Bezirksamt Treptow-Köpenick",
-        "url": "https://www.berlin.de/ba-treptow-koepenick/aktuelles/pressemitteilungen/2026/pressemitteilung.1741555.php"
-      }
-    ],
-    "alias_ids": [],
-    "addresses": [
-      "Müggelschlößchenweg 46"
-    ],
-    "street": "Müggelschlößchenweg",
-    "geocode_precision": "address",
-    "lat": 52.440096,
-    "lng": 13.60238,
-    "is_mock": false,
-    "last_seen_at": "2026-11-23T14:11:26.457Z"
   }
 ]
