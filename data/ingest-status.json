@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-25T11:23:35.605Z",
+  "last_run": "2026-12-26T10:51:25.467Z",
   "sources": {
     "polizei-berlin": {
       "status": "error",
@@ -14,14 +14,14 @@
       "error": "Kalender auf fünf Quellseiten begrenzt",
       "parsed": 50,
       "raw_items": 50,
-      "last_success_at": "2026-12-25T11:23:35.605Z",
-      "fetched": 2
+      "last_success_at": "2026-12-26T10:51:25.467Z",
+      "fetched": 3
     },
     "bezirksamt-tk": {
       "status": "ok",
       "parsed": 10,
       "raw_items": 10,
-      "last_success_at": "2026-12-25T11:23:35.605Z",
+      "last_success_at": "2026-12-26T10:51:25.467Z",
       "fetched": 0
     },
     "bvv-tk": {
@@ -41,14 +41,14 @@
       "status": "ok",
       "parsed": 23,
       "raw_items": 23,
-      "last_success_at": "2026-12-25T11:23:35.605Z",
+      "last_success_at": "2026-12-26T10:51:25.467Z",
       "fetched": 0
     }
   },
-  "new_entries": 2,
+  "new_entries": 3,
   "dry_run": false,
   "ai_status": "error",
   "ai_error": "Gemini gemini-2.5-flash: HTTP 402",
   "total_entries": 250,
-  "archived_entries": 2
+  "archived_entries": 3
 }
